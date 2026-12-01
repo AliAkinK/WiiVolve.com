@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T21:23:36Z",
+  "generatedAt": "2026-12-01T10:50:57Z",
   "items": [
     {
       "id": "d8cf82c4b463",
@@ -304,30 +304,6 @@
       "matched": []
     },
     {
-      "id": "1fc973eea2dc",
-      "title": "Here's every documented way the Wii hurt people (iceberg)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:06:35Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
-      "matched": []
-    },
-    {
-      "id": "fc67f3e5c8a7",
-      "title": "Wii Sports Blue Tennis Court (No HUD)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:01:53Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "Here's the blue tennis court from Wii Sports without the HUD. It's the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads",
-      "matched": []
-    },
-    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -364,6 +340,18 @@
       "published": "2026-11-11T20:28:33Z",
       "firstSeen": "2026-11-12T23:41:04Z",
       "excerpt": "The Wii's own network stack only works with a few USB LAN adapters. Plug in anything else and net_init fails and the link light never comes on. I wrote a driver that skips IOS's networking and runs the adapter…",
+      "matched": []
+    },
+    {
+      "id": "6845a1ed1876",
+      "title": "Is there any way to hide the homebrew channel?",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtnk5q/is_there_any_way_to_hide_the_homebrew_channel/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T17:16:31Z",
+      "firstSeen": "2026-11-12T23:41:04Z",
+      "excerpt": "So I'm hacking a Wii for a buddy to use while he's in the slammer lol — I'm gonna put a bunch of games on it for him, but I guess they are pretty anal about any apps on it that aren't games, so. Anyway to hide them?…",
       "matched": []
     },
     {
@@ -405,6 +393,18 @@
       ]
     },
     {
+      "id": "401d1b3ef4a8",
+      "title": "Dolphin Progress Report: Release 2603",
+      "url": "https://dolphin-emu.org/blog/2026/03/12/dolphin-progress-report-release-2603/",
+      "source": "Dolphin Emulator",
+      "sourceId": "dolphin",
+      "tab": "scene",
+      "published": "2026-03-12T05:07:10Z",
+      "firstSeen": "2026-03-12T05:07:10Z",
+      "excerpt": "Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…",
+      "matched": []
+    },
+    {
       "id": "e8fe48d4d728",
       "title": "Ordering Pizza On The Nintendo Wii (Again)",
       "url": "https://hackaday.com/2026/01/22/ordering-pizza-on-the-nintendo-wii-again/",
@@ -430,11 +430,11 @@
       "press": 19,
       "scene": 11
     },
-    "windowStart": "2026-11-16T21:23:36Z",
+    "windowStart": "2026-11-17T10:50:57Z",
     "completeSince": {
-      "all": "2026-11-19T16:04:35Z",
-      "press": "2026-11-19T16:04:35Z",
-      "scene": "2026-11-16T21:23:36Z"
+      "all": "2026-11-17T10:50:57Z",
+      "press": "2026-11-17T10:50:57Z",
+      "scene": "2026-11-17T10:50:57Z"
     }
   }
 }
