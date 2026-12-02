@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "60a4401faafe4a60bcd3c571e4388bf6cc81442463e4732f6c7525f1c10c3acb",
+  "signature": "49c57dd2a27317910df20a11481a59981186b47e8a09d429f8cbe867c76a0e84",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-01T10:50:57Z",
+  "lastWrite": "2026-12-02T08:57:36Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -30,7 +30,6 @@
     "1fc973eea2dc": "2026-11-17T03:49:08Z",
     "22700bb8bc69": "2026-11-09T00:51:52Z",
     "24cbb92e3b6e": "2026-11-19T21:29:19Z",
-    "26437f139790": "2012-10-15T07:00:00Z",
     "27aa4a3a12b6": "2026-11-19T21:29:19Z",
     "2b78f3fce6bb": "2026-11-06T20:52:27Z",
     "2db941bcf4f5": "2007-05-21T07:00:00Z",
@@ -52,6 +51,7 @@
     "38cc74ba5835": "2023-07-20T08:11:32Z",
     "3a5609bf17e0": "2026-11-13T21:58:18Z",
     "3b35826d04a5": "2026-11-14T17:03:48Z",
+    "3b73ee3b21ea": "2025-11-18T01:59:53Z",
     "3bbc3e579041": "2026-11-17T22:18:56Z",
     "3cdf27e2776e": "2026-11-06T20:52:27Z",
     "3deb27d0327c": "2006-11-27T08:00:00Z",
@@ -175,7 +175,6 @@
     "c64dde292934": "2026-10-30T04:07:07Z",
     "c714bf828ee9": "2006-11-20T08:00:00Z",
     "c79d217e529d": "2026-11-04T23:23:40Z",
-    "c8945fb4ee93": "2023-12-23T08:00:00Z",
     "ca7e94ab4054": "2026-11-20T11:30:39Z",
     "cac75d39f101": "2026-08-25T07:00:00Z",
     "cc76d5bf4d8d": "2026-11-16T09:37:05Z",
@@ -220,6 +219,7 @@
     "f5da1b61766d": "2026-11-14T17:03:48Z",
     "f685411cfb62": "2026-11-06T14:59:51Z",
     "f7b093d91946": "2021-11-20T08:00:00Z",
+    "f8486c3095c0": "2026-03-31T07:00:00Z",
     "f8a3463f6b91": "2025-12-22T06:46:16Z",
     "f9d6ed4a214f": "2026-02-01T08:00:00Z",
     "fa73389bb2f7": "2026-11-02T14:57:02Z",
@@ -233,8 +233,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -242,19 +242,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Tue, 01 Dec 2026 10:32:00 -0000",
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "lastModified": "Wed, 02 Dec 2026 07:45:00 -0000",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"991a1d01f951dd20205b6afc324251f1\"",
-      "lastModified": "Tue, 01 Dec 2026 10:41:56 GMT",
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "etag": "W/\"dd4d10b2f0b69e0173a13ead9c797311\"",
+      "lastModified": "Wed, 02 Dec 2026 03:55:57 GMT",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -263,8 +263,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -273,8 +273,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -304,6 +304,81 @@
           "tab": "press",
           "published": "2026-11-28T02:00:00Z",
           "firstSeen": "2026-11-28T10:20:47Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "3e41b7590ec0",
+          "title": "The games that defined the Nintendo Wii, two decades later",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMG9BTGpYOTdTT1ZsUEJ2T2pKWjNiQzN5QTVKbkdJY2tTVmRfZk5FZmJKQWhSbU9pR05memc1VGlNUkUtVEZIWVM0TFprZS1xbFFwMXJoNDlvWmkyZFN0akQ1MUlNaEljZjNBRGpDSjhmN3lOcHpQV3dtMWtqdw?oc=5",
+          "source": "Anmo Sugoi",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-26T20:17:56Z",
+          "firstSeen": "2026-11-27T08:22:40Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "097395661ccb",
+          "title": "Nintendo Wii is 20 years old and its legacy is still felt to this day",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMk1GbU80WXJiUW5OcjU3dzg2amVnNmxSWlJQelcyOHJNamtCanM3OV9yajYzcnp2Y2hCbHNQZzJMOVh5dU90SVMyRjQ3d1F3cWEtWkZrRS1XWXo5eXNNV0E0ckVGdXNQSl9sVUJES3dIRjNYc3pDREthQXVfRjlXc2FfRnV5aHdDYlJuRlVSeERWYUFEZTZqTtIBngFBVV95cUxNdGJZZEJZMDlhVHpabFFfQlBpZ0pzanVoV19iZGhnRHZuRS1FWEhxb242MXFaS2t2ZF9jd0pxOG50aXNJYXlPc0JxSXozMExWSDVCVlYzYUwwNTdSQVVBQThUZnl4aVMyYVhhcFJlWmJVS2pOSENjYkhNeThMYTlVNzQwbEZYWmZZYm1JemJjQlE0Q3hPNjBVdFV6Z3pKdw?oc=5",
+          "source": "Metro.co.uk",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-26T01:00:00Z",
+          "firstSeen": "2026-11-26T04:59:19Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "b09dc140a438",
+          "title": "50 Best Wii Games Of All Time",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yekw5V1lJQnRoci1YMnpQR2FVRzBiWmJLZlNOcG4tMWk1bHNnaGlYU2lTYW93al8xZDB4aThoNVJNWjVWWUpDYi1DejJiOW5QcWRCYnI4eVo5b09YXzRRZVFwY1lsWVdzcVhFTDRUUFNOajg?oc=5",
+          "source": "Nintendo Life",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-19T08:00:00Z",
+          "firstSeen": "2022-11-29T16:26:07Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "e8c934963c24",
+          "title": "Twenty years ago, the Wii and PS3 predicted the future of gaming – did they get it right?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa01yQjNKWTQ0VGRPRnFWdXE1em1iTlVkXzZlR2JqZC1wZHZIQnl6bWxlT2xPb0NYVHhjbk9sSkxZM1diVTlZQmt5bVBvQ2pyYUtBV3JhV1ZxbnFER2FCcjl5Z01DREdMODRsZ2tiMXQ2QWdxVmlySEZyNmpjR0ltdkFEOGlQY3N4al9zUEhydEc4T1lIQ0dUWkVJLWJwSWpheTNIcmk1cnBWYVVT?oc=5",
+          "source": "The Guardian",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-18T08:00:00Z",
+          "firstSeen": "2026-11-18T21:25:16Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "df3aaaca8c16",
+          "title": "20 Years Later, the Wii Remains Nintendo’s Most Important Console",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjJkNFQzSmZoQ1hrVGN2MHlKT0VWQkozLUFHVXhlbThpNkFsWXJPaVg1ZTNjTGNRSjRUbjhDZjE0OC1ralNUVm82dGo2ODh4dUFabG9NenR2WkFtNzFyVEk3Z2ltMXYxSGdVYzZsUXBFSlc2VXJJMV9qLXQzV0g5S3hDTWlEbnB5MFBBUlNRd3FMcWVJaFlJ?oc=5",
+          "source": "IGN",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-16T08:00:00Z",
+          "firstSeen": "2026-11-17T03:49:08Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -385,6 +460,21 @@
           ]
         },
         {
+          "id": "f8486c3095c0",
+          "title": "10 Great Games That Defined The Nintendo Wii",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96cEZMTFg3S0doNWJJRW5tOW04WTJjc2duZFR0OXp0cElCVlZRLWlDVWFVUmM5WXcyVmx0YmhfOGVpTF8ycnN2eWY4SWZCNFhBSV9tS3VwTUUxQW1kTFByWTh0VFFxQ3VwaVdYQ2RCamU3a0dYbWFnNGxvVQ?oc=5",
+          "source": "DualShockers",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-03-31T07:00:00Z",
+          "firstSeen": "2026-03-31T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "cf1ef8f6dc13",
           "title": "5 Clever Uses For Your Old Nintendo Wii Remotes",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRUQ1cFAwQzA4OW9NLWJKcUlaTktsdmpVcDRjR0s3M2hHR1ZhcUY5OG1odlVUdWl2bmoxZ3Uyc3B4M2YxVkRMQkdWalRURm1RTFl1SmF5VURnVHV5ZzRtYjUtYmhhSDhBRHFTejd2R2owci0xRWc?oc=5",
@@ -445,6 +535,21 @@
           ]
         },
         {
+          "id": "3b73ee3b21ea",
+          "title": "The Legend of Zelda: Skyward Sword (Nintendo Wii)",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fQ083SUlZc21Sd01hT0hzb2xUWGJuSzJyVDhvQkI0anBSM1lGeHNvXzlDMm9heG85clYweFBETGF0UWJTbGpPaWNXdzNvR3dEaXM0MmhxRnRYbDFEVEhnZnRuVmt0TVhJNzBDMVo5aHByZ1hGenFnRmxPSHg?oc=5",
+          "source": "A.V. Club",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2025-11-18T01:59:53Z",
+          "firstSeen": "2025-11-18T01:59:53Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "df0e833ed93e",
           "title": "I wasn't expecting this Nintendo Wii Sports Resort remake to hook me – but I'm all in",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNWFSdTk0UlFOcmFCNDNURml2Tk52a0cwZVpvWnQ5b2ZNM3ktR202OC14LXd3dEJKem1sWERPQjNLNm81MUhlLUEzd3VRdU9vc180VktjM2ZBNmJVQ01rdDJ5RkUwV1NFVEtNb0lrNFNmNTRwZWtYOVp5RlpweHYwZGMyYlZITUF0ZkJ5OTJYNGpTLTI0ZDZGNWs5emIxSHdZbzhyNlJ0OVlUXy1EaDlCalVRbDhRQktvYUpoZ3pISFBqZF9QcWJYQWtpZERvdU53RkxSWExKTDZUZ185dkF0QXJSSTdKZw?oc=5",
@@ -469,36 +574,6 @@
           "tab": "press",
           "published": "2024-03-20T07:00:00Z",
           "firstSeen": "2024-03-20T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "c8945fb4ee93",
-          "title": "Why I'm Still Playing My Nintendo Wii Over 15 Years Later",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84MFhjczROY1ZfaXI2VmFFRGFrWDd5SmpzM0dKZ3BEVm5hYUpIUlJIT1dBd0tCeGY3VmxWbEtlc0lZMHluRjFJSENvMURFaXhNRkhqa2JYdUZwekxPR3dDY2pKVjBpOUxLUzNZdw?oc=5",
-          "source": "Make Tech Easier",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2023-12-23T08:00:00Z",
-          "firstSeen": "2023-12-23T08:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "b09dc140a438",
-          "title": "50 Best Wii Games Of All Time",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yekw5V1lJQnRoci1YMnpQR2FVRzBiWmJLZlNOcG4tMWk1bHNnaGlYU2lTYW93al8xZDB4aThoNVJNWjVWWUpDYi1DejJiOW5QcWRCYnI4eVo5b09YXzRRZVFwY1lsWVdzcVhFTDRUUFNOajg?oc=5",
-          "source": "Nintendo Life",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2022-11-29T16:26:07Z",
-          "firstSeen": "2022-11-29T16:26:07Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -574,21 +649,6 @@
           "tab": "press",
           "published": "2017-10-16T20:21:07Z",
           "firstSeen": "2017-10-16T20:21:07Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "26437f139790",
-          "title": "Nintendo Wii price drop ahead of Wii U launch",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclM4TUdnN0ZlQXMyeWdoa2JiQkNJLXVxLW83RGJhdUMwNW1ONFRobzZwYXhCMlFzbjRFdHdLd2k2N1psNFpCUzJPZkJUa3ZESzV6anM5OGQ1YjFmelZOYjBUSTdrWW54QnRtYzAxQmIyUXlmLWZGUTN0TmotaVBxdQ?oc=5",
-          "source": "CBS News",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2012-10-15T07:00:00Z",
-          "firstSeen": "2012-10-15T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -748,10 +808,10 @@
       ]
     },
     "hackaday": {
-      "etag": "W/\"be5173758e88fc7a3637d6311fcefc2d\"",
-      "lastModified": "Tue, 01 Dec 2026 09:00:16 GMT",
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "etag": "W/\"cb76bd2f28f26c4bb1827f36e6ba500b\"",
+      "lastModified": "Wed, 02 Dec 2026 06:01:12 GMT",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -849,8 +909,8 @@
     "dolphin": {
       "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-01T10:50:57Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
+      "lastAttempt": "2026-12-02T08:57:36Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1101,8 +1161,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
-      "failures": 38,
+      "lastAttempt": "2026-12-02T08:57:36Z",
+      "failures": 39,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1400,8 +1460,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-01T10:50:57Z",
-      "failures": 38,
+      "lastAttempt": "2026-12-02T08:57:36Z",
+      "failures": 39,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

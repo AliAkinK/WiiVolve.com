@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T10:50:57Z",
+  "generatedAt": "2026-12-02T08:57:36Z",
   "sources": [
     {
       "id": "nintendolife",
@@ -8,12 +8,12 @@
       "tab": "press",
       "homepage": "https://www.nintendolife.com",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 4,
       "httpStatus": 200,
       "error": null,
-      "ms": 476
+      "ms": 651
     },
     {
       "id": "gonintendo",
@@ -21,12 +21,12 @@
       "tab": "press",
       "homepage": "https://gonintendo.com",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 1,
       "httpStatus": 200,
       "error": null,
-      "ms": 309
+      "ms": 236
     },
     {
       "id": "nintendoeverything",
@@ -34,12 +34,12 @@
       "tab": "press",
       "homepage": "https://nintendoeverything.com",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 1,
       "httpStatus": 200,
       "error": null,
-      "ms": 199
+      "ms": 201
     },
     {
       "id": "timeextension",
@@ -47,12 +47,12 @@
       "tab": "press",
       "homepage": "https://www.timeextension.com",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 1,
       "httpStatus": 200,
       "error": null,
-      "ms": 694
+      "ms": 601
     },
     {
       "id": "googlenews",
@@ -60,12 +60,12 @@
       "tab": "press",
       "homepage": "https://news.google.com/search?q=%22Nintendo%20Wii%22&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 12,
       "httpStatus": 200,
       "error": null,
-      "ms": 385
+      "ms": 481
     },
     {
       "id": "hackaday",
@@ -73,12 +73,12 @@
       "tab": "scene",
       "homepage": "https://hackaday.com/tag/wii/",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 2,
       "httpStatus": 200,
       "error": null,
-      "ms": 377
+      "ms": 366
     },
     {
       "id": "dolphin",
@@ -86,12 +86,12 @@
       "tab": "scene",
       "homepage": "https://dolphin-emu.org/blog/",
       "status": "ok",
-      "lastOk": "2026-12-01T10:50:57Z",
+      "lastOk": "2026-12-02T08:57:36Z",
       "failures": 0,
       "items": 3,
       "httpStatus": 304,
       "error": null,
-      "ms": 320
+      "ms": 309
     },
     {
       "id": "reddit-wii",
@@ -100,11 +100,11 @@
       "homepage": "https://www.reddit.com/r/wii/",
       "status": "down",
       "lastOk": "2026-11-17T13:19:10Z",
-      "failures": 38,
+      "failures": 39,
       "items": 3,
       "httpStatus": 404,
       "error": "HTTP 404",
-      "ms": 290
+      "ms": 246
     },
     {
       "id": "reddit-wiihacks",
@@ -113,11 +113,11 @@
       "homepage": "https://www.reddit.com/r/WiiHacks/",
       "status": "down",
       "lastOk": "2026-11-17T13:19:10Z",
-      "failures": 38,
+      "failures": 39,
       "items": 3,
       "httpStatus": 404,
       "error": "HTTP 404",
-      "ms": 76
+      "ms": 94
     }
   ],
   "summary": {
