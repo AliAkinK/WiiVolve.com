@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T08:57:36Z",
+  "generatedAt": "2026-12-03T11:28:53Z",
   "items": [
+    {
+      "id": "fbdfa0a0368a",
+      "title": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJjc0xrd1l3M2hLdENoWlJfZDBtMXRWcWxnb1BFZHVHdzl4UEUzc3RhbXNrSldpcGFRd2ZIWTF6NEZqLXpBdVI4N1FoRWV1M05NaURQN2RlRVp3bTlQUy16Qy05c2VUMGRsejdvMUFSZ0plZkZqbFYzUEJvTkR5aVpvbUxmMEc4Qkd3YnFxdkVyYlk3MHBuVzFnWQ?oc=5",
+      "source": "The Guardian",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-02T21:25:00Z",
+      "firstSeen": "2026-12-03T11:28:53Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "d8cf82c4b463",
       "title": "20 Years of Nintendo Wii: 10 Behind-The-Scenes Stories",
@@ -176,21 +191,6 @@
       "tab": "press",
       "published": "2026-11-19T22:01:46Z",
       "firstSeen": "2026-11-20T03:09:48Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "ca7e94ab4054",
-      "title": "The Nintendo Wii turns 20, and 2006 owes us an explanation",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xZExieTVpMDEyRlRzaVkzOGljcjdRc0VvV25RYlJQcnVPeWZuelhSTlRTcXdEZ3FORm9Uc1RtZGt4WGlCRktpWmh0V2NsWDFx?oc=5",
-      "source": "Digg",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-19T21:11:51Z",
-      "firstSeen": "2026-11-20T11:30:39Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -430,11 +430,11 @@
       "press": 19,
       "scene": 11
     },
-    "windowStart": "2026-11-18T08:57:36Z",
+    "windowStart": "2026-11-19T11:28:53Z",
     "completeSince": {
-      "all": "2026-11-19T08:00:00Z",
-      "press": "2026-11-19T08:00:00Z",
-      "scene": "2026-11-18T08:57:36Z"
+      "all": "2026-11-19T21:11:51Z",
+      "press": "2026-11-19T21:11:51Z",
+      "scene": "2026-11-19T11:28:53Z"
     }
   }
 }
