@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "2960797a9f73bb9711802c70b31f11706fdd1d25e9310ec6b577393897faa17c",
+  "signature": "944b1b8cb649d604c8f10c7c0df950a6cf1acc58c2f4cf0d02b8eb8631ee4e3f",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-04T16:57:19Z",
+  "lastWrite": "2026-12-04T23:53:09Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -208,7 +208,6 @@
     "ccdff246fc71": "2026-10-26T23:01:45Z",
     "ce3fa9d6925f": "2026-10-29T20:57:24Z",
     "ce7ceae701d8": "2026-01-22T08:00:00Z",
-    "cf1ef8f6dc13": "2026-02-18T08:00:00Z",
     "cf2a37c5d759": "2026-11-04T17:22:25Z",
     "cf81d239f637": "2026-11-09T18:44:56Z",
     "cff7d8b58fb1": "2026-06-08T07:00:00Z",
@@ -277,8 +276,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -286,19 +285,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Fri, 04 Dec 2026 06:47:00 -0000",
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "lastModified": "Fri, 04 Dec 2026 19:42:00 -0000",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"b04c142ccdb3dcb3788a925ec6a631f4\"",
-      "lastModified": "Fri, 04 Dec 2026 14:30:38 GMT",
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "etag": "W/\"85e7eae8b60d73418d711785b95b1f97\"",
+      "lastModified": "Fri, 04 Dec 2026 21:00:13 GMT",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -307,8 +306,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -317,8 +316,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -331,7 +330,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-04T15:16:46Z",
+          "published": "2026-12-04T15:23:27Z",
           "firstSeen": "2026-12-04T16:57:19Z",
           "excerpt": "",
           "matched": [
@@ -348,6 +347,36 @@
           "tab": "press",
           "published": "2026-12-02T22:09:01Z",
           "firstSeen": "2026-12-03T11:28:53Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "d8cf82c4b463",
+          "title": "20 Years of Nintendo Wii: 10 Behind-The-Scenes Stories",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IYjgyV3UzbWdYc1ZZQTg2eGtFZkRia0ZQV0VEVERXRnNEczBxX1lCOWo2UGY3eXpidEF2Z05vdzdrczl0VUFfVk5tN0EybnJFbFltMXdEeUFUaUFnYU5wRF9oWU9HQkVlb0JES2JKbUdyMDJDcE9J?oc=5",
+          "source": "The Game Business",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-30T09:30:40Z",
+          "firstSeen": "2026-11-30T21:23:36Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "09e611043617",
+          "title": "20 years on and it doesn’t seem like the Wii changed anything - Reader's Feature",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNjhvRlhsRC13WGdSTFZiUW1DbDhwOEVlRjk3a25yOWpRcGUxdHpQQm5tR0ZDWGNSNVp0blg0NWtDa1ZSRzVaSVlrRHNDUkk1amVHSHRyQWdCSFpHUUdkbVFvMENWcDU3WHVqMUI0UXVhOExuaEZNdXNURWVkZUZ6MjJabW4zZ1lIWXEyelFNb2ZoVENJUzhyeFJrN25WYlBtVGZ2bU1B0gGrAUFVX3lxTFBVdWlJZ0hHY2FEbkluV01GUU45Wjc3ZThMb1FJaVFqd3hzd3BxOTBQeU9nblBjWW5TTTJCUUpOekE2ZkI5bklhcGVLdGhTSVF2aUx1eUdybHRodVZlcUI1QmtsRkQtRW41dnAyeFVEN1RfOHZ2a2hUaEhDbzdiV0xYVEY5TWVOSzVfU2wxNEpmYzR5QzMwQ3JmQ1dwRDVHeTBIUVNQQUl4SW8zVQ?oc=5",
+          "source": "Metro.co.uk",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-28T02:00:00Z",
+          "firstSeen": "2026-11-28T10:20:47Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1043,46 +1072,16 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "d89fae8edf51",
-          "title": "20 years ago the Nintendo Wii changed everything — 9 wonderfully weird gadgets from the 2000s that put today’s AI slop to shame",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDlGemQ3VS1aVnptQ3c5QzlrQnk0dFhXQ2pxNlcxS2F3aTV1U0JhZFg0Qm1VZUxtbm9TVS1EVXYxYmtxYjc0Y2MyU05LYThOaXJWTkFSejRITDd3d29PVEhhZDJhY2Vpc2otcXdBTTdtTHZ6ajQ5WW9RQzBFWUlDUG9SVVpHVzd0Z0ptSWhOeU93WEFQUUVET2s4U3R6Q09oREwySTJCZ2YydHZHMHE5SkZlRWhfQQ?oc=5",
-          "source": "Tom's Guide",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-05-07T07:00:00Z",
-          "firstSeen": "2026-05-07T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "df0f5f87b17e",
-          "title": "A modded keychain-sized Nintendo Wii “Kawaii” runs full GameCube games without emulation",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMU5kSE8xYmZHRXpXd2xJVjVUSDVWVnY5MDdmYVR6cHdVbVJkUGszbjRWUEQzT3ZhU2R2cWU0amZWMEZ0SFZmV29mQ29BWkxpOGVJT1ZVODdHMjRXSW5iMkNGdnlNd0JHazA0V2Y0b040R1V1SmV2d2lvYVN4UTFEQndoVVFuVDRrb052TXdGeWRNY1dTMXhJbExRUVRPWXZuVDlMelR6RkZ4aVByVGU1cGVHVElJQU1feXlsNWZqcm9wb0xCN2FWTFNYVQ?oc=5",
-          "source": "Notebookcheck",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-05-06T07:00:00Z",
-          "firstSeen": "2026-05-06T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"3b7e50464a85b0f6e447e9130e99bfbb\"",
-      "lastModified": "Fri, 04 Dec 2026 06:01:08 GMT",
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "etag": "W/\"f8f4a8a406d8b30da20d8b254a659551\"",
+      "lastModified": "Fri, 04 Dec 2026 16:30:53 GMT",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": [
         {
@@ -1178,8 +1177,8 @@
     "dolphin": {
       "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-04T16:57:19Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
+      "lastOk": "2026-12-04T23:53:09Z",
+      "lastAttempt": "2026-12-04T23:53:09Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1430,8 +1429,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
-      "failures": 42,
+      "lastAttempt": "2026-12-04T23:53:09Z",
+      "failures": 43,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1729,8 +1728,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-04T16:57:19Z",
-      "failures": 42,
+      "lastAttempt": "2026-12-04T23:53:09Z",
+      "failures": 43,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

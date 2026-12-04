@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T16:57:19Z",
+  "generatedAt": "2026-12-04T23:53:09Z",
   "items": [
     {
       "id": "30f857ac0a4c",
@@ -10,7 +10,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-04T15:16:46Z",
+      "published": "2026-12-04T15:23:27Z",
       "firstSeen": "2026-12-04T16:57:19Z",
       "excerpt": "",
       "matched": [
@@ -137,36 +137,6 @@
       ]
     },
     {
-      "id": "3310a6f9aced",
-      "title": "The last 20 years of Wii had something for everybody",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWdfSFpEWGVIODVHR2lDejcyZThacTZTc0tWN1dlQmhkUHUzU0pjWFNkbDN6SU55bG53eXYwSVZFZ1VhQzFHMi0wUjJERGlIekI0b0thWGZvR1JsRWp6Y3c1MU45NmNfRmRwMDU1aF9SU3dXZExwcjNVSjZmaUNOODlfeTVtMzlnS3ZvNEJxRVkwTC1CZjFZem1n?oc=5",
-      "source": "Nintendo Wire",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-20T20:06:53Z",
-      "firstSeen": "2026-11-20T20:10:31Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "67d0b352f5c8",
-      "title": "Wii Play Tops the 20 Best-Selling Wii Games of All Time in the US, Beating Mario Kart Wii and Super Mario Galaxy",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdXVJR1NNVEU2d3ZnOTkzQmhjYXN0QmFJaktWMlNNV2xXRVNydGt0Wm5tM1RGenl3THQ3TjZZRWlVeS13S19mdThoWXJNNlJHWkhpMEdSUHg0NWU4S05XM2I2d2ZMQzBJbVdDMkxkLVpxSDZFcW1sT05ZdnBiejhYeC1XQUVIQUM0NFcyVGF3SXhpYjVnajFNTHRsMk4xejJLNlllT2M0TW1IY1MwbTFaYTZfQ2V6ZF9NUkRKNTRKZnVZS2J5VkZVaWRoN0wzM2s?oc=5",
-      "source": "OtakuKart",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-20T18:11:13Z",
-      "firstSeen": "2026-11-20T20:10:31Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "7c71f3b69200",
       "title": "Top 20 Best-Selling Wii Games Of All Time Revealed (US)",
       "url": "https://www.nintendolife.com/news/2026/11/top-20-best-selling-wii-games-of-all-time-revealed-us",
@@ -286,6 +256,18 @@
       "matched": []
     },
     {
+      "id": "fc67f3e5c8a7",
+      "title": "Wii Sports Blue Tennis Court (No HUD)",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/",
+      "source": "r/wii",
+      "sourceId": "reddit-wii",
+      "tab": "scene",
+      "published": "2026-11-17T01:01:53Z",
+      "firstSeen": "2026-11-17T03:49:08Z",
+      "excerpt": "Here's the blue tennis court from Wii Sports without the HUD. It's the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads",
+      "matched": []
+    },
+    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -399,6 +381,18 @@
       "matched": []
     },
     {
+      "id": "d547d3c4596f",
+      "title": "Rise of the Triforce",
+      "url": "https://dolphin-emu.org/blog/2026/02/16/rise-of-the-triforce/",
+      "source": "Dolphin Emulator",
+      "sourceId": "dolphin",
+      "tab": "scene",
+      "published": "2026-02-16T19:52:49Z",
+      "firstSeen": "2026-02-16T19:52:49Z",
+      "excerpt": "During the rapid technological advancements of the early 1990s, the video game industry was on the cusp of a massive addition - another dimension. With console shenanigans like the Super FX chip giving players a taste…",
+      "matched": []
+    },
+    {
       "id": "e8fe48d4d728",
       "title": "Ordering Pizza On The Nintendo Wii (Again)",
       "url": "https://hackaday.com/2026/01/22/ordering-pizza-on-the-nintendo-wii-again/",
@@ -421,14 +415,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 17,
-      "scene": 13
+      "press": 15,
+      "scene": 15
     },
-    "windowStart": "2026-11-20T16:57:19Z",
+    "windowStart": "2026-11-20T23:53:09Z",
     "completeSince": {
-      "all": "2026-11-20T16:57:19Z",
-      "press": "2026-11-20T16:57:19Z",
-      "scene": "2026-11-20T16:57:19Z"
+      "all": "2026-11-20T23:53:09Z",
+      "press": "2026-11-20T23:53:09Z",
+      "scene": "2026-11-20T23:53:09Z"
     }
   }
 }

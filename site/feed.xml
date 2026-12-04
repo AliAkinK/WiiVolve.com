@@ -5,14 +5,14 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 16:57:19 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 23:53:09 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>PS5 vs Wii Sales Comparison - October 2026</title>
 <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakhTWnJ2YjRjWS1XT05WbVk2MUk2MGpvTFY0ZjN4QlFjTVhmZVhOM2ZYeThhWF9IZGFSRVN2Y20yVWZEV0VUOWhCS3N2RFVJcDFYcktmZ3drTHFmSkJvX213MFZlR2VjZGRmWHVoNXh0YThqYTNNOFRudm05REpQUlVGSVlJZEg3?oc=5</link>
 <guid isPermaLink="false">30f857ac0a4c</guid>
-<pubDate>Fri, 04 Dec 2026 15:16:46 GMT</pubDate>
+<pubDate>Fri, 04 Dec 2026 15:23:27 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">VGChartz</source>
 <category>press</category>
 </item>
@@ -79,22 +79,6 @@
 <guid isPermaLink="false">7d7d2dd4e0ee</guid>
 <pubDate>Sat, 21 Nov 2026 08:00:00 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">VGChartz</source>
-<category>press</category>
-</item>
-<item>
-<title>The last 20 years of Wii had something for everybody</title>
-<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWdfSFpEWGVIODVHR2lDejcyZThacTZTc0tWN1dlQmhkUHUzU0pjWFNkbDN6SU55bG53eXYwSVZFZ1VhQzFHMi0wUjJERGlIekI0b0thWGZvR1JsRWp6Y3c1MU45NmNfRmRwMDU1aF9SU3dXZExwcjNVSjZmaUNOODlfeTVtMzlnS3ZvNEJxRVkwTC1CZjFZem1n?oc=5</link>
-<guid isPermaLink="false">3310a6f9aced</guid>
-<pubDate>Fri, 20 Nov 2026 20:06:53 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Nintendo Wire</source>
-<category>press</category>
-</item>
-<item>
-<title>Wii Play Tops the 20 Best-Selling Wii Games of All Time in the US, Beating Mario Kart Wii and Super Mario Galaxy</title>
-<link>https://news.google.com/rss/articles/CBMizwFBVV95cUxOdXVJR1NNVEU2d3ZnOTkzQmhjYXN0QmFJaktWMlNNV2xXRVNydGt0Wm5tM1RGenl3THQ3TjZZRWlVeS13S19mdThoWXJNNlJHWkhpMEdSUHg0NWU4S05XM2I2d2ZMQzBJbVdDMkxkLVpxSDZFcW1sT05ZdnBiejhYeC1XQUVIQUM0NFcyVGF3SXhpYjVnajFNTHRsMk4xejJLNlllT2M0TW1IY1MwbTFaYTZfQ2V6ZF9NUkRKNTRKZnVZS2J5VkZVaWRoN0wzM2s?oc=5</link>
-<guid isPermaLink="false">67d0b352f5c8</guid>
-<pubDate>Fri, 20 Nov 2026 18:11:13 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">OtakuKart</source>
 <category>press</category>
 </item>
 <item>
@@ -178,6 +162,15 @@
 <category>scene</category>
 </item>
 <item>
+<title>Wii Sports Blue Tennis Court (No HUD)</title>
+<link>https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/</link>
+<guid isPermaLink="false">fc67f3e5c8a7</guid>
+<pubDate>Tue, 17 Nov 2026 01:01:53 GMT</pubDate>
+<description>Here&#39;s the blue tennis court from Wii Sports without the HUD. It&#39;s the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads</description>
+<source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
+<category>scene</category>
+</item>
+<item>
 <title>Channels showing instead of games - is the hard drive done?</title>
 <link>https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/</link>
 <guid isPermaLink="false">0164edd0ebb3</guid>
@@ -255,6 +248,15 @@
 <guid isPermaLink="false">401d1b3ef4a8</guid>
 <pubDate>Thu, 12 Mar 2026 05:07:10 GMT</pubDate>
 <description>Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…</description>
+<source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
+<category>scene</category>
+</item>
+<item>
+<title>Rise of the Triforce</title>
+<link>https://dolphin-emu.org/blog/2026/02/16/rise-of-the-triforce/</link>
+<guid isPermaLink="false">d547d3c4596f</guid>
+<pubDate>Mon, 16 Feb 2026 19:52:49 GMT</pubDate>
+<description>During the rapid technological advancements of the early 1990s, the video game industry was on the cusp of a massive addition - another dimension. With console shenanigans like the Super FX chip giving players a taste…</description>
 <source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
 <category>scene</category>
 </item>
