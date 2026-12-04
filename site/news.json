@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T07:52:26Z",
+  "generatedAt": "2026-12-04T16:57:19Z",
   "items": [
+    {
+      "id": "30f857ac0a4c",
+      "title": "PS5 vs Wii Sales Comparison - October 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakhTWnJ2YjRjWS1XT05WbVk2MUk2MGpvTFY0ZjN4QlFjTVhmZVhOM2ZYeThhWF9IZGFSRVN2Y20yVWZEV0VUOWhCS3N2RFVJcDFYcktmZ3drTHFmSkJvX213MFZlR2VjZGRmWHVoNXh0YThqYTNNOFRudm05REpQUlVGSVlJZEg3?oc=5",
+      "source": "VGChartz",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-04T15:16:46Z",
+      "firstSeen": "2026-12-04T16:57:19Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "fbdfa0a0368a",
       "title": "The Wii was much more than virtual bowling - who could forget the spanking game?",
@@ -10,7 +25,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-02T15:00:00Z",
+      "published": "2026-12-02T22:09:01Z",
       "firstSeen": "2026-12-03T11:28:53Z",
       "excerpt": "",
       "matched": [
@@ -70,7 +85,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-11-26T01:00:00Z",
+      "published": "2026-11-26T08:00:00Z",
       "firstSeen": "2026-11-26T04:59:19Z",
       "excerpt": "",
       "matched": [
@@ -145,36 +160,6 @@
       "via": "Google News",
       "tab": "press",
       "published": "2026-11-20T18:11:13Z",
-      "firstSeen": "2026-11-20T20:10:31Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "72b48e2b2d69",
-      "title": "Somehow, Twilight Princess was not the best-selling Zelda game on Wii in the US – and it wasn't Skyward Sword either",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRmoteUE2WS1yR0pra204SjNWbHRJVFdINHduRl9sbHZLeXZRY0dMcjNIZFFWZDAzRWhvd1BJQnM1aGtkWXlrN2NBSUVRVnplekpsUmU4U3Z2aGNRZ1dNaWZlNUxydGJzcWRNSXFtTVR0c0xxRXhCWFpVN1ZSdl9vZTVsaGN4WGM5UkViMW94dW9IcXk0a2tCVkpWNXJHekJIZHhNYVdkeHJTdHpZVUJmQVFPeUZQT0dZRjNDazhIanM2ZlBBaHNRMzRUbGljSTBaTUw5Qy1kcEVTUUdMUVA4R0MzNnNpLUJlSUlDSWFOMk9ORlQyV25JTm5B?oc=5",
-      "source": "GamesRadar+",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-20T12:52:36Z",
-      "firstSeen": "2026-11-20T20:10:31Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "6d2797f26f50",
-      "title": "The Nintendo Wii turns 20: a brief look back at its hacking scene",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNby1rUDBMSjh0dDBvYVEyTjNPSWFNNE45RnBIR1N3R0Z6RzVNdS1zakF2VEVoem5lWmZsR2txMDJ4LWtwOGk1Mi1GZmRhakotU0NaREJhU0ZkTGVGTnJKTHB3ekd5R2tieE1GQTRCOXdQZU8xTTVITm1OZXpGMnpzbVBYaHNpRk5nUW16SnpnM3lMWjdJek9Pa3dIeXIwZw?oc=5",
-      "source": "GBAtemp",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-20T10:07:37Z",
       "firstSeen": "2026-11-20T20:10:31Z",
       "excerpt": "",
       "matched": [
@@ -352,6 +337,18 @@
       "matched": []
     },
     {
+      "id": "5db4ffa8faf7",
+      "title": "New to Wii modding",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtm8ad/new_to_wii_modding/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T16:28:22Z",
+      "firstSeen": "2026-11-12T01:31:35Z",
+      "excerpt": "Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…",
+      "matched": []
+    },
+    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -424,14 +421,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 18,
-      "scene": 12
+      "press": 17,
+      "scene": 13
     },
-    "windowStart": "2026-11-20T07:52:26Z",
+    "windowStart": "2026-11-20T16:57:19Z",
     "completeSince": {
-      "all": "2026-11-20T07:52:26Z",
-      "press": "2026-11-20T07:52:26Z",
-      "scene": "2026-11-20T07:52:26Z"
+      "all": "2026-11-20T16:57:19Z",
+      "press": "2026-11-20T16:57:19Z",
+      "scene": "2026-11-20T16:57:19Z"
     }
   }
 }
