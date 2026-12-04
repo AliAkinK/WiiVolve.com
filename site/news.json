@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T11:28:53Z",
+  "generatedAt": "2026-12-04T07:52:26Z",
   "items": [
     {
       "id": "fbdfa0a0368a",
-      "title": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
+      "title": "The Wii was much more than virtual bowling - who could forget the spanking game?",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJjc0xrd1l3M2hLdENoWlJfZDBtMXRWcWxnb1BFZHVHdzl4UEUzc3RhbXNrSldpcGFRd2ZIWTF6NEZqLXpBdVI4N1FoRWV1M05NaURQN2RlRVp3bTlQUy16Qy05c2VUMGRsejdvMUFSZ0plZkZqbFYzUEJvTkR5aVpvbUxmMEc4Qkd3YnFxdkVyYlk3MHBuVzFnWQ?oc=5",
       "source": "The Guardian",
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-02T21:25:00Z",
+      "published": "2026-12-02T15:00:00Z",
       "firstSeen": "2026-12-03T11:28:53Z",
       "excerpt": "",
       "matched": [
@@ -182,21 +182,6 @@
       ]
     },
     {
-      "id": "ed9ac1aab517",
-      "title": "Nintendo Wii Turns 20 Years Old on November 19",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOWtlSTRIUWVnenkyN29xcEVpS1NKRG5qYTRkNXJLVUVNUnJMU3JjVWk1V0ZYMWZ3c0dsTExrLXZKZ1JfSEk1LUZFMllqLVNkMjVDTDVJQnVmOGFfbjJmMEV1VXlwenpiSHNJbQ?oc=5",
-      "source": "Happy Gamer",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-19T22:01:46Z",
-      "firstSeen": "2026-11-20T03:09:48Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "7c71f3b69200",
       "title": "Top 20 Best-Selling Wii Games Of All Time Revealed (US)",
       "url": "https://www.nintendolife.com/news/2026/11/top-20-best-selling-wii-games-of-all-time-revealed-us",
@@ -301,6 +286,18 @@
       "published": "2026-11-17T02:20:28Z",
       "firstSeen": "2026-11-17T03:49:08Z",
       "excerpt": "This is my in-game cutscene system, called the Arcroarts Animation System. It's part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…",
+      "matched": []
+    },
+    {
+      "id": "1fc973eea2dc",
+      "title": "Here's every documented way the Wii hurt people (iceberg)",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
+      "source": "r/wii",
+      "sourceId": "reddit-wii",
+      "tab": "scene",
+      "published": "2026-11-17T01:06:35Z",
+      "firstSeen": "2026-11-17T03:49:08Z",
+      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
       "matched": []
     },
     {
@@ -427,14 +424,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 19,
-      "scene": 11
+      "press": 18,
+      "scene": 12
     },
-    "windowStart": "2026-11-19T11:28:53Z",
+    "windowStart": "2026-11-20T07:52:26Z",
     "completeSince": {
-      "all": "2026-11-19T21:11:51Z",
-      "press": "2026-11-19T21:11:51Z",
-      "scene": "2026-11-19T11:28:53Z"
+      "all": "2026-11-20T07:52:26Z",
+      "press": "2026-11-20T07:52:26Z",
+      "scene": "2026-11-20T07:52:26Z"
     }
   }
 }
