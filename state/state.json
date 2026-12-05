@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "7ca367cd66fab917f5d7465850eee36521b15b3d4db2f14f6e0994cf50fe9ab1",
+  "signature": "3b9ab27a42d0ea88661872eeaebe302d445b51ea18191e099b3d9d0ef97d1e0c",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-05T07:39:46Z",
+  "lastWrite": "2026-12-05T17:10:23Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -12,6 +12,7 @@
     "0291d2808adc": "2026-02-11T08:00:00Z",
     "02978689e25e": "2026-11-19T12:50:56Z",
     "02d66da1e53e": "2026-04-09T07:00:00Z",
+    "02eaa5aa4f61": "2026-05-20T07:00:00Z",
     "0313915f64ad": "2026-11-10T02:04:23Z",
     "035ea998421a": "2026-11-19T21:29:19Z",
     "03e6a7a6c088": "2026-11-06T00:12:19Z",
@@ -54,7 +55,6 @@
     "30f38c38ed8e": "2026-11-07T22:42:52Z",
     "30f857ac0a4c": "2026-12-04T16:57:19Z",
     "3195ae4b1ddb": "2026-11-02T05:05:03Z",
-    "32642ed5cb9a": "2026-04-10T07:00:00Z",
     "3278e67fa31f": "2026-11-04T17:22:25Z",
     "329b3177e34a": "2026-11-12T23:41:04Z",
     "32f2d0856256": "2026-09-04T07:00:00Z",
@@ -101,6 +101,7 @@
     "500b2acd2d91": "2026-04-21T07:00:00Z",
     "503a2e2d8b96": "2026-11-04T17:22:25Z",
     "52d8ab6f5ff6": "2026-08-16T07:00:00Z",
+    "53f154a3d8dd": "2026-08-07T07:00:00Z",
     "549e7180d4b2": "2026-11-12T18:17:17Z",
     "54d8aafa577b": "2026-11-09T07:56:44Z",
     "5579c2f30ee4": "2025-05-14T17:30:57Z",
@@ -116,6 +117,7 @@
     "61dc30e4d790": "2026-11-12T01:31:35Z",
     "620060c0666c": "2026-11-12T01:31:35Z",
     "638735edad10": "2026-11-15T13:36:44Z",
+    "65baf2999569": "2025-12-17T08:00:00Z",
     "66ff83a6dc66": "2026-11-13T06:39:18Z",
     "67d0b352f5c8": "2026-11-20T20:10:31Z",
     "67f8d841da4f": "2026-10-27T03:24:20Z",
@@ -274,8 +276,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -283,19 +285,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sat, 05 Dec 2026 03:11:00 -0000",
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "lastModified": "Sat, 05 Dec 2026 17:09:00 -0000",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"272e8f57eb8043df5c70424146112974\"",
-      "lastModified": "Sat, 05 Dec 2026 05:50:39 GMT",
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "etag": "W/\"8d41287c6cc6caca8e7eea5987079164\"",
+      "lastModified": "Sat, 05 Dec 2026 13:00:45 GMT",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -304,8 +306,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -314,8 +316,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -343,7 +345,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-02T18:45:49Z",
+          "published": "2026-12-03T13:58:00Z",
           "firstSeen": "2026-12-03T11:28:53Z",
           "excerpt": "",
           "matched": [
@@ -712,6 +714,22 @@
           ]
         },
         {
+          "id": "53f154a3d8dd",
+          "title": "Turns out you can use a Nintendo Wii Nunchuk as a macropad, and it may be the geekiest tool I need",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjJyMXk2TExxZ2s3NjluZ1l2YzVaclpQa3pYMG9iTmdURDRRY1loSFBNNWtNblJGczJkUzZCWmVnNGNQOEZGMk41MzNHSDNCM0ZfbV9keFVlU1lzaTRMcUlVaURTcnl0V05YczVkekIzcFFKRDI5MGxsRDZiNEZOSHJTbEhlLWZaazdyUUVIR2tMOEVvd2lZ?oc=5",
+          "source": "Yahoo Tech",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-07T07:00:00Z",
+          "firstSeen": "2026-08-07T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii",
+            "Nunchuk"
+          ]
+        },
+        {
           "id": "e95702fb9281",
           "title": "‘Retro Game Master’ Shinya Arino Makes Fans Feel Ancient As Wii Games Up For Consideration",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXd1c3pxRmctMVZoZTl4MGhBR2hfdkJ0QXA5Y0lMM2Q5ZGVteTB5Rk9ocTc2ajJjRlhDeFY2dEdwdUVZVjBQWUlJOGtmVXZITWJWSERrNE5pWW93RU5fMHpqdzY1dnFhZVFpM2xwd0YzN19kVWRtTU5PRlZqYVNVSlFsSzNrYjJVWksxZmRZVnJGUEw2UGdZMmxLN1hrYm1wQzF6WTJGcGVZa0Y0WU1ORGp5SWFab01OWUE?oc=5",
@@ -719,7 +737,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-08-01T07:00:00Z",
+          "published": "2026-08-02T07:00:00Z",
           "firstSeen": "2026-08-02T07:00:00Z",
           "excerpt": "",
           "matched": [
@@ -1055,29 +1073,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "d89fae8edf51",
-          "title": "20 years ago the Nintendo Wii changed everything — 9 wonderfully weird gadgets from the 2000s that put today’s AI slop to shame",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDlGemQ3VS1aVnptQ3c5QzlrQnk0dFhXQ2pxNlcxS2F3aTV1U0JhZFg0Qm1VZUxtbm9TVS1EVXYxYmtxYjc0Y2MyU05LYThOaXJWTkFSejRITDd3d29PVEhhZDJhY2Vpc2otcXdBTTdtTHZ6ajQ5WW9RQzBFWUlDUG9SVVpHVzd0Z0ptSWhOeU93WEFQUUVET2s4U3R6Q09oREwySTJCZ2YydHZHMHE5SkZlRWhfQQ?oc=5",
-          "source": "Tom's Guide",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-05-07T07:00:00Z",
-          "firstSeen": "2026-05-07T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"1cccb22675c41f6ce04d4682fe71208d\"",
-      "lastModified": "Fri, 04 Dec 2026 23:34:54 GMT",
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "etag": "W/\"acbfb045348650b3d13af3fc927d4518\"",
+      "lastModified": "Sat, 05 Dec 2026 15:00:40 GMT",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1175,8 +1178,8 @@
     "dolphin": {
       "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-05T07:39:46Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
+      "lastOk": "2026-12-05T17:10:23Z",
+      "lastAttempt": "2026-12-05T17:10:23Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1427,8 +1430,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
-      "failures": 44,
+      "lastAttempt": "2026-12-05T17:10:23Z",
+      "failures": 45,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1726,8 +1729,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-05T07:39:46Z",
-      "failures": 44,
+      "lastAttempt": "2026-12-05T17:10:23Z",
+      "failures": 45,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

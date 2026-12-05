@@ -28,7 +28,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJjc0xrd1l3M2hLdENoWlJfZDBtMXRWcWxnb1BFZHVHdzl4UEUzc3RhbXNrSldpcGFRd2ZIWTF6NEZqLXpBdVI4N1FoRWV1M05NaURQN2RlRVp3bTlQUy16Qy05c2VUMGRsejdvMUFSZ0plZkZqbFYzUEJvTkR5aVpvbUxmMEc4Qkd3YnFxdkVyYlk3MHBuVzFnWQ?oc=5",
       "title": "The Wii was much more than virtual bowling - who could forget the spanking game?",
       "content_text": "The Wii was much more than virtual bowling - who could forget the spanking game?",
-      "date_published": "2026-12-02T18:45:49Z",
+      "date_published": "2026-12-03T13:58:00Z",
       "authors": [
         {
           "name": "The Guardian"
@@ -122,21 +122,6 @@
       "authors": [
         {
           "name": "Nintendo Life"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
-      "id": "7d7d2dd4e0ee",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVl81T2J4bVhwdXpmV0JUMlFtNUN6MG9faFY3T0txZEk4QVZFLXB2aFZtd1ZBVFRvQzZHNFl5a3MtMnRXUWNvTEVhVUtudTN0bEUyZDNyUklJcWpveHhleE9TRFdSSWZYT1J3ckI3cGx5cHU5TG5YMG5JOXlMcUlaVE9ncEhyY2dIczdjejdzblN1dURHdkRF?oc=5",
-      "title": "Nintendo Wii Turns 20, Top 10 Best-Selling Wii Games - Sales",
-      "content_text": "Nintendo Wii Turns 20, Top 10 Best-Selling Wii Games - Sales",
-      "date_published": "2026-11-21T08:00:00Z",
-      "authors": [
-        {
-          "name": "VGChartz"
         }
       ],
       "tags": [
@@ -359,6 +344,21 @@
       "title": "New to Wii modding",
       "content_text": "Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…",
       "date_published": "2026-11-11T16:28:22Z",
+      "authors": [
+        {
+          "name": "r/WiiHacks"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "329b3177e34a",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "content_text": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "date_published": "2026-11-11T16:07:46Z",
       "authors": [
         {
           "name": "r/WiiHacks"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:39:46Z",
+  "generatedAt": "2026-12-05T17:10:23Z",
   "items": [
     {
       "id": "30f857ac0a4c",
@@ -25,7 +25,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-02T18:45:49Z",
+      "published": "2026-12-03T13:58:00Z",
       "firstSeen": "2026-12-03T11:28:53Z",
       "excerpt": "",
       "matched": [
@@ -117,21 +117,6 @@
       "published": "2026-11-21T16:00:00Z",
       "firstSeen": "2026-11-21T17:28:20Z",
       "excerpt": "SWiitching it up. Many people reading this will have a Wii in the house. Even if it's collecting dust in the cupboard after launching 20 years ago, there's over 100 million of the things out in the wild, so the chances…",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "7d7d2dd4e0ee",
-      "title": "Nintendo Wii Turns 20, Top 10 Best-Selling Wii Games - Sales",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVl81T2J4bVhwdXpmV0JUMlFtNUN6MG9faFY3T0txZEk4QVZFLXB2aFZtd1ZBVFRvQzZHNFl5a3MtMnRXUWNvTEVhVUtudTN0bEUyZDNyUklJcWpveHhleE9TRFdSSWZYT1J3ckI3cGx5cHU5TG5YMG5JOXlMcUlaVE9ncEhyY2dIczdjejdzblN1dURHdkRF?oc=5",
-      "source": "VGChartz",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-21T08:00:00Z",
-      "firstSeen": "2026-11-21T17:28:20Z",
-      "excerpt": "",
       "matched": [
         "Wii"
       ]
@@ -331,6 +316,18 @@
       "matched": []
     },
     {
+      "id": "329b3177e34a",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T16:07:46Z",
+      "firstSeen": "2026-11-12T23:41:04Z",
+      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "matched": []
+    },
+    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -415,14 +412,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 15,
-      "scene": 15
+      "press": 14,
+      "scene": 16
     },
-    "windowStart": "2026-11-21T07:39:46Z",
+    "windowStart": "2026-11-21T17:10:23Z",
     "completeSince": {
-      "all": "2026-11-21T07:39:46Z",
-      "press": "2026-11-21T07:39:46Z",
-      "scene": "2026-11-21T07:39:46Z"
+      "all": "2026-11-21T17:10:23Z",
+      "press": "2026-11-21T17:10:23Z",
+      "scene": "2026-11-21T17:10:23Z"
     }
   }
 }
