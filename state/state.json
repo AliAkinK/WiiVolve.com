@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "f104bcfea9f3e7ef0d23ad429d5e4077724386abc3934f480c54f2c85f85df86",
+  "signature": "2486e7d997e8a63d61a779f719ec84f1e8ca73db34e645bfa523575927a9f74a",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-06T03:56:26Z",
+  "lastWrite": "2026-12-06T13:25:13Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -12,7 +12,6 @@
     "0291d2808adc": "2026-02-11T08:00:00Z",
     "02978689e25e": "2026-11-19T12:50:56Z",
     "02d66da1e53e": "2026-04-09T07:00:00Z",
-    "02eaa5aa4f61": "2026-05-20T07:00:00Z",
     "0313915f64ad": "2026-11-10T02:04:23Z",
     "035ea998421a": "2026-11-19T21:29:19Z",
     "03e6a7a6c088": "2026-11-06T00:12:19Z",
@@ -73,7 +72,6 @@
     "3e41b7590ec0": "2026-11-27T08:22:40Z",
     "3e5281bf97d2": "2024-09-04T16:35:36Z",
     "3f3f53daab5f": "2026-10-27T18:42:22Z",
-    "3fa361f40dbc": "2026-09-02T07:00:00Z",
     "3fbd14de8f0f": "2026-07-20T07:00:00Z",
     "401d1b3ef4a8": "2026-03-12T05:07:10Z",
     "4180cb0161c6": "2026-11-10T09:44:52Z",
@@ -117,10 +115,10 @@
     "61dc30e4d790": "2026-11-12T01:31:35Z",
     "620060c0666c": "2026-11-12T01:31:35Z",
     "638735edad10": "2026-11-15T13:36:44Z",
-    "65baf2999569": "2025-12-17T08:00:00Z",
     "66ff83a6dc66": "2026-11-13T06:39:18Z",
     "67d0b352f5c8": "2026-11-20T20:10:31Z",
     "67f8d841da4f": "2026-10-27T03:24:20Z",
+    "6826aac870a4": "2026-02-27T08:00:00Z",
     "6845a1ed1876": "2026-11-12T23:41:04Z",
     "68973704707b": "2026-11-12T01:31:35Z",
     "6937c8d0dd8a": "2026-11-02T00:53:19Z",
@@ -129,6 +127,7 @@
     "6ab5c217cb95": "2026-11-04T23:23:40Z",
     "6c29995aae56": "2026-11-12T01:31:35Z",
     "6d2797f26f50": "2026-11-20T20:10:31Z",
+    "6e44a82fedc5": "2026-12-06T13:25:13Z",
     "6ecef8c0ea47": "2026-11-07T07:06:17Z",
     "706ce60a44f7": "2026-11-04T17:22:25Z",
     "72b48e2b2d69": "2026-11-20T20:10:31Z",
@@ -197,12 +196,14 @@
     "c2eb372083c5": "2026-11-08T21:08:08Z",
     "c3bd1ae6311e": "2026-04-09T07:00:00Z",
     "c4447fc8744e": "2026-04-09T07:00:00Z",
+    "c4bc81dc1cab": "2026-08-01T07:00:00Z",
     "c4d763faa6bf": "2026-11-12T23:41:04Z",
     "c515348091a6": "2026-11-01T21:08:05Z",
     "c534ee37d865": "2023-05-26T23:19:02Z",
     "c64dde292934": "2026-10-30T04:07:07Z",
     "c68c9300fef4": "2026-03-13T07:00:00Z",
     "c79d217e529d": "2026-11-04T23:23:40Z",
+    "c9a471a7c945": "2026-01-22T08:00:00Z",
     "ca7e94ab4054": "2026-11-20T11:30:39Z",
     "cac75d39f101": "2026-08-25T07:00:00Z",
     "cc76d5bf4d8d": "2026-11-16T09:37:05Z",
@@ -265,7 +266,6 @@
     "f9d6ed4a214f": "2026-02-01T08:00:00Z",
     "fa73389bb2f7": "2026-11-02T14:57:02Z",
     "fb344aa21b7e": "2026-10-29T12:32:03Z",
-    "fb357bed4bfa": "2026-01-23T08:00:00Z",
     "fb83e95561d7": "2026-09-10T07:00:00Z",
     "fb86d2986c4e": "2026-11-12T18:17:17Z",
     "fbdfa0a0368a": "2026-12-03T11:28:53Z",
@@ -277,8 +277,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -286,19 +286,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sat, 05 Dec 2026 20:10:00 -0000",
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "lastModified": "Sun, 06 Dec 2026 06:09:00 -0000",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"21e9f027369f05e7d518707c84a50c2c\"",
-      "lastModified": "Sat, 05 Dec 2026 23:00:14 GMT",
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "etag": "W/\"2a2c32df10dc8b0bc6b400f09d66390e\"",
+      "lastModified": "Sun, 06 Dec 2026 08:42:00 GMT",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -307,8 +307,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -317,12 +317,27 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "6e44a82fedc5",
+          "title": "Nintendo’s great gamble: The Wii at 20",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5",
+          "source": "thumbsticks.com",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-06T12:08:10Z",
+          "firstSeen": "2026-12-06T13:25:13Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "30f857ac0a4c",
           "title": "PS5 vs Wii Sales Comparison - October 2026",
@@ -331,7 +346,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-04T15:23:27Z",
+          "published": "2026-12-04T15:09:38Z",
           "firstSeen": "2026-12-04T16:57:19Z",
           "excerpt": "",
           "matched": [
@@ -625,21 +640,6 @@
           ]
         },
         {
-          "id": "3fa361f40dbc",
-          "title": "Metal Canary Heading to Nintendo Wii September 12th",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEVtRUFtYjdHdHM5QUdnd01fV1NGaGJNTEZUYUFaOFRaNGpVaXRZSEc5d3pCNzlpU3BDUmtXUjdvY2dUX3BhUVVxT3lYSUlYcUJVYVNhbDhRY2tJOFMyOHBuQUlDV2Z2NFpFOUZkUVR0MzIyanBvTGNHV2I2OXpwX2FDYUx0R0duRXpfSHZ1R1FHOVU?oc=5",
-          "source": "GoNintendo",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-09-02T07:00:00Z",
-          "firstSeen": "2026-09-02T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "95133b06dbf6",
           "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
@@ -723,8 +723,23 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-08-02T07:00:00Z",
+          "published": "2026-08-01T07:00:00Z",
           "firstSeen": "2026-08-02T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "c4bc81dc1cab",
+          "title": "GameCube Sales Inspired the Nintendo Wii and DS, Says Miyamoto",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajlyeFgyVVNNTUVjbEZnQmNVeWo5ZWctU0N3bFZkV0tDaHl3a2xkSEJUNllnLWtIR1NMOGtOLW1EVVZjS251Ny1RVUEzSDE1cXlMa0pQdUI1WS1RbkFTMXRKODVGVzJKVEhTcDF6ZUZNSkxWcXdDNkhTWS1kVHowOGdOOGM3U0VuZFhaRTNEVEpiMnc?oc=5",
+          "source": "Insider Gaming",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-01T07:00:00Z",
+          "firstSeen": "2026-08-01T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1059,29 +1074,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "02eaa5aa4f61",
-          "title": "'Our ambitions are as big as the Wii:' How the Nex Playground is targeting the global market",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1c3UW05RWF6bUlCSFRXNEZ4UW4zOUY3NkQydXpDY0Z4TXlSOGRhem9TYUU3emRWdlNHR0o1V0toREJMdWYwNUhibDhUa1pQZ3NmZVhSVWUtVzBWN3p1ejN6bWtJUXVjRjRoQzFRWjNzbkdYVXR6SWJtdnVpZENZRTBIU2VOY0Z4Xy13ZjNLLTlxblBuY2otZ25LdW1uQnVZZk1NcWIwa2tiQzF2Y0huNmFiWUN0XzlPWG1Teg?oc=5",
-          "source": "Game Developer",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-05-20T07:00:00Z",
-          "firstSeen": "2026-05-20T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"8865907e63ad20d90a66d8e4a7ef4931\"",
-      "lastModified": "Sun, 06 Dec 2026 03:00:10 GMT",
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "etag": "W/\"97e911975dd974c60efa97c8a830fe39\"",
+      "lastModified": "Sun, 06 Dec 2026 13:03:14 GMT",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1179,8 +1179,8 @@
     "dolphin": {
       "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-06T03:56:26Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
+      "lastOk": "2026-12-06T13:25:13Z",
+      "lastAttempt": "2026-12-06T13:25:13Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1431,8 +1431,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
-      "failures": 46,
+      "lastAttempt": "2026-12-06T13:25:13Z",
+      "failures": 47,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1730,8 +1730,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-06T03:56:26Z",
-      "failures": 46,
+      "lastAttempt": "2026-12-06T13:25:13Z",
+      "failures": 47,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

@@ -5,14 +5,22 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 03:56:26 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 13:25:13 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nintendo’s great gamble: The Wii at 20</title>
+<link>https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5</link>
+<guid isPermaLink="false">6e44a82fedc5</guid>
+<pubDate>Sun, 06 Dec 2026 12:08:10 GMT</pubDate>
+<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">thumbsticks.com</source>
+<category>press</category>
+</item>
 <item>
 <title>PS5 vs Wii Sales Comparison - October 2026</title>
 <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakhTWnJ2YjRjWS1XT05WbVk2MUk2MGpvTFY0ZjN4QlFjTVhmZVhOM2ZYeThhWF9IZGFSRVN2Y20yVWZEV0VUOWhCS3N2RFVJcDFYcktmZ3drTHFmSkJvX213MFZlR2VjZGRmWHVoNXh0YThqYTNNOFRudm05REpQUlVGSVlJZEg3?oc=5</link>
 <guid isPermaLink="false">30f857ac0a4c</guid>
-<pubDate>Fri, 04 Dec 2026 15:23:27 GMT</pubDate>
+<pubDate>Fri, 04 Dec 2026 15:09:38 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">VGChartz</source>
 <category>press</category>
 </item>
@@ -204,15 +212,6 @@
 <guid isPermaLink="false">5db4ffa8faf7</guid>
 <pubDate>Wed, 11 Nov 2026 16:28:22 GMT</pubDate>
 <description>Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…</description>
-<source url="https://www.reddit.com/r/WiiHacks/.rss">r/WiiHacks</source>
-<category>scene</category>
-</item>
-<item>
-<title>Nintendo Wii 3rd-party wireless controller support🙏🙏</title>
-<link>https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/</link>
-<guid isPermaLink="false">329b3177e34a</guid>
-<pubDate>Wed, 11 Nov 2026 16:07:46 GMT</pubDate>
-<description>So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I&#39;ll need an actual controller instead of my usual Wii Remote + Nunchuck. I can&#39;t use wired controllers, and…</description>
 <source url="https://www.reddit.com/r/WiiHacks/.rss">r/WiiHacks</source>
 <category>scene</category>
 </item>
