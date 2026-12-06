@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T13:25:13Z",
+  "generatedAt": "2026-12-06T21:50:11Z",
   "items": [
     {
       "id": "6e44a82fedc5",
       "title": "Nintendo’s great gamble: The Wii at 20",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5",
-      "source": "thumbsticks.com",
+      "source": "Thumbsticks",
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-06T12:08:10Z",
+      "published": "2026-12-06T12:08:00Z",
       "firstSeen": "2026-12-06T13:25:13Z",
       "excerpt": "",
       "matched": [
@@ -102,21 +102,6 @@
       "tab": "press",
       "published": "2026-11-26T08:00:00Z",
       "firstSeen": "2026-11-26T04:59:19Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "e47dcbc624e5",
-      "title": "How Nintendo Wii Shaped a Generation of Gaming",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nX0pmWlRBR0g3VmtseFdpd3pDbXBzaVNzSy1FdUZIQVE4dFZLdVRROEt1RnRkQS1LOFJpWC0wMjNicGROY25JVHZOc0tiM001SThGTHdEVXVRd2FxT0U2MG8yZk1LVGRJOFdZWE90THN5d2IxckVWaVBiQnRkRGc?oc=5",
-      "source": "GameRant",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-22T16:00:14Z",
-      "firstSeen": "2026-11-22T18:32:55Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -331,6 +316,18 @@
       "matched": []
     },
     {
+      "id": "329b3177e34a",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T16:07:46Z",
+      "firstSeen": "2026-11-12T23:41:04Z",
+      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "matched": []
+    },
+    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -415,14 +412,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 15,
-      "scene": 15
+      "press": 14,
+      "scene": 16
     },
-    "windowStart": "2026-11-22T13:25:13Z",
+    "windowStart": "2026-11-22T21:50:11Z",
     "completeSince": {
-      "all": "2026-11-22T13:25:13Z",
-      "press": "2026-11-22T13:25:13Z",
-      "scene": "2026-11-22T13:25:13Z"
+      "all": "2026-11-22T21:50:11Z",
+      "press": "2026-11-22T21:50:11Z",
+      "scene": "2026-11-22T21:50:11Z"
     }
   }
 }

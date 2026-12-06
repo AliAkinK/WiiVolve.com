@@ -13,10 +13,10 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5",
       "title": "Nintendo’s great gamble: The Wii at 20",
       "content_text": "Nintendo’s great gamble: The Wii at 20",
-      "date_published": "2026-12-06T12:08:10Z",
+      "date_published": "2026-12-06T12:08:00Z",
       "authors": [
         {
-          "name": "thumbsticks.com"
+          "name": "Thumbsticks"
         }
       ],
       "tags": [
@@ -107,21 +107,6 @@
       "authors": [
         {
           "name": "Metro.co.uk"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
-      "id": "e47dcbc624e5",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nX0pmWlRBR0g3VmtseFdpd3pDbXBzaVNzSy1FdUZIQVE4dFZLdVRROEt1RnRkQS1LOFJpWC0wMjNicGROY25JVHZOc0tiM001SThGTHdEVXVRd2FxT0U2MG8yZk1LVGRJOFdZWE90THN5d2IxckVWaVBiQnRkRGc?oc=5",
-      "title": "How Nintendo Wii Shaped a Generation of Gaming",
-      "content_text": "How Nintendo Wii Shaped a Generation of Gaming",
-      "date_published": "2026-11-22T16:00:14Z",
-      "authors": [
-        {
-          "name": "GameRant"
         }
       ],
       "tags": [
@@ -359,6 +344,21 @@
       "title": "New to Wii modding",
       "content_text": "Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…",
       "date_published": "2026-11-11T16:28:22Z",
+      "authors": [
+        {
+          "name": "r/WiiHacks"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "329b3177e34a",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "content_text": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "date_published": "2026-11-11T16:07:46Z",
       "authors": [
         {
           "name": "r/WiiHacks"
