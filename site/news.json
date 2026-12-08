@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T04:20:43Z",
+  "generatedAt": "2026-12-08T16:38:57Z",
   "items": [
+    {
+      "id": "e39ac29686a8",
+      "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlMVkNYZVcxSlhuX0NZam1RanhMWVQwVnF4b2x5MkNCYmNqQ0JScEVMWVYzS1dmQVpSZmxrazc3bndielp3RXE1ZmtldUxVT01aR1M5RmhYY0dGQUVPVHdiSllBcjM5UHZOZTBDY3M5NzluaE1KbVdfUWp1Uk1fYmNoTWZjcFNvVHJ6OUVqQ2QxbjRqRFREVWMxU2d3aE1NZnN3NmdJRTZyOXZUOThLQg?oc=5",
+      "source": "The Guardian",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-08T12:02:00Z",
+      "firstSeen": "2026-12-08T16:38:57Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "6e44a82fedc5",
       "title": "Nintendo’s great gamble: The Wii at 20",
@@ -316,18 +331,6 @@
       "matched": []
     },
     {
-      "id": "329b3177e34a",
-      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
-      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
-      "source": "r/WiiHacks",
-      "sourceId": "reddit-wiihacks",
-      "tab": "scene",
-      "published": "2026-11-11T16:07:46Z",
-      "firstSeen": "2026-11-12T23:41:04Z",
-      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
-      "matched": []
-    },
-    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -412,14 +415,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 14,
-      "scene": 16
+      "press": 15,
+      "scene": 15
     },
-    "windowStart": "2026-11-24T04:20:43Z",
+    "windowStart": "2026-11-24T16:38:57Z",
     "completeSince": {
-      "all": "2026-11-24T04:20:43Z",
-      "press": "2026-11-24T04:20:43Z",
-      "scene": "2026-11-24T04:20:43Z"
+      "all": "2026-11-24T16:38:57Z",
+      "press": "2026-11-24T16:38:57Z",
+      "scene": "2026-11-24T16:38:57Z"
     }
   }
 }
