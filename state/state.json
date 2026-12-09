@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "505208b4837d380ab21c4f18665593712aa11d2f674c83a1177cc0a744fdeb0d",
+  "signature": "b494988d2686f78847cca9e14d7a1046760d613bf3332f1bfaab5b5c66fb59b6",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-08T16:38:57Z",
+  "lastWrite": "2026-12-09T02:34:07Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -51,7 +51,7 @@
     "2f9d09837bde": "2026-11-14T21:27:25Z",
     "305480fc5d04": "2026-11-04T17:22:25Z",
     "30a6be828a9c": "2026-11-19T21:29:19Z",
-    "30d3398a5b0f": "2026-06-26T07:00:00Z",
+    "30a79759cdb0": "2026-12-09T02:34:07Z",
     "30f38c38ed8e": "2026-11-07T22:42:52Z",
     "30f857ac0a4c": "2026-12-04T16:57:19Z",
     "3195ae4b1ddb": "2026-11-02T05:05:03Z",
@@ -65,6 +65,7 @@
     "379f962ee7b0": "2026-11-11T10:51:43Z",
     "38cc74ba5835": "2023-07-20T08:11:32Z",
     "3a5609bf17e0": "2026-11-13T21:58:18Z",
+    "3aee9369a275": "2026-12-09T02:34:07Z",
     "3b35826d04a5": "2026-11-14T17:03:48Z",
     "3bbc3e579041": "2026-11-17T22:18:56Z",
     "3cdf27e2776e": "2026-11-06T20:52:27Z",
@@ -72,7 +73,6 @@
     "3e41b7590ec0": "2026-11-27T08:22:40Z",
     "3e5281bf97d2": "2024-09-04T16:35:36Z",
     "3f3f53daab5f": "2026-10-27T18:42:22Z",
-    "3fa361f40dbc": "2026-09-02T07:00:00Z",
     "3fbd14de8f0f": "2026-07-20T07:00:00Z",
     "401d1b3ef4a8": "2026-03-12T05:07:10Z",
     "4180cb0161c6": "2026-11-10T09:44:52Z",
@@ -98,6 +98,7 @@
     "4fdbe42adb7c": "2026-11-12T09:46:30Z",
     "500b2acd2d91": "2026-04-21T07:00:00Z",
     "503a2e2d8b96": "2026-11-04T17:22:25Z",
+    "50caa87971b5": "2026-12-06T20:00:21Z",
     "52d8ab6f5ff6": "2026-08-16T07:00:00Z",
     "53f154a3d8dd": "2026-08-07T07:00:00Z",
     "549e7180d4b2": "2026-11-12T18:17:17Z",
@@ -163,6 +164,7 @@
     "98fee3c0d488": "2026-11-07T22:42:52Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
     "9ef7003b4ad5": "2026-11-19T12:59:03Z",
+    "9fbb65fb4474": "2026-12-09T02:34:07Z",
     "a0bfd84575fa": "2026-11-13T06:39:18Z",
     "a0c0e3ff6c3f": "2026-10-31T22:47:07Z",
     "a0d4d9608cba": "2026-11-13T21:58:18Z",
@@ -243,7 +245,6 @@
     "e95702fb9281": "2026-08-02T07:00:00Z",
     "ea3a30a65047": "2026-06-01T07:00:00Z",
     "ed13f06de9c7": "2026-11-02T18:10:29Z",
-    "ed69a5889725": "2026-03-13T07:00:00Z",
     "ed9ac1aab517": "2026-11-20T03:09:48Z",
     "ef984cbfdb4f": "2026-11-16T20:26:41Z",
     "efbb6e833543": "2026-11-13T21:58:18Z",
@@ -261,7 +262,6 @@
     "f9d6ed4a214f": "2026-02-01T08:00:00Z",
     "fa73389bb2f7": "2026-11-02T14:57:02Z",
     "fb344aa21b7e": "2026-10-29T12:32:03Z",
-    "fb357bed4bfa": "2026-01-23T08:00:00Z",
     "fb83e95561d7": "2026-09-10T07:00:00Z",
     "fb86d2986c4e": "2026-11-12T18:17:17Z",
     "fbdfa0a0368a": "2026-12-03T11:28:53Z",
@@ -273,8 +273,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -282,19 +282,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Tue, 08 Dec 2026 14:00:00 -0000",
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "lastModified": "Wed, 09 Dec 2026 01:37:00 -0000",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"5a3c7e73f072611a8dd0c97fd4596ee9\"",
-      "lastModified": "Tue, 08 Dec 2026 15:57:21 GMT",
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "etag": "W/\"b2635c98693e6bc5acfead374ef082b0\"",
+      "lastModified": "Wed, 09 Dec 2026 01:21:59 GMT",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -303,8 +303,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -313,12 +313,57 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "9fbb65fb4474",
+          "title": "The Wii is the best console to mod in 2026, and it takes an SD card and ten minutes",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanpjeHdudW40cnpmSmFRWDB2WDBGb0I5MFZhUzIyazhHN2lOLWpjRVA5YWctNTROcExEREdnT3pvOEJzaHNDSWQ3eHdrXzFrRVJDNkh5THN6Um9FMHNJT2ZVcEY5LUxiTnlLU2IybEtyUVhBWnQ3emY2N0h1S21VMHk4Rl9LUnd6Zlhhc19uSkY?oc=5",
+          "source": "XDA",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-08T20:00:22Z",
+          "firstSeen": "2026-12-09T02:34:07Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "30a79759cdb0",
+          "title": "12 Weird Wii RPGs: A 20th-Anniversary Retrospective",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2loeTN6SzhQLWtqM1g5V1k4WUY3dEk4QjFsU0ROWjg4eDVKampyN216aUVoTXpWclhscHdjSDNuQk1XbDhTdURVTnJtYkg1NlZSTE1ZZE9vUVhsT1BhUlZhRFl4dnBCenF4VnRDd1NXU2w1ODdwcWd4eUlQcVJyNS11X2gzdnBmUVpN?oc=5",
+          "source": "destroy all fanboys!",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-08T18:06:58Z",
+          "firstSeen": "2026-12-09T02:34:07Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "3aee9369a275",
+          "title": "Wiirdness: The Wonderful World of 12 Weird Wii RPGs",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EUm5HWEhrMGFnSG5NcUJKU0lRUzhRQkYzam5LNG5IajA4ZGhGdnYydWx2Wm9SQmV0ekdxR1lzQURlOEthUkx2b294ejcxRUpnU0VKRlJ3OEJ4UmJPNjZRWXpwanQtQVZwYUVkMg?oc=5",
+          "source": "RPGFan",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-08T17:00:00Z",
+          "firstSeen": "2026-12-09T02:34:07Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "e39ac29686a8",
           "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
@@ -329,6 +374,21 @@
           "tab": "press",
           "published": "2026-12-08T12:02:00Z",
           "firstSeen": "2026-12-08T16:38:57Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "50caa87971b5",
+          "title": "Native PC ports are so good that I've stopped emulating my favorite N64, GameCube, and Wii games",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0s0dzRFc3BrQmNDbzVjZjIxNjBjNkNJT2J4WndwNm9YejJ2MUx2czI4alg5ci1BblRuMEVhY1loYXpaVjdkeFlHOXI2eHRqUzBxM3pJcHVpMkpXQnBHYTZJU0J0a0pIazJkWjc1STIyZDhnRGM0OUhMZHlaQWJPYWRtcDE0Z29wYzVOVWtFMVFwQ0ZvM21nbTZ4SjFGUHhDMXhFODNvTQ?oc=5",
+          "source": "XDA",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-06T20:00:21Z",
+          "firstSeen": "2026-12-06T20:00:21Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -414,6 +474,21 @@
           "title": "Nintendo Wii Turns 20, Top 10 Best-Selling Wii Games - Sales",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVl81T2J4bVhwdXpmV0JUMlFtNUN6MG9faFY3T0txZEk4QVZFLXB2aFZtd1ZBVFRvQzZHNFl5a3MtMnRXUWNvTEVhVUtudTN0bEUyZDNyUklJcWpveHhleE9TRFdSSWZYT1J3ckI3cGx5cHU5TG5YMG5JOXlMcUlaVE9ncEhyY2dIczdjejdzblN1dURHdkRF?oc=5",
           "source": "VGChartz",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-11-21T08:00:00Z",
+          "firstSeen": "2026-11-21T17:28:20Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "e2baae0714cd",
+          "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVTlnN2J5V0dsWlMxQ0NaVHBHbVFiVnZYWTFRXzJ0dzZjVXhxRnItdHdmeVNIWW9wMWdFMzctbEF1NXo2Nm5rXzQwUXphOExmaTRmSVhEUkg2a2w5Q2gzNFdrTUVOMk1GMk11NVNHOVVkSVMyRGlFejFkSXBwbXM0WjEzMU9KNlJBQ3BJSFhKdjBVaG1meXRWc3d4bTZrNmJIV2VQZElVT0M3T3BG?oc=5",
+          "source": "Nintendo Life",
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
@@ -681,21 +756,6 @@
           ]
         },
         {
-          "id": "3fa361f40dbc",
-          "title": "Metal Canary Heading to Nintendo Wii September 12th",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEVtRUFtYjdHdHM5QUdnd01fV1NGaGJNTEZUYUFaOFRaNGpVaXRZSEc5d3pCNzlpU3BDUmtXUjdvY2dUX3BhUVVxT3lYSUlYcUJVYVNhbDhRY2tJOFMyOHBuQUlDV2Z2NFpFOUZkUVR0MzIyanBvTGNHV2I2OXpwX2FDYUx0R0duRXpfSHZ1R1FHOVU?oc=5",
-          "source": "GoNintendo",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-09-02T07:00:00Z",
-          "firstSeen": "2026-09-02T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "95133b06dbf6",
           "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
@@ -892,21 +952,6 @@
           ]
         },
         {
-          "id": "30d3398a5b0f",
-          "title": "5 Of The Weirdest Classic Wii Accessories Ever Made",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vOHAtb2g3QlZncjBodmNxMzdPSkVNU1BLVENKUEdqbVM5ZmZmSHZFNG05a2xmWWNyWEdDbWppN0xpTXVXZVg5TmJaUkdaR1VKS200RFlTeGJTLU5lUUo5SVRFazJlMmVOYjI4MmgtM1hNQXpHNE5ndi1pNA?oc=5",
-          "source": "BGR",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-26T07:00:00Z",
-          "firstSeen": "2026-06-26T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "0f8688d6267c",
           "title": "Can You Play GameCube Games On The Nintendo Wii?",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVmdYM01TVVJQWHZ3cnVXcUxqemRzMWdWeERKeUFFdzVKVWxUdldaNWhaUTUxWk96NVZYdTZMbW9rVTViMmxLLVB6cGVTV2psdXdqN2ZrbE1LVXl6bzRKUnVDTzFfY2gzOWR0UlV4SnlqQ2I4THJRbm5hU00?oc=5",
@@ -1025,59 +1070,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "f20917019688",
-          "title": "5 Best Nintendo Wii Games Of All Time, Ranked",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YZDVIOUVQM0lrTHRhaGVLTGp1V3pHSE9leWhQb1pyeGtHZk9yd3NvZ3RnU2RmWjl1dGRURjdFcmpSVUNVU1JRYjZ1Y3kwLTlsaFQtNXZCNjA0c3IwQ1lpdi1YVm92TmxUUXZJ?oc=5",
-          "source": "SVG",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-05T07:00:00Z",
-          "firstSeen": "2026-06-05T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "d356528af061",
-          "title": "Is The Nintendo Wii Still Worth Buying In 2026?",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVkg4Q0l5VFRhemNnakhzWkU0ZzdjVTNtRERwczhra3RrMV9xOEVaRjBFdlAwTTJWWnNmZk5sS1p0T050aDN6OHJ5akxQZ0o4S0s3OEh2ZU9UeDZGczFWZV9rLXJsdS10?oc=5",
-          "source": "BGR",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-02T07:00:00Z",
-          "firstSeen": "2026-06-02T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "ea3a30a65047",
-          "title": "Nex Playground: the family game-night gadget that revives the spirit of the Wii",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pkUTdLMV8xdmwyZHlRV29wbXpuVkJoUk40dlk4M19tQ1VxNThiVkV3dVZ1eHV0eUIyWnlLSEp3RnBVbGowUnh0bDZfeUhIR1ZOWldPa3lRc04zUVZjZTl1bjNTU29YZ2NsRGdYNDNmb3hYTUd1UU9HUGJXRTVBQnNRWGp4S0hPZHl1RGkzY3c4YkFjNHdMdGt0S0NrdHRmSmN5Z3dHaEdXMThTd0VxZmY2OEtmdUJsUndPSlJJeThud3pPdm03RUtrNjc3V3Y1d1ViSE1paw?oc=5",
-          "source": "The Guardian",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-01T07:00:00Z",
-          "firstSeen": "2026-06-01T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"809df391770811a2eba74b3a0f1bff14\"",
-      "lastModified": "Tue, 08 Dec 2026 16:30:07 GMT",
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "etag": "W/\"33d95c5369ed3353c30b900b56583f8c\"",
+      "lastModified": "Wed, 09 Dec 2026 00:00:18 GMT",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1175,8 +1175,8 @@
     "dolphin": {
       "etag": "W/\"8dfef552e568f6a170324b5b155947c0\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-08T16:38:57Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
+      "lastOk": "2026-12-09T02:34:07Z",
+      "lastAttempt": "2026-12-09T02:34:07Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1427,8 +1427,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
-      "failures": 52,
+      "lastAttempt": "2026-12-09T02:34:07Z",
+      "failures": 53,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1726,8 +1726,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-08T16:38:57Z",
-      "failures": 52,
+      "lastAttempt": "2026-12-09T02:34:07Z",
+      "failures": 53,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
