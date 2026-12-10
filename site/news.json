@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T02:34:07Z",
+  "generatedAt": "2026-12-10T06:50:10Z",
   "items": [
+    {
+      "id": "abc525e6301f",
+      "title": "When Wii fans queued through the night near Southampton",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVjNrdWpZTF9BMDk4TDkySUdnS1duN1ZmSUZfMnJDbG5zQ3p2VmU0Mk96MXJ5S1djQWtCc0tSRm1mdXBJTGNYd0V3Mnkybm4tS0dKMDVPeEl5THpnNkxITklmYjRXUXNiU0pCd1k2dWJ0cjFwckE?oc=5",
+      "source": "Yahoo News UK",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-10T03:30:00Z",
+      "firstSeen": "2026-12-10T06:50:10Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "9fbb65fb4474",
       "title": "The Wii is the best console to mod in 2026, and it takes an SD card and ten minutes",
@@ -162,21 +177,6 @@
       "tab": "press",
       "published": "2026-11-26T20:17:56Z",
       "firstSeen": "2026-11-27T08:22:40Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "097395661ccb",
-      "title": "Nintendo Wii is 20 years old and its legacy is still felt to this day",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMk1GbU80WXJiUW5OcjU3dzg2amVnNmxSWlJQelcyOHJNamtCanM3OV9yajYzcnp2Y2hCbHNQZzJMOVh5dU90SVMyRjQ3d1F3cWEtWkZrRS1XWXo5eXNNV0E0ckVGdXNQSl9sVUJES3dIRjNYc3pDREthQXVfRjlXc2FfRnV5aHdDYlJuRlVSeERWYUFEZTZqTtIBngFBVV95cUxNdGJZZEJZMDlhVHpabFFfQlBpZ0pzanVoV19iZGhnRHZuRS1FWEhxb242MXFaS2t2ZF9jd0pxOG50aXNJYXlPc0JxSXozMExWSDVCVlYzYUwwNTdSQVVBQThUZnl4aVMyYVhhcFJlWmJVS2pOSENjYkhNeThMYTlVNzQwbEZYWmZZYm1JemJjQlE0Q3hPNjBVdFV6Z3pKdw?oc=5",
-      "source": "Metro.co.uk",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-26T08:00:00Z",
-      "firstSeen": "2026-11-26T04:59:19Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -430,11 +430,11 @@
       "press": 19,
       "scene": 11
     },
-    "windowStart": "2026-11-25T02:34:07Z",
+    "windowStart": "2026-11-26T06:50:10Z",
     "completeSince": {
-      "all": "2026-11-25T02:34:07Z",
-      "press": "2026-11-25T02:34:07Z",
-      "scene": "2026-11-25T02:34:07Z"
+      "all": "2026-11-26T08:00:00Z",
+      "press": "2026-11-26T08:00:00Z",
+      "scene": "2026-11-26T06:50:10Z"
     }
   }
 }
