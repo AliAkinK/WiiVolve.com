@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T06:50:10Z",
+  "generatedAt": "2026-12-11T00:04:57Z",
   "items": [
     {
-      "id": "abc525e6301f",
+      "id": "7b5efc7b56ec",
       "title": "When Wii fans queued through the night near Southampton",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVjNrdWpZTF9BMDk4TDkySUdnS1duN1ZmSUZfMnJDbG5zQ3p2VmU0Mk96MXJ5S1djQWtCc0tSRm1mdXBJTGNYd0V3Mnkybm4tS0dKMDVPeEl5THpnNkxITklmYjRXUXNiU0pCd1k2dWJ0cjFwckE?oc=5",
-      "source": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHkzczFFa1JGWWNvajhWYVlUc1l3VVNhalFBakZCR3NMT05zRDgxT25USU9na2hEckM1MEZybFZyUTZkNGo0akxOR2ZCVFJMZUszTTBmYTVYblNFRWVQUUVibDhKcUxZa1JLcmE2eFhZcjR4bmMtT0RsS1V2QVNPSmxCcmhUY0xvSy16SXlIWGwtMGpFR1c4?oc=5",
+      "source": "Daily Echo",
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
@@ -145,7 +145,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-11-30T09:30:40Z",
+      "published": "2026-11-30T08:00:00Z",
       "firstSeen": "2026-11-30T21:23:36Z",
       "excerpt": "",
       "matched": [
@@ -162,21 +162,6 @@
       "tab": "press",
       "published": "2026-11-28T08:00:00Z",
       "firstSeen": "2026-11-28T10:20:47Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "3e41b7590ec0",
-      "title": "The games that defined the Nintendo Wii, two decades later",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMG9BTGpYOTdTT1ZsUEJ2T2pKWjNiQzN5QTVKbkdJY2tTVmRfZk5FZmJKQWhSbU9pR05memc1VGlNUkUtVEZIWVM0TFprZS1xbFFwMXJoNDlvWmkyZFN0akQ1MUlNaEljZjNBRGpDSjhmN3lOcHpQV3dtMWtqdw?oc=5",
-      "source": "Anmo Sugoi",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-26T20:17:56Z",
-      "firstSeen": "2026-11-27T08:22:40Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -304,6 +289,18 @@
       "matched": []
     },
     {
+      "id": "1fc973eea2dc",
+      "title": "Here's every documented way the Wii hurt people (iceberg)",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
+      "source": "r/wii",
+      "sourceId": "reddit-wii",
+      "tab": "scene",
+      "published": "2026-11-17T01:06:35Z",
+      "firstSeen": "2026-11-17T03:49:08Z",
+      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
+      "matched": []
+    },
+    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -427,14 +424,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 19,
-      "scene": 11
+      "press": 18,
+      "scene": 12
     },
-    "windowStart": "2026-11-26T06:50:10Z",
+    "windowStart": "2026-11-27T00:04:57Z",
     "completeSince": {
-      "all": "2026-11-26T08:00:00Z",
-      "press": "2026-11-26T08:00:00Z",
-      "scene": "2026-11-26T06:50:10Z"
+      "all": "2026-11-27T00:04:57Z",
+      "press": "2026-11-27T00:04:57Z",
+      "scene": "2026-11-27T00:04:57Z"
     }
   }
 }
