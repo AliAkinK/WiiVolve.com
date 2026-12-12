@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T00:04:57Z",
+  "generatedAt": "2026-12-12T07:41:24Z",
   "items": [
     {
       "id": "7b5efc7b56ec",
@@ -130,7 +130,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-03T13:58:00Z",
+      "published": "2026-12-03T08:00:00Z",
       "firstSeen": "2026-12-03T11:28:53Z",
       "excerpt": "",
       "matched": [
@@ -427,11 +427,11 @@
       "press": 18,
       "scene": 12
     },
-    "windowStart": "2026-11-27T00:04:57Z",
+    "windowStart": "2026-11-28T07:41:24Z",
     "completeSince": {
-      "all": "2026-11-27T00:04:57Z",
-      "press": "2026-11-27T00:04:57Z",
-      "scene": "2026-11-27T00:04:57Z"
+      "all": "2026-11-28T07:41:24Z",
+      "press": "2026-11-28T07:41:24Z",
+      "scene": "2026-11-28T07:41:24Z"
     }
   }
 }
