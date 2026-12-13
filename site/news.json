@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T07:41:24Z",
+  "generatedAt": "2026-12-13T00:02:23Z",
   "items": [
+    {
+      "id": "d09e0074e63d",
+      "title": "Chad Johnson reveals how a Nintendo Wii made him realise his girlfriend was cheating on him",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVlR5Z0ZEXzZsYWY3QWtWNVh6ZS10azhSVl9zbmxGQ3NxT04wVnBEN01oUkZNeWtJeEl3c3dsVDVwand3bW1FWGpncG5aa1hNRlpXbTJpTkxMcmxHQ29kdGZ3ZEJnTWZPMnFzekdnek83UFZRS2RPajJQMG5ERXNwLWpyeWU4Z09sWVE3a0gzVUtkVGJxaW40Tmd5Z3otRlhkZl9uSGln?oc=5",
+      "source": "Yahoo",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-12T09:50:00Z",
+      "firstSeen": "2026-12-13T00:02:23Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "7b5efc7b56ec",
       "title": "When Wii fans queued through the night near Southampton",
@@ -147,21 +162,6 @@
       "tab": "press",
       "published": "2026-11-30T08:00:00Z",
       "firstSeen": "2026-11-30T21:23:36Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "09e611043617",
-      "title": "20 years on and it doesn’t seem like the Wii changed anything - Reader's Feature",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNjhvRlhsRC13WGdSTFZiUW1DbDhwOEVlRjk3a25yOWpRcGUxdHpQQm5tR0ZDWGNSNVp0blg0NWtDa1ZSRzVaSVlrRHNDUkk1amVHSHRyQWdCSFpHUUdkbVFvMENWcDU3WHVqMUI0UXVhOExuaEZNdXNURWVkZUZ6MjJabW4zZ1lIWXEyelFNb2ZoVENJUzhyeFJrN25WYlBtVGZ2bU1B0gGrAUFVX3lxTFBVdWlJZ0hHY2FEbkluV01GUU45Wjc3ZThMb1FJaVFqd3hzd3BxOTBQeU9nblBjWW5TTTJCUUpOekE2ZkI5bklhcGVLdGhTSVF2aUx1eUdybHRodVZlcUI1QmtsRkQtRW41dnAyeFVEN1RfOHZ2a2hUaEhDbzdiV0xYVEY5TWVOSzVfU2wxNEpmYzR5QzMwQ3JmQ1dwRDVHeTBIUVNQQUl4SW8zVQ?oc=5",
-      "source": "Metro.co.uk",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-11-28T08:00:00Z",
-      "firstSeen": "2026-11-28T10:20:47Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -427,11 +427,11 @@
       "press": 18,
       "scene": 12
     },
-    "windowStart": "2026-11-28T07:41:24Z",
+    "windowStart": "2026-11-29T00:02:23Z",
     "completeSince": {
-      "all": "2026-11-28T07:41:24Z",
-      "press": "2026-11-28T07:41:24Z",
-      "scene": "2026-11-28T07:41:24Z"
+      "all": "2026-11-29T00:02:23Z",
+      "press": "2026-11-29T00:02:23Z",
+      "scene": "2026-11-29T00:02:23Z"
     }
   }
 }
