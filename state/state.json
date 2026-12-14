@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "af31d7b6fbc22b8c82b3809ac117ee99dda562fbf099361ca1de5074add71b60",
+  "signature": "d76586bb69f8645a60f176d8f735f4e1695b6a56407e0983a0bf97dad400d8c5",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-14T05:01:50Z",
+  "lastWrite": "2026-12-14T22:29:57Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -11,12 +11,11 @@
     "026a79b9dbd4": "2026-06-06T07:00:00Z",
     "0291d2808adc": "2026-02-11T08:00:00Z",
     "02978689e25e": "2026-11-19T12:50:56Z",
-    "02d66da1e53e": "2026-04-09T07:00:00Z",
+    "02eaa5aa4f61": "2026-05-20T07:00:00Z",
     "0313915f64ad": "2026-11-10T02:04:23Z",
     "035ea998421a": "2026-11-19T21:29:19Z",
     "03e6a7a6c088": "2026-11-06T00:12:19Z",
     "044d2e88b826": "2026-05-21T07:00:00Z",
-    "07a7ed1f7820": "2026-02-11T08:00:00Z",
     "097395661ccb": "2026-11-26T04:59:19Z",
     "09b862d39f1b": "2026-11-04T17:22:25Z",
     "09e611043617": "2026-11-28T10:20:47Z",
@@ -30,7 +29,6 @@
     "126848b06d08": "2026-06-24T07:00:00Z",
     "17861fa5b00f": "2026-04-14T07:00:00Z",
     "183f0be4a832": "2026-11-15T01:52:30Z",
-    "1876cfa0c981": "2026-01-22T08:00:00Z",
     "18b955caef93": "2026-11-16T09:37:05Z",
     "1c9799c1b985": "2026-11-08T16:41:19Z",
     "1d1fdbe6b16f": "2026-04-10T07:00:00Z",
@@ -39,6 +37,7 @@
     "22700bb8bc69": "2026-11-09T00:51:52Z",
     "24042927a94e": "2026-06-19T07:00:00Z",
     "24cbb92e3b6e": "2026-11-19T21:29:19Z",
+    "26c711cadede": "2026-12-14T22:29:57Z",
     "27aa4a3a12b6": "2026-11-19T21:29:19Z",
     "28ddad9a5f3e": "2026-06-12T07:00:00Z",
     "28e1dc8dd140": "2026-06-20T07:00:00Z",
@@ -73,7 +72,6 @@
     "3e41b7590ec0": "2026-11-27T08:22:40Z",
     "3e5281bf97d2": "2024-09-04T16:35:36Z",
     "3f3f53daab5f": "2026-10-27T18:42:22Z",
-    "3fa361f40dbc": "2026-09-02T07:00:00Z",
     "3fbd14de8f0f": "2026-07-20T07:00:00Z",
     "401d1b3ef4a8": "2026-03-12T05:07:10Z",
     "4180cb0161c6": "2026-11-10T09:44:52Z",
@@ -121,7 +119,6 @@
     "6845a1ed1876": "2026-11-12T23:41:04Z",
     "68973704707b": "2026-11-12T01:31:35Z",
     "6937c8d0dd8a": "2026-11-02T00:53:19Z",
-    "69c1dd010f2b": "2026-05-02T07:00:00Z",
     "69e18965aaf2": "2026-11-16T20:26:41Z",
     "6ab5c217cb95": "2026-11-04T23:23:40Z",
     "6c29995aae56": "2026-11-12T01:31:35Z",
@@ -163,6 +160,7 @@
     "966440fd7ab6": "2026-11-07T07:06:17Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "98fee3c0d488": "2026-11-07T22:42:52Z",
+    "9bc880997538": "2026-08-24T07:00:00Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
     "9ef7003b4ad5": "2026-11-19T12:59:03Z",
     "9fbb65fb4474": "2026-12-09T02:34:07Z",
@@ -276,8 +274,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -285,19 +283,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sun, 13 Dec 2026 18:27:00 -0000",
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "lastModified": "Mon, 14 Dec 2026 22:11:00 -0000",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"f77f06360936ba1c17e39bd6ac912f0c\"",
-      "lastModified": "Mon, 14 Dec 2026 02:10:47 GMT",
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "etag": "W/\"eb75bd7fccece2f0ffaeb315b8c899fb\"",
+      "lastModified": "Mon, 14 Dec 2026 19:42:27 GMT",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -306,8 +304,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -316,12 +314,27 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "26c711cadede",
+          "title": "Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaWU3Z0JvbzZYS1FlUXM5ZHVkMjlkNHVZcExQbVhkTXVYd3FzMGxOakVCOTdpQ3BLallVTFhhVF9FckZNcXYxbFJveFVFU3RtOFVwMC0zck9qSkVYSlFtWFNDa3gxck9fcHd5bVBMTUppUDVXa1BZZGpOem85Um5VSjFGS2ZxUUJycXZ3bTBnam1pa1BRM1BYdU4waGlpdl9sbEN6a0x6OWRIeFI1U1g2VUljZmJXUjBpR1pVdERrUnpDa01CT0wwNGllSWFpSjFsemFrS0NkQVU5UG1iN3dwY0JYYw?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-14T15:03:27Z",
+          "firstSeen": "2026-12-14T22:29:57Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "d09e0074e63d",
           "title": "Chad Johnson reveals how a Nintendo Wii made him realise his girlfriend was cheating on him",
@@ -714,21 +727,6 @@
           ]
         },
         {
-          "id": "3fa361f40dbc",
-          "title": "Metal Canary Heading to Nintendo Wii September 12th",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEVtRUFtYjdHdHM5QUdnd01fV1NGaGJNTEZUYUFaOFRaNGpVaXRZSEc5d3pCNzlpU3BDUmtXUjdvY2dUX3BhUVVxT3lYSUlYcUJVYVNhbDhRY2tJOFMyOHBuQUlDV2Z2NFpFOUZkUVR0MzIyanBvTGNHV2I2OXpwX2FDYUx0R0duRXpfSHZ1R1FHOVU?oc=5",
-          "source": "GoNintendo",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-09-02T07:00:00Z",
-          "firstSeen": "2026-09-02T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "95133b06dbf6",
           "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
@@ -753,6 +751,21 @@
           "tab": "press",
           "published": "2026-08-25T07:00:00Z",
           "firstSeen": "2026-08-25T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "9bc880997538",
+          "title": "Popular Retro Gaming Variety Show, Game Center CX, Lifts Ban On PS3 & Nintendo Wii Games",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0xRSEZWUDdDQ2VLTmE0dldYUWkwYk03LTlPVFdHQklGWnZDZGxZWE5oOEl1R05sd1VIX3pOUXFmUFJTakNBRlVwQXRXWlowQ3d5UmkyZ2VTRnFVaGRZQzZ3aVZrZHhRa3IxZmZ1aUZKMW1CZjJvMjdmTjVLSjNNX3FkY2dTOC1OSmNPS0N1V210UFF3bFM3WkQ4dTZ6dXNTdmRJaHVCaVNKSnMtbF9oUkFwRWZCSXdzVS12WVJXNF81SWIzdVl0ZHFrTQ?oc=5",
+          "source": "Time Extension",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-24T07:00:00Z",
+          "firstSeen": "2026-08-24T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1058,29 +1071,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "d356528af061",
-          "title": "Is The Nintendo Wii Still Worth Buying In 2026?",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVkg4Q0l5VFRhemNnakhzWkU0ZzdjVTNtRERwczhra3RrMV9xOEVaRjBFdlAwTTJWWnNmZk5sS1p0T050aDN6OHJ5akxQZ0o4S0s3OEh2ZU9UeDZGczFWZV9rLXJsdS10?oc=5",
-          "source": "BGR",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-02T07:00:00Z",
-          "firstSeen": "2026-06-02T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"d68e524d19199e59713df2cdcfd608b8\"",
-      "lastModified": "Mon, 14 Dec 2026 03:51:23 GMT",
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "etag": "W/\"689440fa3f9bd3eedc1b9284483d3a8a\"",
+      "lastModified": "Mon, 14 Dec 2026 21:01:03 GMT",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1176,10 +1174,10 @@
       ]
     },
     "dolphin": {
-      "etag": "W/\"9da20e1f89186d1befc0d4db1634308d\"",
+      "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-14T05:01:50Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
+      "lastOk": "2026-12-14T22:29:57Z",
+      "lastAttempt": "2026-12-14T22:29:57Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1430,8 +1428,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
-      "failures": 58,
+      "lastAttempt": "2026-12-14T22:29:57Z",
+      "failures": 59,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1729,8 +1727,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-14T05:01:50Z",
-      "failures": 58,
+      "lastAttempt": "2026-12-14T22:29:57Z",
+      "failures": 59,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
