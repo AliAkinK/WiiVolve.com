@@ -1,7 +1,36 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T08:01:39Z",
+  "generatedAt": "2026-12-16T18:54:55Z",
   "items": [
+    {
+      "id": "181da544f3ae",
+      "title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
+      "url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage",
+      "source": "Nintendo Life",
+      "sourceId": "nintendolife",
+      "tab": "press",
+      "published": "2026-12-16T12:30:00Z",
+      "firstSeen": "2026-12-16T18:54:55Z",
+      "excerpt": "Staying Revenant. 2027 will see the return of Vanillaware to our beloved handhelds, and we are rather excited about it. The dev is remastering (again) Muramasa: Revenant Blades, and it has just released some new…",
+      "matched": [
+        "Wii"
+      ]
+    },
+    {
+      "id": "884b7ad8efa8",
+      "title": "I gave my kids a 20-year-old Nintendo Wii – they’re calmer and more sociable",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVpUYkxtQl9tR3RjTVdWOW1faG10X01WRDRrTTU2bm9SM2VJelMwM1NiSkVTa25xeWhHbmJ6aHdKMXhzR3FReVB4RVEtclhxT2hFT0R1QVd3RzdUVkI3WVU3RUIwWC1nSkNOWTVpUjJVNVhGZkgtSDJzOEwzUGI5ajdrMEc3dlp5V3BwZTUyMGZkWldK?oc=5",
+      "source": "The i Paper",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-16T10:00:00Z",
+      "firstSeen": "2026-12-16T18:54:55Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "26c711cadede",
       "title": "Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii",
@@ -100,7 +129,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-08T12:02:00Z",
+      "published": "2026-12-08T08:00:00Z",
       "firstSeen": "2026-12-08T16:38:57Z",
       "excerpt": "",
       "matched": [
@@ -239,20 +268,6 @@
       ]
     },
     {
-      "id": "0141fd50c395",
-      "title": "Guide: 50 Best Wii Games Of All Time",
-      "url": "https://www.nintendolife.com/guides/50-best-wii-games-of-all-time",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
-      "tab": "press",
-      "published": "2026-11-19T10:00:00Z",
-      "firstSeen": "2026-11-19T12:59:03Z",
-      "excerpt": "Our guide to the best games on Wii. 19th November 2026 marks the 20th anniversary of Wii's Japanese launch, so it's the perfect time to revisit our list of the best games on the system. Keep an eye out for more…",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "d928b9d87b55",
       "title": "Earlier this month, it has been 15 years since The Kore Gang was localized for North America. This obscure European-developed sci-fi comedy platformer underwent development hell and released to…",
       "url": "https://www.reddit.com/r/wii/comments/1xyhw6k/earlier_this_month_it_has_been_15_years_since_the/",
@@ -286,18 +301,6 @@
       "published": "2026-11-17T02:20:28Z",
       "firstSeen": "2026-11-17T03:49:08Z",
       "excerpt": "This is my in-game cutscene system, called the Arcroarts Animation System. It's part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…",
-      "matched": []
-    },
-    {
-      "id": "1fc973eea2dc",
-      "title": "Here's every documented way the Wii hurt people (iceberg)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:06:35Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
       "matched": []
     },
     {
@@ -424,14 +427,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 18,
-      "scene": 12
+      "press": 19,
+      "scene": 11
     },
-    "windowStart": "2026-12-02T08:01:39Z",
+    "windowStart": "2026-12-02T18:54:55Z",
     "completeSince": {
-      "all": "2026-12-02T08:01:39Z",
-      "press": "2026-12-02T08:01:39Z",
-      "scene": "2026-12-02T08:01:39Z"
+      "all": "2026-12-02T18:54:55Z",
+      "press": "2026-12-02T18:54:55Z",
+      "scene": "2026-12-02T18:54:55Z"
     }
   }
 }
