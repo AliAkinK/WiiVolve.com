@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T14:21:56Z",
+  "generatedAt": "2026-12-17T23:36:34Z",
   "items": [
+    {
+      "id": "c434960d3ed9",
+      "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
+      "source": "Complex",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-17T22:22:04Z",
+      "firstSeen": "2026-12-17T23:36:34Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "181da544f3ae",
       "title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
@@ -289,18 +304,6 @@
       "matched": []
     },
     {
-      "id": "1fc973eea2dc",
-      "title": "Here's every documented way the Wii hurt people (iceberg)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:06:35Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
-      "matched": []
-    },
-    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -424,14 +427,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 18,
-      "scene": 12
+      "press": 19,
+      "scene": 11
     },
-    "windowStart": "2026-12-03T14:21:56Z",
+    "windowStart": "2026-12-03T23:36:34Z",
     "completeSince": {
-      "all": "2026-12-03T14:21:56Z",
-      "press": "2026-12-03T14:21:56Z",
-      "scene": "2026-12-03T14:21:56Z"
+      "all": "2026-12-03T23:36:34Z",
+      "press": "2026-12-03T23:36:34Z",
+      "scene": "2026-12-03T23:36:34Z"
     }
   }
 }

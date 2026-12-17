@@ -9,6 +9,21 @@
   "language": "en",
   "items": [
     {
+      "id": "c434960d3ed9",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
+      "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
+      "content_text": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
+      "date_published": "2026-12-17T22:22:04Z",
+      "authors": [
+        {
+          "name": "Complex"
+        }
+      ],
+      "tags": [
+        "press"
+      ]
+    },
+    {
       "id": "181da544f3ae",
       "url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage",
       "title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
@@ -299,21 +314,6 @@
       "title": "Ingame Animation System | Nintendo GameCube\\Wii",
       "content_text": "This is my in-game cutscene system, called the Arcroarts Animation System. It's part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…",
       "date_published": "2026-11-17T02:20:28Z",
-      "authors": [
-        {
-          "name": "r/wii"
-        }
-      ],
-      "tags": [
-        "scene"
-      ]
-    },
-    {
-      "id": "1fc973eea2dc",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
-      "title": "Here's every documented way the Wii hurt people (iceberg)",
-      "content_text": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
-      "date_published": "2026-11-17T01:06:35Z",
       "authors": [
         {
           "name": "r/wii"

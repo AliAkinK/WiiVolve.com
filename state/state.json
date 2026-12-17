@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "8d319a350ce0692c46e7fe0cd2f5055f0bf22db8d21eb5345f54242257d0bbc5",
+  "signature": "632edb7abe476b7a25335c547f4309fb4fa28017d65dab13aba75f60ee33f4eb",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-17T14:21:56Z",
+  "lastWrite": "2026-12-17T23:36:34Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -81,7 +81,6 @@
     "41b4da9e6c69": "2026-11-10T02:04:23Z",
     "438ce03d958c": "2024-12-02T01:45:31Z",
     "44347108aaf3": "2026-11-13T15:22:31Z",
-    "449998e89e65": "2026-04-10T07:00:00Z",
     "45ac2fd3f2d4": "2026-04-20T07:00:00Z",
     "4689e1538596": "2026-11-16T09:37:05Z",
     "46ae0db7fb93": "2026-11-08T10:15:36Z",
@@ -151,19 +150,18 @@
     "884b7ad8efa8": "2026-12-16T18:54:55Z",
     "885ce50c2ea2": "2026-11-05T18:43:09Z",
     "8ba2f5e2ca94": "2026-09-03T07:00:00Z",
+    "8db530ec2095": "2026-01-30T08:00:00Z",
     "8f1c22607ead": "2026-11-05T18:43:09Z",
     "919fe104059d": "2026-04-24T07:00:00Z",
     "93443e4e7fa1": "2026-11-12T18:17:17Z",
     "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
     "9482079d87e5": "2026-11-12T18:17:17Z",
-    "95133b06dbf6": "2026-08-30T07:00:00Z",
     "966440fd7ab6": "2026-11-07T07:06:17Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "98fee3c0d488": "2026-11-07T22:42:52Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9a723ce6d8ca": "2026-04-09T11:18:11Z",
-    "9bc880997538": "2026-08-24T07:00:00Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
     "9ef7003b4ad5": "2026-11-19T12:59:03Z",
     "9fbb65fb4474": "2026-12-09T02:34:07Z",
@@ -194,6 +192,7 @@
     "c1898703af17": "2026-11-19T21:29:19Z",
     "c2eb372083c5": "2026-11-08T21:08:08Z",
     "c3bd1ae6311e": "2026-04-09T07:00:00Z",
+    "c434960d3ed9": "2026-12-17T23:36:34Z",
     "c4447fc8744e": "2026-04-09T07:00:00Z",
     "c4d763faa6bf": "2026-11-12T23:41:04Z",
     "c534ee37d865": "2023-05-26T23:19:02Z",
@@ -217,7 +216,6 @@
     "d45cb87b4ee9": "2026-10-31T14:15:03Z",
     "d547d3c4596f": "2026-02-16T19:52:49Z",
     "d7108c3b9c6c": "2026-11-11T13:30:22Z",
-    "d89fae8edf51": "2026-05-07T07:00:00Z",
     "d8a89993727a": "2026-11-04T17:22:25Z",
     "d8cf82c4b463": "2026-11-30T21:23:36Z",
     "d928b9d87b55": "2026-11-17T13:19:10Z",
@@ -243,7 +241,6 @@
     "e8d6912c25ec": "2026-09-11T07:00:00Z",
     "e8fe48d4d728": "2026-01-22T08:00:00Z",
     "ea3a30a65047": "2026-06-01T07:00:00Z",
-    "ed13f06de9c7": "2026-11-02T18:10:29Z",
     "ed9ac1aab517": "2026-11-20T03:09:48Z",
     "ef984cbfdb4f": "2026-11-16T20:26:41Z",
     "efbb6e833543": "2026-11-13T21:58:18Z",
@@ -258,7 +255,6 @@
     "f8a3463f6b91": "2025-12-22T06:46:16Z",
     "f9b167d22e0e": "2026-07-06T07:00:00Z",
     "f9d6ed4a214f": "2026-02-01T08:00:00Z",
-    "fa73389bb2f7": "2026-11-02T14:57:02Z",
     "fb344aa21b7e": "2026-10-29T12:32:03Z",
     "fb83e95561d7": "2026-09-10T07:00:00Z",
     "fb86d2986c4e": "2026-11-12T18:17:17Z",
@@ -270,8 +266,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -294,19 +290,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Thu, 17 Dec 2026 05:35:00 -0000",
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "lastModified": "Thu, 17 Dec 2026 21:42:00 -0000",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"cbc45285092d0d2d6f05fdf0d9791e20\"",
-      "lastModified": "Thu, 17 Dec 2026 14:15:11 GMT",
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "etag": "W/\"4ee43d56ac4df9f0cc7f6f1060c52281\"",
+      "lastModified": "Thu, 17 Dec 2026 22:08:38 GMT",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -315,8 +311,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -325,12 +321,27 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "c434960d3ed9",
+          "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
+          "source": "Complex",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-17T22:22:04Z",
+          "firstSeen": "2026-12-17T23:36:34Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "884b7ad8efa8",
           "title": "I gave my kids a 20-year-old Nintendo Wii – they’re calmer and more sociable",
@@ -783,21 +794,6 @@
           ]
         },
         {
-          "id": "95133b06dbf6",
-          "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
-          "source": "ScreenRant",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-08-30T07:00:00Z",
-          "firstSeen": "2026-08-30T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -807,21 +803,6 @@
           "tab": "press",
           "published": "2026-08-25T07:00:00Z",
           "firstSeen": "2026-08-25T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "9bc880997538",
-          "title": "Popular Retro Gaming Variety Show, Game Center CX, Lifts Ban On PS3 & Nintendo Wii Games",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0xRSEZWUDdDQ2VLTmE0dldYUWkwYk03LTlPVFdHQklGWnZDZGxZWE5oOEl1R05sd1VIX3pOUXFmUFJTakNBRlVwQXRXWlowQ3d5UmkyZ2VTRnFVaGRZQzZ3aVZrZHhRa3IxZmZ1aUZKMW1CZjJvMjdmTjVLSjNNX3FkY2dTOC1OSmNPS0N1V210UFF3bFM3WkQ4dTZ6dXNTdmRJaHVCaVNKSnMtbF9oUkFwRWZCSXdzVS12WVJXNF81SWIzdVl0ZHFrTQ?oc=5",
-          "source": "Time Extension",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-08-24T07:00:00Z",
-          "firstSeen": "2026-08-24T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1082,14 +1063,29 @@
           "matched": [
             "Wii"
           ]
+        },
+        {
+          "id": "cff7d8b58fb1",
+          "title": "The 10 Best Video Games on the Nintendo Wii, Ranked",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GZXZuMW9oSERXR0tNUnlDQ0F3dG15Z2paeUlLSEtBcVFreHVhR2hkVmg3cC0yU3I0RmN6N0VNMU13S2I0S1dyVl9NNDRRUVdvYUQtX3MxVm9Bd3dsV1Ywb2FkSzZiNHkwSXc?oc=5",
+          "source": "Collider",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-06-08T07:00:00Z",
+          "firstSeen": "2026-06-08T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"7085f6051970f756a6b7feaded598b77\"",
-      "lastModified": "Thu, 17 Dec 2026 12:00:54 GMT",
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "etag": "W/\"a3cd1d9687ce3f1c3792d4c44b11e6c1\"",
+      "lastModified": "Thu, 17 Dec 2026 21:22:56 GMT",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1187,8 +1183,8 @@
     "dolphin": {
       "etag": "W/\"6680721b5afaec7a3a794a90dd61f0bb\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-17T14:21:56Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
+      "lastOk": "2026-12-17T23:36:34Z",
+      "lastAttempt": "2026-12-17T23:36:34Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1439,8 +1435,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
-      "failures": 65,
+      "lastAttempt": "2026-12-17T23:36:34Z",
+      "failures": 66,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1738,8 +1734,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-17T14:21:56Z",
-      "failures": 65,
+      "lastAttempt": "2026-12-17T23:36:34Z",
+      "failures": 66,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
