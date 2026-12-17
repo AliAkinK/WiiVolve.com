@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T00:55:09Z",
+  "generatedAt": "2026-12-17T07:14:29Z",
   "items": [
     {
       "id": "181da544f3ae",
@@ -77,21 +77,6 @@
       ]
     },
     {
-      "id": "9fbb65fb4474",
-      "title": "The Wii is the best console to mod in 2026, and it takes an SD card and ten minutes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanpjeHdudW40cnpmSmFRWDB2WDBGb0I5MFZhUzIyazhHN2lOLWpjRVA5YWctNTROcExEREdnT3pvOEJzaHNDSWQ3eHdrXzFrRVJDNkh5THN6Um9FMHNJT2ZVcEY5LUxiTnlLU2IybEtyUVhBWnQ3emY2N0h1S21VMHk4Rl9LUnd6Zlhhc19uSkY?oc=5",
-      "source": "XDA",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-08T20:00:22Z",
-      "firstSeen": "2026-12-09T02:34:07Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "30a79759cdb0",
       "title": "12 Weird Wii RPGs: A 20th-Anniversary Retrospective",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2loeTN6SzhQLWtqM1g5V1k4WUY3dEk4QjFsU0ROWjg4eDVKampyN216aUVoTXpWclhscHdjSDNuQk1XbDhTdURVTnJtYkg1NlZSTE1ZZE9vUVhsT1BhUlZhRFl4dnBCenF4VnRDd1NXU2w1ODdwcWd4eUlQcVJyNS11X2gzdnBmUVpN?oc=5",
@@ -115,6 +100,21 @@
       "via": "Google News",
       "tab": "press",
       "published": "2026-12-08T17:00:00Z",
+      "firstSeen": "2026-12-09T02:34:07Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
+    {
+      "id": "9fbb65fb4474",
+      "title": "The Wii is the best console to mod in 2026, and it takes an SD card and ten minutes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanpjeHdudW40cnpmSmFRWDB2WDBGb0I5MFZhUzIyazhHN2lOLWpjRVA5YWctNTROcExEREdnT3pvOEJzaHNDSWQ3eHdrXzFrRVJDNkh5THN6Um9FMHNJT2ZVcEY5LUxiTnlLU2IybEtyUVhBWnQ3emY2N0h1S21VMHk4Rl9LUnd6Zlhhc19uSkY?oc=5",
+      "source": "XDA",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-08T08:00:00Z",
       "firstSeen": "2026-12-09T02:34:07Z",
       "excerpt": "",
       "matched": [
@@ -430,11 +430,11 @@
       "press": 19,
       "scene": 11
     },
-    "windowStart": "2026-12-03T00:55:09Z",
+    "windowStart": "2026-12-03T07:14:29Z",
     "completeSince": {
-      "all": "2026-12-03T00:55:09Z",
-      "press": "2026-12-03T00:55:09Z",
-      "scene": "2026-12-03T00:55:09Z"
+      "all": "2026-12-03T07:14:29Z",
+      "press": "2026-12-03T07:14:29Z",
+      "scene": "2026-12-03T07:14:29Z"
     }
   }
 }
