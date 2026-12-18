@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:15:07Z",
+  "generatedAt": "2026-12-18T17:41:54Z",
   "items": [
     {
       "id": "0aea8216d363",
@@ -182,21 +182,6 @@
       ]
     },
     {
-      "id": "30f857ac0a4c",
-      "title": "PS5 vs Wii Sales Comparison - October 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakhTWnJ2YjRjWS1XT05WbVk2MUk2MGpvTFY0ZjN4QlFjTVhmZVhOM2ZYeThhWF9IZGFSRVN2Y20yVWZEV0VUOWhCS3N2RFVJcDFYcktmZ3drTHFmSkJvX213MFZlR2VjZGRmWHVoNXh0YThqYTNNOFRudm05REpQUlVGSVlJZEg3?oc=5",
-      "source": "VGChartz",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-04T15:09:38Z",
-      "firstSeen": "2026-12-04T16:57:19Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "478176e7f6b8",
       "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
       "url": "https://www.nintendolife.com/features/dont-have-your-wii-set-up-here-are-20-wii-games-you-can-play-on-switch",
@@ -301,6 +286,18 @@
       "published": "2026-11-17T02:20:28Z",
       "firstSeen": "2026-11-17T03:49:08Z",
       "excerpt": "This is my in-game cutscene system, called the Arcroarts Animation System. It's part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…",
+      "matched": []
+    },
+    {
+      "id": "1fc973eea2dc",
+      "title": "Here's every documented way the Wii hurt people (iceberg)",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
+      "source": "r/wii",
+      "sourceId": "reddit-wii",
+      "tab": "scene",
+      "published": "2026-11-17T01:06:35Z",
+      "firstSeen": "2026-11-17T03:49:08Z",
+      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
       "matched": []
     },
     {
@@ -427,14 +424,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 19,
-      "scene": 11
+      "press": 18,
+      "scene": 12
     },
-    "windowStart": "2026-12-04T05:15:07Z",
+    "windowStart": "2026-12-04T17:41:54Z",
     "completeSince": {
-      "all": "2026-12-04T05:15:07Z",
-      "press": "2026-12-04T05:15:07Z",
-      "scene": "2026-12-04T05:15:07Z"
+      "all": "2026-12-04T17:41:54Z",
+      "press": "2026-12-04T17:41:54Z",
+      "scene": "2026-12-04T17:41:54Z"
     }
   }
 }
