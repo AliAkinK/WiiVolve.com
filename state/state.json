@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "9d266fb016637c7e25cdfff24cdb602fdea57405a381c0c4e2091c8ba6cc9932",
+  "signature": "c713b9b5e169b39e0d770858325a502788b820122581c94a3028e984076045a0",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-19T01:15:14Z",
+  "lastWrite": "2026-12-19T06:13:42Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -27,6 +27,7 @@
     "0f8688d6267c": "2026-06-24T07:00:00Z",
     "11ea74c38072": "2024-07-26T11:00:00Z",
     "126848b06d08": "2026-06-24T07:00:00Z",
+    "129248a0bc4c": "2026-10-21T07:00:00Z",
     "17861fa5b00f": "2026-04-14T07:00:00Z",
     "181da544f3ae": "2026-12-16T18:54:55Z",
     "183f0be4a832": "2026-11-15T01:52:30Z",
@@ -104,10 +105,10 @@
     "54d8aafa577b": "2026-11-09T07:56:44Z",
     "5579c2f30ee4": "2025-05-14T17:30:57Z",
     "57fec4247196": "2026-10-29T07:57:31Z",
-    "589be9093cc4": "2026-03-20T07:00:00Z",
     "5990ef4cab66": "2026-03-12T07:00:00Z",
     "59e496bcc676": "2026-11-20T03:09:48Z",
     "5b9a4f30e349": "2026-09-24T04:36:38Z",
+    "5c23d1c72ef6": "2026-06-05T07:00:00Z",
     "5db4ffa8faf7": "2026-11-12T01:31:35Z",
     "6192b84301f1": "2024-07-15T20:54:59Z",
     "61dc30e4d790": "2026-11-12T01:31:35Z",
@@ -220,7 +221,6 @@
     "d8a89993727a": "2026-11-04T17:22:25Z",
     "d8cf82c4b463": "2026-11-30T21:23:36Z",
     "d928b9d87b55": "2026-11-17T13:19:10Z",
-    "d9f2958662e0": "2026-02-04T08:00:00Z",
     "da4350178fd7": "2026-11-19T21:29:19Z",
     "db9eddafe83c": "2026-10-26T07:00:00Z",
     "de16ade6e837": "2026-07-10T07:00:00Z",
@@ -270,8 +270,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -279,19 +279,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Fri, 18 Dec 2026 19:31:00 -0000",
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "lastModified": "Sat, 19 Dec 2026 06:00:00 -0000",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"5e83c569a2ce89d4a00d931556bc0061\"",
-      "lastModified": "Fri, 18 Dec 2026 22:49:11 GMT",
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "etag": "W/\"51bcd89457975b59f96c02294e3fcff7\"",
+      "lastModified": "Sat, 19 Dec 2026 05:00:56 GMT",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -300,8 +300,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -310,21 +310,21 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
         {
-          "id": "0aea8216d363",
+          "id": "c434960d3ed9",
           "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejdvX3l5aXdhZGt1RGtIamVnQjQxcEFIZUdiM0swZnhxaG1meWtpRW9ZRkdTYldVNzhCNkpUR0VobnlKOTBRRkU0d201dzdBdVBFNUxKUTJ4TjFJdnZyXzFOb3lMcVZ2Q1FTWmlzZW9rX19nU0RVUDl3UmZnOHVzdGswV0FEam5RQXp5WF84VEdtc3BPcG9UanhsM1BISFFnYzBjTUxkUWdQU0R0T2p4RktWZVNWVlV0TWkybXNpY0xuXzFPeXZENnVHVXV6QW8?oc=5",
-          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
+          "source": "Complex",
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-17T22:46:44Z",
+          "published": "2026-12-17T22:22:04Z",
           "firstSeen": "2026-12-17T23:36:34Z",
           "excerpt": "",
           "matched": [
@@ -544,7 +544,7 @@
         },
         {
           "id": "df3aaaca8c16",
-          "title": "20 Years Later, the Wii Remains Nintendo’s Most Important Console",
+          "title": "How the Wii Proved to be Nintendo’s Most Important Console",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjJkNFQzSmZoQ1hrVGN2MHlKT0VWQkozLUFHVXhlbThpNkFsWXJPaVg1ZTNjTGNRSjRUbjhDZjE0OC1ralNUVm82dGo2ODh4dUFabG9NenR2WkFtNzFyVEk3Z2ltMXYxSGdVYzZsUXBFSlc2VXJJMV9qLXQzV0g5S3hDTWlEbnB5MFBBUlNRd3FMcWVJaFlJ?oc=5",
           "source": "IGN",
           "sourceId": "googlenews",
@@ -597,6 +597,21 @@
           "tab": "press",
           "published": "2026-10-26T07:00:00Z",
           "firstSeen": "2026-10-26T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "129248a0bc4c",
+          "title": "Nintendo Switch Sports Resort Is a Full-Circle Experience for Anyone Who Grew Up With the Wii (Review)",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd1h3c0JkbXQ0NXl5M2hjNEM1OXlub2c2QW5KcmtCYkdvaUhyXzFJSUlWU0RkWmdRa1hhQ09uaF9ZSjAyWXhzS1FfWXU0SkdrOFotc01UOS1YWXhxQ21oRFU1YjlpbTNJNUtvV0gtUktrUDBQd0Q0Z2ltbmtvdw?oc=5",
+          "source": "ComicBook.com",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-10-21T07:00:00Z",
+          "firstSeen": "2026-10-21T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1052,29 +1067,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "026a79b9dbd4",
-          "title": "PS5 vs Wii Sales Comparison - April 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1BvQ0JQVGNsbm1fcFlLUEExMTMtUFBMelRRbVJLU1NfN21HaHc1LUNqQ0NySHV1YnN0Q2tpdjZ5SUM5RzhkUVROUDl1N2dTSlFjX0VITmpqNENHa2RHMTBuZ2dzd2diRVROZ1ZJOTBWWndsdF9xSEtWYWlNZ0JjYkR3TFhaUQ?oc=5",
-          "source": "VGChartz",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-06T07:00:00Z",
-          "firstSeen": "2026-06-06T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"72cbe902d4ddce0623d484b631955fd9\"",
-      "lastModified": "Sat, 19 Dec 2026 00:00:57 GMT",
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "etag": "W/\"4977492223a8c56adff34a246932f5d7\"",
+      "lastModified": "Sat, 19 Dec 2026 06:01:03 GMT",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1172,10 +1172,10 @@
     "dolphin": {
       "etag": "W/\"3dfa1640e07615298f55146fa345a816\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-19T01:15:14Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
+      "lastOk": "2026-12-19T06:13:42Z",
+      "lastAttempt": "2026-12-19T06:13:42Z",
       "failures": 0,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "error": null,
       "items": [
         {
@@ -1424,8 +1424,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
-      "failures": 69,
+      "lastAttempt": "2026-12-19T06:13:42Z",
+      "failures": 70,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1723,8 +1723,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-19T01:15:14Z",
-      "failures": 69,
+      "lastAttempt": "2026-12-19T06:13:42Z",
+      "failures": 70,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
