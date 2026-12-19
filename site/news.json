@@ -1,16 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:13:42Z",
+  "generatedAt": "2026-12-19T12:03:03Z",
   "items": [
     {
-      "id": "c434960d3ed9",
+      "id": "6e119283cead",
+      "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+      "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "tab": "scene",
+      "published": "2026-12-19T12:00:06Z",
+      "firstSeen": "2026-12-19T12:03:03Z",
+      "excerpt": "The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87]…",
+      "matched": [
+        "Wii"
+      ]
+    },
+    {
+      "id": "0aea8216d363",
       "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
-      "source": "Complex",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejdvX3l5aXdhZGt1RGtIamVnQjQxcEFIZUdiM0swZnhxaG1meWtpRW9ZRkdTYldVNzhCNkpUR0VobnlKOTBRRkU0d201dzdBdVBFNUxKUTJ4TjFJdnZyXzFOb3lMcVZ2Q1FTWmlzZW9rX19nU0RVUDl3UmZnOHVzdGswV0FEam5RQXp5WF84VEdtc3BPcG9UanhsM1BISFFnYzBjTUxkUWdQU0R0T2p4RktWZVNWVlV0TWkybXNpY0xuXzFPeXZENnVHVXV6QW8?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-17T22:22:04Z",
+      "published": "2026-12-17T22:31:17Z",
       "firstSeen": "2026-12-17T23:36:34Z",
       "excerpt": "",
       "matched": [
@@ -289,18 +303,6 @@
       "matched": []
     },
     {
-      "id": "1fc973eea2dc",
-      "title": "Here's every documented way the Wii hurt people (iceberg)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:06:35Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
-      "matched": []
-    },
-    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -427,11 +429,11 @@
       "press": 18,
       "scene": 12
     },
-    "windowStart": "2026-12-05T06:13:42Z",
+    "windowStart": "2026-12-05T12:03:03Z",
     "completeSince": {
-      "all": "2026-12-05T06:13:42Z",
-      "press": "2026-12-05T06:13:42Z",
-      "scene": "2026-12-05T06:13:42Z"
+      "all": "2026-12-05T12:03:03Z",
+      "press": "2026-12-05T12:03:03Z",
+      "scene": "2026-12-05T12:03:03Z"
     }
   }
 }

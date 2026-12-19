@@ -5,15 +5,24 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:13:42 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:03:03 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>WiiDot: Porting the Godot Engine to the Nintendo Wii</title>
+<link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
+<guid isPermaLink="false">6e119283cead</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:06 GMT</pubDate>
+<description>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87]…</description>
+<source url="https://hackaday.com/tag/wii/feed/">Hackaday</source>
+<category>scene</category>
+</item>
+<item>
 <title>Chad &#39;Ochocinco&#39; Johnson Says a Nintendo Wii Exposed His Girlfriend&#39;s Cheating</title>
-<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5</link>
-<guid isPermaLink="false">c434960d3ed9</guid>
-<pubDate>Thu, 17 Dec 2026 22:22:04 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Complex</source>
+<link>https://news.google.com/rss/articles/CBMizwFBVV95cUxQejdvX3l5aXdhZGt1RGtIamVnQjQxcEFIZUdiM0swZnhxaG1meWtpRW9ZRkdTYldVNzhCNkpUR0VobnlKOTBRRkU0d201dzdBdVBFNUxKUTJ4TjFJdnZyXzFOb3lMcVZ2Q1FTWmlzZW9rX19nU0RVUDl3UmZnOHVzdGswV0FEam5RQXp5WF84VEdtc3BPcG9UanhsM1BISFFnYzBjTUxkUWdQU0R0T2p4RktWZVNWVlV0TWkybXNpY0xuXzFPeXZENnVHVXV6QW8?oc=5</link>
+<guid isPermaLink="false">0aea8216d363</guid>
+<pubDate>Thu, 17 Dec 2026 22:31:17 GMT</pubDate>
+<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">NewsBreak: Local News &amp; Alerts</source>
 <category>press</category>
 </item>
 <item>
@@ -173,15 +182,6 @@
 <guid isPermaLink="false">3e0310bf1766</guid>
 <pubDate>Tue, 17 Nov 2026 02:20:28 GMT</pubDate>
 <description>This is my in-game cutscene system, called the Arcroarts Animation System. It&#39;s part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…</description>
-<source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
-<category>scene</category>
-</item>
-<item>
-<title>Here&#39;s every documented way the Wii hurt people (iceberg)</title>
-<link>https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/</link>
-<guid isPermaLink="false">1fc973eea2dc</guid>
-<pubDate>Tue, 17 Nov 2026 01:06:35 GMT</pubDate>
-<description>https://preview.redd.it/1cn1sd5io22i1.png?width=1080&amp;format=png&amp;auto=webp&amp;s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii&#39;s injury reputation and turned it into an iceberg.</description>
 <source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
 <category>scene</category>
 </item>
