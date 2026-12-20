@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:01:34Z",
+  "generatedAt": "2026-12-20T01:53:55Z",
   "items": [
     {
       "id": "6e119283cead",
@@ -76,15 +76,15 @@
       ]
     },
     {
-      "id": "d09e0074e63d",
+      "id": "f5339713705d",
       "title": "Chad Johnson reveals how a Nintendo Wii made him realise his girlfriend was cheating on him",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVlR5Z0ZEXzZsYWY3QWtWNVh6ZS10azhSVl9zbmxGQ3NxT04wVnBEN01oUkZNeWtJeEl3c3dsVDVwand3bW1FWGpncG5aa1hNRlpXbTJpTkxMcmxHQ29kdGZ3ZEJnTWZPMnFzekdnek83UFZRS2RPajJQMG5ERXNwLWpyeWU4Z09sWVE3a0gzVUtkVGJxaW40Tmd5Z3otRlhkZl9uSGln?oc=5",
-      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzNnS19waUZGS2QtRncwdGdhQVpCYU1GZnZ4TUFhVjEwZTI2SGl4MVVJa21TYkJkZFMxX1d1ZWtydFRaeGhuSUE1YkVmZWpzcFY1a2pkQ3JIQ1JiSExranBrSHdRRWdDRUFTcFNXOXQ3MEduUXFwWTVMVjBqMUYzaERLYUY1QXhlX2lLTkxjWk82aFFkb04xeHVnbE9vWThxYVpMNmR3UTBzaF81SG1OVE93Zw?oc=5",
+      "source": "HITC",
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-12T09:50:00Z",
-      "firstSeen": "2026-12-13T00:02:23Z",
+      "published": "2026-12-12T09:20:00Z",
+      "firstSeen": "2026-12-12T09:20:00Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -429,11 +429,11 @@
       "press": 18,
       "scene": 12
     },
-    "windowStart": "2026-12-05T23:01:34Z",
+    "windowStart": "2026-12-06T01:53:55Z",
     "completeSince": {
-      "all": "2026-12-05T23:01:34Z",
-      "press": "2026-12-05T23:01:34Z",
-      "scene": "2026-12-05T23:01:34Z"
+      "all": "2026-12-06T01:53:55Z",
+      "press": "2026-12-06T01:53:55Z",
+      "scene": "2026-12-06T01:53:55Z"
     }
   }
 }
