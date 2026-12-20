@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "d726edad8dbebf6b7a81f2361ca2e984740f5faba467a0026fdd32ef9a6368a6",
+  "signature": "6fa4fd69f5e9366d3f315d5d096e1cc7ae7d6f2a2b6d15833d04f1dc0b2f2cbd",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-20T01:53:55Z",
+  "lastWrite": "2026-12-20T08:03:39Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -61,7 +61,6 @@
     "35b72a7c352a": "2026-11-09T07:56:44Z",
     "3652089356b4": "2026-10-31T22:04:30Z",
     "379f962ee7b0": "2026-11-11T10:51:43Z",
-    "37f19ac736bc": "2026-07-11T07:00:00Z",
     "38cc74ba5835": "2023-07-20T08:11:32Z",
     "3a5609bf17e0": "2026-11-13T21:58:18Z",
     "3aee9369a275": "2026-12-09T02:34:07Z",
@@ -145,6 +144,7 @@
     "884b7ad8efa8": "2026-12-16T18:54:55Z",
     "885ce50c2ea2": "2026-11-05T18:43:09Z",
     "8ba2f5e2ca94": "2026-09-03T07:00:00Z",
+    "8db530ec2095": "2026-01-30T08:00:00Z",
     "8f1c22607ead": "2026-11-05T18:43:09Z",
     "919fe104059d": "2026-04-24T07:00:00Z",
     "93443e4e7fa1": "2026-11-12T18:17:17Z",
@@ -203,7 +203,6 @@
     "d45cb87b4ee9": "2026-10-31T14:15:03Z",
     "d547d3c4596f": "2026-02-16T19:52:49Z",
     "d7108c3b9c6c": "2026-11-11T13:30:22Z",
-    "d89fae8edf51": "2026-05-07T07:00:00Z",
     "d8cf82c4b463": "2026-11-30T21:23:36Z",
     "d928b9d87b55": "2026-11-17T13:19:10Z",
     "da4350178fd7": "2026-11-19T21:29:19Z",
@@ -254,8 +253,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -263,19 +262,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sat, 19 Dec 2026 19:40:00 -0000",
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastModified": "Sun, 20 Dec 2026 07:26:00 -0000",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"c0461baf1dd7725c8f1f4b3299de03ac\"",
-      "lastModified": "Sat, 19 Dec 2026 23:00:16 GMT",
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "etag": "W/\"db9520aa34b087043cf876a135bcc3fb\"",
+      "lastModified": "Sun, 20 Dec 2026 05:50:27 GMT",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -284,8 +283,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -294,8 +293,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -316,14 +315,14 @@
           ]
         },
         {
-          "id": "0aea8216d363",
+          "id": "c434960d3ed9",
           "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejdvX3l5aXdhZGt1RGtIamVnQjQxcEFIZUdiM0swZnhxaG1meWtpRW9ZRkdTYldVNzhCNkpUR0VobnlKOTBRRkU0d201dzdBdVBFNUxKUTJ4TjFJdnZyXzFOb3lMcVZ2Q1FTWmlzZW9rX19nU0RVUDl3UmZnOHVzdGswV0FEam5RQXp5WF84VEdtc3BPcG9UanhsM1BISFFnYzBjTUxkUWdQU0R0T2p4RktWZVNWVlV0TWkybXNpY0xuXzFPeXZENnVHVXV6QW8?oc=5",
-          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
+          "source": "Complex",
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-17T22:31:17Z",
+          "published": "2026-12-17T22:22:04Z",
           "firstSeen": "2026-12-17T23:36:34Z",
           "excerpt": "",
           "matched": [
@@ -370,6 +369,21 @@
           "tab": "press",
           "published": "2026-12-08T08:00:00Z",
           "firstSeen": "2026-12-08T16:38:57Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "6e44a82fedc5",
+          "title": "Nintendo’s great gamble: The Wii at 20",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5",
+          "source": "Thumbsticks",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-06T08:00:00Z",
+          "firstSeen": "2026-12-06T13:25:13Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -843,21 +857,6 @@
           ]
         },
         {
-          "id": "37f19ac736bc",
-          "title": "10 Most Infuriating Wii JRPGs",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CNXB0RXplekZZVjBUdU5SLWVneWdkbEtqMHdBNGMwWjdQSzk0Y2VoOGd4d0Fzb2JaaU40bTRsQm4wMi1oVVprRk4yN2FncTVhSlFVSWZfcS12MDNmZkJOOGFZT0t4UTg?oc=5",
-          "source": "DualShockers",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-07-11T07:00:00Z",
-          "firstSeen": "2026-07-11T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "de16ade6e837",
           "title": "Why Is Buying An Old Nintendo Wii So Much Cheaper Than A GameCube?",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IQXV5MkxyMERBN202ckxHTGpucm5iVU0yQ01nemRsWm56ZmtfRUZvNG8wQUdDal9hczFiYTRieUNlaXdBaEhUTWZmRURxUXJSSEhaLVpQck50OHFjMlRkcUgwbW9uWXduclhQVVRmN0Q0RzQ?oc=5",
@@ -1057,10 +1056,10 @@
     "hackaday": {
       "etag": "W/\"b881d9fc61ac95af022b4a001b571b84\"",
       "lastModified": "Sun, 20 Dec 2026 00:00:43 GMT",
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "error": null,
       "items": [
         {
@@ -1156,8 +1155,8 @@
     "dolphin": {
       "etag": "W/\"8d49e83672afe0f1093b16a84454beaa\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-20T01:53:55Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
+      "lastOk": "2026-12-20T08:03:39Z",
+      "lastAttempt": "2026-12-20T08:03:39Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1408,8 +1407,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
-      "failures": 73,
+      "lastAttempt": "2026-12-20T08:03:39Z",
+      "failures": 74,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1707,8 +1706,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-20T01:53:55Z",
-      "failures": 73,
+      "lastAttempt": "2026-12-20T08:03:39Z",
+      "failures": 74,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

@@ -24,14 +24,14 @@
       ]
     },
     {
-      "id": "0aea8216d363",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejdvX3l5aXdhZGt1RGtIamVnQjQxcEFIZUdiM0swZnhxaG1meWtpRW9ZRkdTYldVNzhCNkpUR0VobnlKOTBRRkU0d201dzdBdVBFNUxKUTJ4TjFJdnZyXzFOb3lMcVZ2Q1FTWmlzZW9rX19nU0RVUDl3UmZnOHVzdGswV0FEam5RQXp5WF84VEdtc3BPcG9UanhsM1BISFFnYzBjTUxkUWdQU0R0T2p4RktWZVNWVlV0TWkybXNpY0xuXzFPeXZENnVHVXV6QW8?oc=5",
+      "id": "c434960d3ed9",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
       "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
       "content_text": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-      "date_published": "2026-12-17T22:31:17Z",
+      "date_published": "2026-12-17T22:22:04Z",
       "authors": [
         {
-          "name": "NewsBreak: Local News & Alerts"
+          "name": "Complex"
         }
       ],
       "tags": [
@@ -189,21 +189,6 @@
       ]
     },
     {
-      "id": "6e44a82fedc5",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUjN6MjJzazNrb0tvZkhMMEoxeGtnTDR1S1doYVh0Ny1IY2V1N2lJRWJPTm90N2lyZnJ5VFJsc015dExOZnBWMjl5S0c2LV94RnFxMEo2OFZwOWlQVl94YkRrWE4wNWI2N2o4bTl1VmtJQ1E?oc=5",
-      "title": "Nintendo’s great gamble: The Wii at 20",
-      "content_text": "Nintendo’s great gamble: The Wii at 20",
-      "date_published": "2026-12-06T12:08:00Z",
-      "authors": [
-        {
-          "name": "Thumbsticks"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
       "id": "478176e7f6b8",
       "url": "https://www.nintendolife.com/features/dont-have-your-wii-set-up-here-are-20-wii-games-you-can-play-on-switch",
       "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
@@ -314,6 +299,21 @@
       "title": "Ingame Animation System | Nintendo GameCube\\Wii",
       "content_text": "This is my in-game cutscene system, called the Arcroarts Animation System. It's part of my own in-house game engine, which I wrote in C/C++. 😄 — The system runs across my PC and an SN Systems TDEV GameCube development…",
       "date_published": "2026-11-17T02:20:28Z",
+      "authors": [
+        {
+          "name": "r/wii"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "1fc973eea2dc",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6ylb/heres_every_documented_way_the_wii_hurt_people/",
+      "title": "Here's every documented way the Wii hurt people (iceberg)",
+      "content_text": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
+      "date_published": "2026-11-17T01:06:35Z",
       "authors": [
         {
           "name": "r/wii"
