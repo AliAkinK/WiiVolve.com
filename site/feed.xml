@@ -5,7 +5,7 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 03:53:53 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:30:11 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -80,22 +80,6 @@
 <guid isPermaLink="false">3aee9369a275</guid>
 <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">RPGFan</source>
-<category>press</category>
-</item>
-<item>
-<title>The Wii is the best console to mod in 2026, and it takes an SD card and ten minutes</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOanpjeHdudW40cnpmSmFRWDB2WDBGb0I5MFZhUzIyazhHN2lOLWpjRVA5YWctNTROcExEREdnT3pvOEJzaHNDSWQ3eHdrXzFrRVJDNkh5THN6Um9FMHNJT2ZVcEY5LUxiTnlLU2IybEtyUVhBWnQ3emY2N0h1S21VMHk4Rl9LUnd6Zlhhc19uSkY?oc=5</link>
-<guid isPermaLink="false">9fbb65fb4474</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">XDA</source>
-<category>press</category>
-</item>
-<item>
-<title>‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20</title>
-<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlMVkNYZVcxSlhuX0NZam1RanhMWVQwVnF4b2x5MkNCYmNqQ0JScEVMWVYzS1dmQVpSZmxrazc3bndielp3RXE1ZmtldUxVT01aR1M5RmhYY0dGQUVPVHdiSllBcjM5UHZOZTBDY3M5NzluaE1KbVdfUWp1Uk1fYmNoTWZjcFNvVHJ6OUVqQ2QxbjRqRFREVWMxU2d3aE1NZnN3NmdJRTZyOXZUOThLQg?oc=5</link>
-<guid isPermaLink="false">e39ac29686a8</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">The Guardian</source>
 <category>press</category>
 </item>
 <item>
@@ -179,6 +163,15 @@
 <category>scene</category>
 </item>
 <item>
+<title>Wii Sports Blue Tennis Court (No HUD)</title>
+<link>https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/</link>
+<guid isPermaLink="false">fc67f3e5c8a7</guid>
+<pubDate>Tue, 17 Nov 2026 01:01:53 GMT</pubDate>
+<description>Here&#39;s the blue tennis court from Wii Sports without the HUD. It&#39;s the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads</description>
+<source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
+<category>scene</category>
+</item>
+<item>
 <title>Channels showing instead of games - is the hard drive done?</title>
 <link>https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/</link>
 <guid isPermaLink="false">0164edd0ebb3</guid>
@@ -256,6 +249,15 @@
 <guid isPermaLink="false">401d1b3ef4a8</guid>
 <pubDate>Thu, 12 Mar 2026 05:07:10 GMT</pubDate>
 <description>Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…</description>
+<source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
+<category>scene</category>
+</item>
+<item>
+<title>Rise of the Triforce</title>
+<link>https://dolphin-emu.org/blog/2026/02/16/rise-of-the-triforce/</link>
+<guid isPermaLink="false">d547d3c4596f</guid>
+<pubDate>Mon, 16 Feb 2026 19:52:49 GMT</pubDate>
+<description>During the rapid technological advancements of the early 1990s, the video game industry was on the cusp of a massive addition - another dimension. With console shenanigans like the Super FX chip giving players a taste…</description>
 <source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
 <category>scene</category>
 </item>
