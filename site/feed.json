@@ -114,36 +114,6 @@
       ]
     },
     {
-      "id": "30a79759cdb0",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2loeTN6SzhQLWtqM1g5V1k4WUY3dEk4QjFsU0ROWjg4eDVKampyN216aUVoTXpWclhscHdjSDNuQk1XbDhTdURVTnJtYkg1NlZSTE1ZZE9vUVhsT1BhUlZhRFl4dnBCenF4VnRDd1NXU2w1ODdwcWd4eUlQcVJyNS11X2gzdnBmUVpN?oc=5",
-      "title": "12 Weird Wii RPGs: A 20th-Anniversary Retrospective",
-      "content_text": "12 Weird Wii RPGs: A 20th-Anniversary Retrospective",
-      "date_published": "2026-12-08T18:06:58Z",
-      "authors": [
-        {
-          "name": "destroy all fanboys!"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
-      "id": "3aee9369a275",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EUm5HWEhrMGFnSG5NcUJKU0lRUzhRQkYzam5LNG5IajA4ZGhGdnYydWx2Wm9SQmV0ekdxR1lzQURlOEthUkx2b294ejcxRUpnU0VKRlJ3OEJ4UmJPNjZRWXpwanQtQVZwYUVkMg?oc=5",
-      "title": "Wiirdness: The Wonderful World of 12 Weird Wii RPGs",
-      "content_text": "Wiirdness: The Wonderful World of 12 Weird Wii RPGs",
-      "date_published": "2026-12-08T17:00:00Z",
-      "authors": [
-        {
-          "name": "RPGFan"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
       "id": "478176e7f6b8",
       "url": "https://www.nintendolife.com/features/dont-have-your-wii-set-up-here-are-20-wii-games-you-can-play-on-switch",
       "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
@@ -369,6 +339,21 @@
       ]
     },
     {
+      "id": "329b3177e34a",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "content_text": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "date_published": "2026-11-11T16:07:46Z",
+      "authors": [
+        {
+          "name": "r/WiiHacks"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
       "id": "5b9a4f30e349",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
       "title": "Dolphin Progress Report: Release 2609",
@@ -452,6 +437,21 @@
       "authors": [
         {
           "name": "Hackaday"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "f8a3463f6b91",
+      "url": "https://dolphin-emu.org/blog/2025/12/22/dolphin-progress-report-release-2512/",
+      "title": "Dolphin Progress Report: Release 2512",
+      "content_text": "With the holiday season reaching its apex, we have a few surprises for those of you that have been patiently waiting. The latest release of Dolphin is stuffed with treats. Our first present is presentation - frame…",
+      "date_published": "2025-12-22T06:46:16Z",
+      "authors": [
+        {
+          "name": "Dolphin Emulator"
         }
       ],
       "tags": [

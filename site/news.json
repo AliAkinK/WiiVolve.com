@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:30:11Z",
+  "generatedAt": "2026-12-22T19:15:47Z",
   "items": [
     {
       "id": "6e119283cead",
@@ -100,36 +100,6 @@
       "tab": "press",
       "published": "2026-12-10T03:30:00Z",
       "firstSeen": "2026-12-10T06:50:10Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "30a79759cdb0",
-      "title": "12 Weird Wii RPGs: A 20th-Anniversary Retrospective",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2loeTN6SzhQLWtqM1g5V1k4WUY3dEk4QjFsU0ROWjg4eDVKampyN216aUVoTXpWclhscHdjSDNuQk1XbDhTdURVTnJtYkg1NlZSTE1ZZE9vUVhsT1BhUlZhRFl4dnBCenF4VnRDd1NXU2w1ODdwcWd4eUlQcVJyNS11X2gzdnBmUVpN?oc=5",
-      "source": "destroy all fanboys!",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-08T18:06:58Z",
-      "firstSeen": "2026-12-09T02:34:07Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "3aee9369a275",
-      "title": "Wiirdness: The Wonderful World of 12 Weird Wii RPGs",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EUm5HWEhrMGFnSG5NcUJKU0lRUzhRQkYzam5LNG5IajA4ZGhGdnYydWx2Wm9SQmV0ekdxR1lzQURlOEthUkx2b294ejcxRUpnU0VKRlJ3OEJ4UmJPNjZRWXpwanQtQVZwYUVkMg?oc=5",
-      "source": "RPGFan",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-08T17:00:00Z",
-      "firstSeen": "2026-12-09T02:34:07Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -330,6 +300,18 @@
       "matched": []
     },
     {
+      "id": "329b3177e34a",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T16:07:46Z",
+      "firstSeen": "2026-11-12T23:41:04Z",
+      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "matched": []
+    },
+    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -405,6 +387,18 @@
         "Wii",
         "WiiLink"
       ]
+    },
+    {
+      "id": "f8a3463f6b91",
+      "title": "Dolphin Progress Report: Release 2512",
+      "url": "https://dolphin-emu.org/blog/2025/12/22/dolphin-progress-report-release-2512/",
+      "source": "Dolphin Emulator",
+      "sourceId": "dolphin",
+      "tab": "scene",
+      "published": "2025-12-22T06:46:16Z",
+      "firstSeen": "2025-12-22T06:46:16Z",
+      "excerpt": "With the holiday season reaching its apex, we have a few surprises for those of you that have been patiently waiting. The latest release of Dolphin is stuffed with treats. Our first present is presentation - frame…",
+      "matched": []
     }
   ],
   "meta": {
@@ -414,14 +408,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 14,
-      "scene": 16
+      "press": 12,
+      "scene": 18
     },
-    "windowStart": "2026-12-08T11:30:11Z",
+    "windowStart": "2026-12-08T19:15:47Z",
     "completeSince": {
-      "all": "2026-12-08T11:30:11Z",
-      "press": "2026-12-08T11:30:11Z",
-      "scene": "2026-12-08T11:30:11Z"
+      "all": "2026-12-08T19:15:47Z",
+      "press": "2026-12-08T19:15:47Z",
+      "scene": "2026-12-08T19:15:47Z"
     }
   }
 }
