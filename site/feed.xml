@@ -5,9 +5,25 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:15:47 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:50:49 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chad Johnson Shares His Nintendo Wii Cheating Story</title>
+<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlc1anlXMnNXVmZNUGhSZklIY1JzSUJXb0I5SXF6OTlXWVEwcWlIUDY5cWdlQzJXY0tTLVp3Wi12djlaWk5MOWJGNk1LWnhsWmlza3RHVlRZTGVuQnEtWDVEd2JBT2hEUVpaVC0xQWFnYmJQd2hFY21JRDYwREtfRXRaZktXaDFLN25sZl9OREhFV2hGSEE3SUx3MzRmV1kxQ081WQ?oc=5</link>
+<guid isPermaLink="false">6da7ac0ecbed</guid>
+<pubDate>Tue, 22 Dec 2026 22:22:04 GMT</pubDate>
+<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Yahoo</source>
+<category>press</category>
+</item>
+<item>
+<title>Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzFmUmRjX2JOQmFQSGttVDJGWk1JUWd4RERJWTFtb0hNYmhMR3psMVFwdmtXUXFMRjJiWFpoZ2hvbjNaa2IzdnVFN0Y2anB5ckZkUi1xOWl0clluWm9kNUhkSzR5YjNLN2NNUGNIT3FqWEVuU2hkcW9PT1hldE9mNFF5eTNFdw?oc=5</link>
+<guid isPermaLink="false">7c2dd5fa7312</guid>
+<pubDate>Tue, 22 Dec 2026 21:18:07 GMT</pubDate>
+<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TechEBlog -</source>
+<category>press</category>
+</item>
 <item>
 <title>WiiDot: Porting the Godot Engine to the Nintendo Wii</title>
 <link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
@@ -201,15 +217,6 @@
 <category>scene</category>
 </item>
 <item>
-<title>Nintendo Wii 3rd-party wireless controller support🙏🙏</title>
-<link>https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/</link>
-<guid isPermaLink="false">329b3177e34a</guid>
-<pubDate>Wed, 11 Nov 2026 16:07:46 GMT</pubDate>
-<description>So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I&#39;ll need an actual controller instead of my usual Wii Remote + Nunchuck. I can&#39;t use wired controllers, and…</description>
-<source url="https://www.reddit.com/r/WiiHacks/.rss">r/WiiHacks</source>
-<category>scene</category>
-</item>
-<item>
 <title>Dolphin Progress Report: Release 2609</title>
 <link>https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/</link>
 <guid isPermaLink="false">5b9a4f30e349</guid>
@@ -261,15 +268,6 @@
 <pubDate>Thu, 22 Jan 2026 09:00:06 GMT</pubDate>
 <description>The Nintendo Wii first launched in 2006, and quickly became a fixture in living rooms around the world. It offered motion-controlled bowling, some basic internet features, and a pretty decent Zelda…</description>
 <source url="https://hackaday.com/tag/wii/feed/">Hackaday</source>
-<category>scene</category>
-</item>
-<item>
-<title>Dolphin Progress Report: Release 2512</title>
-<link>https://dolphin-emu.org/blog/2025/12/22/dolphin-progress-report-release-2512/</link>
-<guid isPermaLink="false">f8a3463f6b91</guid>
-<pubDate>Mon, 22 Dec 2025 06:46:16 GMT</pubDate>
-<description>With the holiday season reaching its apex, we have a few surprises for those of you that have been patiently waiting. The latest release of Dolphin is stuffed with treats. Our first present is presentation - frame…</description>
-<source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
 <category>scene</category>
 </item>
 </channel>

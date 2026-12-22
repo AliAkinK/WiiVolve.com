@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:15:47Z",
+  "generatedAt": "2026-12-22T23:50:49Z",
   "items": [
+    {
+      "id": "6da7ac0ecbed",
+      "title": "Chad Johnson Shares His Nintendo Wii Cheating Story",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlc1anlXMnNXVmZNUGhSZklIY1JzSUJXb0I5SXF6OTlXWVEwcWlIUDY5cWdlQzJXY0tTLVp3Wi12djlaWk5MOWJGNk1LWnhsWmlza3RHVlRZTGVuQnEtWDVEd2JBT2hEUVpaVC0xQWFnYmJQd2hFY21JRDYwREtfRXRaZktXaDFLN25sZl9OREhFV2hGSEE3SUx3MzRmV1kxQ081WQ?oc=5",
+      "source": "Yahoo",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-22T22:22:04Z",
+      "firstSeen": "2026-12-22T23:50:49Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
+    {
+      "id": "7c2dd5fa7312",
+      "title": "Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzFmUmRjX2JOQmFQSGttVDJGWk1JUWd4RERJWTFtb0hNYmhMR3psMVFwdmtXUXFMRjJiWFpoZ2hvbjNaa2IzdnVFN0Y2anB5ckZkUi1xOWl0clluWm9kNUhkSzR5YjNLN2NNUGNIT3FqWEVuU2hkcW9PT1hldE9mNFF5eTNFdw?oc=5",
+      "source": "TechEBlog -",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-22T21:18:07Z",
+      "firstSeen": "2026-12-22T23:50:49Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "6e119283cead",
       "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
@@ -300,18 +330,6 @@
       "matched": []
     },
     {
-      "id": "329b3177e34a",
-      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
-      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
-      "source": "r/WiiHacks",
-      "sourceId": "reddit-wiihacks",
-      "tab": "scene",
-      "published": "2026-11-11T16:07:46Z",
-      "firstSeen": "2026-11-12T23:41:04Z",
-      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
-      "matched": []
-    },
-    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -387,18 +405,6 @@
         "Wii",
         "WiiLink"
       ]
-    },
-    {
-      "id": "f8a3463f6b91",
-      "title": "Dolphin Progress Report: Release 2512",
-      "url": "https://dolphin-emu.org/blog/2025/12/22/dolphin-progress-report-release-2512/",
-      "source": "Dolphin Emulator",
-      "sourceId": "dolphin",
-      "tab": "scene",
-      "published": "2025-12-22T06:46:16Z",
-      "firstSeen": "2025-12-22T06:46:16Z",
-      "excerpt": "With the holiday season reaching its apex, we have a few surprises for those of you that have been patiently waiting. The latest release of Dolphin is stuffed with treats. Our first present is presentation - frame…",
-      "matched": []
     }
   ],
   "meta": {
@@ -408,14 +414,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 12,
-      "scene": 18
+      "press": 14,
+      "scene": 16
     },
-    "windowStart": "2026-12-08T19:15:47Z",
+    "windowStart": "2026-12-08T23:50:49Z",
     "completeSince": {
-      "all": "2026-12-08T19:15:47Z",
-      "press": "2026-12-08T19:15:47Z",
-      "scene": "2026-12-08T19:15:47Z"
+      "all": "2026-12-08T23:50:49Z",
+      "press": "2026-12-08T23:50:49Z",
+      "scene": "2026-12-08T23:50:49Z"
     }
   }
 }

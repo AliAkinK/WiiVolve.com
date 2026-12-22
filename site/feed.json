@@ -9,6 +9,36 @@
   "language": "en",
   "items": [
     {
+      "id": "6da7ac0ecbed",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlc1anlXMnNXVmZNUGhSZklIY1JzSUJXb0I5SXF6OTlXWVEwcWlIUDY5cWdlQzJXY0tTLVp3Wi12djlaWk5MOWJGNk1LWnhsWmlza3RHVlRZTGVuQnEtWDVEd2JBT2hEUVpaVC0xQWFnYmJQd2hFY21JRDYwREtfRXRaZktXaDFLN25sZl9OREhFV2hGSEE3SUx3MzRmV1kxQ081WQ?oc=5",
+      "title": "Chad Johnson Shares His Nintendo Wii Cheating Story",
+      "content_text": "Chad Johnson Shares His Nintendo Wii Cheating Story",
+      "date_published": "2026-12-22T22:22:04Z",
+      "authors": [
+        {
+          "name": "Yahoo"
+        }
+      ],
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "7c2dd5fa7312",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzFmUmRjX2JOQmFQSGttVDJGWk1JUWd4RERJWTFtb0hNYmhMR3psMVFwdmtXUXFMRjJiWFpoZ2hvbjNaa2IzdnVFN0Y2anB5ckZkUi1xOWl0clluWm9kNUhkSzR5YjNLN2NNUGNIT3FqWEVuU2hkcW9PT1hldE9mNFF5eTNFdw?oc=5",
+      "title": "Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case",
+      "content_text": "Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case",
+      "date_published": "2026-12-22T21:18:07Z",
+      "authors": [
+        {
+          "name": "TechEBlog -"
+        }
+      ],
+      "tags": [
+        "press"
+      ]
+    },
+    {
       "id": "6e119283cead",
       "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
       "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
@@ -339,21 +369,6 @@
       ]
     },
     {
-      "id": "329b3177e34a",
-      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
-      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
-      "content_text": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
-      "date_published": "2026-11-11T16:07:46Z",
-      "authors": [
-        {
-          "name": "r/WiiHacks"
-        }
-      ],
-      "tags": [
-        "scene"
-      ]
-    },
-    {
       "id": "5b9a4f30e349",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
       "title": "Dolphin Progress Report: Release 2609",
@@ -437,21 +452,6 @@
       "authors": [
         {
           "name": "Hackaday"
-        }
-      ],
-      "tags": [
-        "scene"
-      ]
-    },
-    {
-      "id": "f8a3463f6b91",
-      "url": "https://dolphin-emu.org/blog/2025/12/22/dolphin-progress-report-release-2512/",
-      "title": "Dolphin Progress Report: Release 2512",
-      "content_text": "With the holiday season reaching its apex, we have a few surprises for those of you that have been patiently waiting. The latest release of Dolphin is stuffed with treats. Our first present is presentation - frame…",
-      "date_published": "2025-12-22T06:46:16Z",
-      "authors": [
-        {
-          "name": "Dolphin Emulator"
         }
       ],
       "tags": [
