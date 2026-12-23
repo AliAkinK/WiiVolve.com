@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "abc05ae54abea397a19fa1778e275eb4ff401f8cf52c85474b324c7f57e5f741",
+  "signature": "bfdc8e54fc4f9ebcedc93ed4d423ec4fd9b174354305f1cd8d077f5bb6fdfa00",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-23T13:41:04Z",
+  "lastWrite": "2026-12-23T19:56:43Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -30,7 +30,6 @@
     "183f0be4a832": "2026-11-15T01:52:30Z",
     "18b955caef93": "2026-11-16T09:37:05Z",
     "18ce44a38ce9": "2026-03-19T07:00:00Z",
-    "1c9799c1b985": "2026-11-08T16:41:19Z",
     "1d1fdbe6b16f": "2026-04-10T07:00:00Z",
     "1f990076bca0": "2026-11-17T13:19:10Z",
     "1fc973eea2dc": "2026-11-17T03:49:08Z",
@@ -95,6 +94,7 @@
     "59e496bcc676": "2026-11-20T03:09:48Z",
     "5b9a4f30e349": "2026-09-24T04:36:38Z",
     "5c23d1c72ef6": "2026-06-05T07:00:00Z",
+    "5c9c74789ca3": "2026-12-12T08:00:00Z",
     "5d5277f6a433": "2026-12-20T01:53:55Z",
     "5db4ffa8faf7": "2026-11-12T01:31:35Z",
     "6192b84301f1": "2024-07-15T20:54:59Z",
@@ -147,6 +147,7 @@
     "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
     "9482079d87e5": "2026-11-12T18:17:17Z",
+    "95133b06dbf6": "2026-08-30T07:00:00Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
@@ -188,7 +189,6 @@
     "cc62fddf4602": "2026-06-15T07:00:00Z",
     "cc76d5bf4d8d": "2026-11-16T09:37:05Z",
     "ce3fa9d6925f": "2026-10-29T20:57:24Z",
-    "ce7ceae701d8": "2026-01-22T08:00:00Z",
     "cf81d239f637": "2026-11-09T18:44:56Z",
     "cff7d8b58fb1": "2026-06-08T07:00:00Z",
     "d09e0074e63d": "2026-12-12T09:20:00Z",
@@ -245,8 +245,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -269,19 +269,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Wed, 23 Dec 2026 09:35:00 -0000",
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "lastModified": "Wed, 23 Dec 2026 19:13:00 -0000",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"e74ee60f6fd1ac5dbd216eb76da58e57\"",
-      "lastModified": "Wed, 23 Dec 2026 12:25:44 GMT",
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "etag": "W/\"a69c77f7be0763e5d54bd5dc7787f201\"",
+      "lastModified": "Wed, 23 Dec 2026 17:23:23 GMT",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -290,8 +290,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -300,8 +300,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -367,15 +367,15 @@
           ]
         },
         {
-          "id": "d09e0074e63d",
+          "id": "5c9c74789ca3",
           "title": "Chad Johnson reveals how a Nintendo Wii made him realise his girlfriend was cheating on him",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVlR5Z0ZEXzZsYWY3QWtWNVh6ZS10azhSVl9zbmxGQ3NxT04wVnBEN01oUkZNeWtJeEl3c3dsVDVwand3bW1FWGpncG5aa1hNRlpXbTJpTkxMcmxHQ29kdGZ3ZEJnTWZPMnFzekdnek83UFZRS2RPajJQMG5ERXNwLWpyeWU4Z09sWVE3a0gzVUtkVGJxaW40Tmd5Z3otRlhkZl9uSGln?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TT0g0blRFN2FsWUlGMHlWX180Z1Nka1VGaGE3X0c1U2h2OTdZMVNHTDBaaTVSRzVWM3NEMXphWkl5WFpJV3hISnNLTzNmV0FfRUpjRTdGYlNjLXk4RnRlVTZydU5CUXdJYWZjWVBDUGhDU0lIMVp1YjVn?oc=5",
           "source": "Yahoo",
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
           "published": "2026-12-12T08:00:00Z",
-          "firstSeen": "2026-12-12T09:20:00Z",
+          "firstSeen": "2026-12-12T08:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -803,6 +803,21 @@
           ]
         },
         {
+          "id": "95133b06dbf6",
+          "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
+          "source": "ScreenRant",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-30T07:00:00Z",
+          "firstSeen": "2026-08-30T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -1042,29 +1057,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "cc62fddf4602",
-          "title": "Nintendo Wii Exclusive RPG From 2009 Officially Getting Remaster in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdEZ0Vjd5Z1VWZGZMQW1JRUJQVThPN19YODRHejBQVVdVTVR6TEJFU3N4eVV6THY0YzRtVVBYdklYZjFwTW5aby1Gb1hUX1hJVzFReHIzT3paUXNPN2FOSjlYRFRpQThweHAyLWkyUFJsY3pYVkJCcXZn?oc=5",
-          "source": "ComicBook.com",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-15T07:00:00Z",
-          "firstSeen": "2026-06-15T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"e5324926aa7b2916039f71f26e81e6f6\"",
-      "lastModified": "Wed, 23 Dec 2026 03:00:51 GMT",
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "etag": "W/\"cebaa8e1768433378da04c14e597d4a9\"",
+      "lastModified": "Wed, 23 Dec 2026 19:30:33 GMT",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1162,8 +1162,8 @@
     "dolphin": {
       "etag": "W/\"252e90478d34a0c91d927dbbcd40b559\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-23T13:41:04Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
+      "lastOk": "2026-12-23T19:56:43Z",
+      "lastAttempt": "2026-12-23T19:56:43Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1414,8 +1414,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
-      "failures": 83,
+      "lastAttempt": "2026-12-23T19:56:43Z",
+      "failures": 84,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1713,8 +1713,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-23T13:41:04Z",
-      "failures": 83,
+      "lastAttempt": "2026-12-23T19:56:43Z",
+      "failures": 84,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
