@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "d373ea59216662f2c5b16b1dcede915192231f314edff150cff5d2c309b470ed",
+  "signature": "abc05ae54abea397a19fa1778e275eb4ff401f8cf52c85474b324c7f57e5f741",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-23T05:55:46Z",
+  "lastWrite": "2026-12-23T13:41:04Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -71,12 +71,10 @@
     "3fbd14de8f0f": "2026-07-20T07:00:00Z",
     "401d1b3ef4a8": "2026-03-12T05:07:10Z",
     "4180cb0161c6": "2026-11-10T09:44:52Z",
-    "41a8f36ed926": "2026-11-08T10:15:36Z",
     "41b4da9e6c69": "2026-11-10T02:04:23Z",
     "438ce03d958c": "2024-12-02T01:45:31Z",
     "44347108aaf3": "2026-11-13T15:22:31Z",
     "4689e1538596": "2026-11-16T09:37:05Z",
-    "46ae0db7fb93": "2026-11-08T10:15:36Z",
     "478176e7f6b8": "2026-11-21T17:28:20Z",
     "49d379b15399": "2026-05-23T07:00:00Z",
     "4a27b425e27b": "2026-02-09T08:00:00Z",
@@ -96,6 +94,7 @@
     "5990ef4cab66": "2026-03-12T07:00:00Z",
     "59e496bcc676": "2026-11-20T03:09:48Z",
     "5b9a4f30e349": "2026-09-24T04:36:38Z",
+    "5c23d1c72ef6": "2026-06-05T07:00:00Z",
     "5d5277f6a433": "2026-12-20T01:53:55Z",
     "5db4ffa8faf7": "2026-11-12T01:31:35Z",
     "6192b84301f1": "2024-07-15T20:54:59Z",
@@ -140,6 +139,7 @@
     "884b7ad8efa8": "2026-12-16T18:54:55Z",
     "885ce50c2ea2": "2026-11-05T18:43:09Z",
     "8ba2f5e2ca94": "2026-09-03T07:00:00Z",
+    "8dd8abf60c33": "2026-12-23T13:41:04Z",
     "8f1c22607ead": "2026-11-05T18:43:09Z",
     "9173a61f72c7": "2026-12-14T14:28:51Z",
     "919fe104059d": "2026-04-24T07:00:00Z",
@@ -147,7 +147,6 @@
     "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
     "9482079d87e5": "2026-11-12T18:17:17Z",
-    "95133b06dbf6": "2026-08-30T07:00:00Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
@@ -246,28 +245,43 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
-      "items": []
+      "items": [
+        {
+          "id": "8dd8abf60c33",
+          "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
+          "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
+          "source": "Nintendo Life",
+          "sourceId": "nintendolife",
+          "tab": "press",
+          "published": "2026-12-23T13:00:00Z",
+          "firstSeen": "2026-12-23T13:41:04Z",
+          "excerpt": "Twilight zone. The Wii’s 20th anniversary may conjure memories of smashed television sets, questionable Miis, and a time when the term ‘waggle’ was drafted into daily lexicon, but for those who did get one at launch in…",
+          "matched": [
+            "Wii"
+          ]
+        }
+      ]
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Wed, 23 Dec 2026 05:16:00 -0000",
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "lastModified": "Wed, 23 Dec 2026 09:35:00 -0000",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"e813c0f89108e072a50f40d39a33910b\"",
-      "lastModified": "Wed, 23 Dec 2026 03:08:20 GMT",
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "etag": "W/\"e74ee60f6fd1ac5dbd216eb76da58e57\"",
+      "lastModified": "Wed, 23 Dec 2026 12:25:44 GMT",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -276,8 +290,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -286,8 +300,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -789,21 +803,6 @@
           ]
         },
         {
-          "id": "95133b06dbf6",
-          "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
-          "source": "ScreenRant",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-08-30T07:00:00Z",
-          "firstSeen": "2026-08-30T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -1043,16 +1042,31 @@
           "matched": [
             "Wii"
           ]
+        },
+        {
+          "id": "cc62fddf4602",
+          "title": "Nintendo Wii Exclusive RPG From 2009 Officially Getting Remaster in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdEZ0Vjd5Z1VWZGZMQW1JRUJQVThPN19YODRHejBQVVdVTVR6TEJFU3N4eVV6THY0YzRtVVBYdklYZjFwTW5aby1Gb1hUX1hJVzFReHIzT3paUXNPN2FOSjlYRFRpQThweHAyLWkyUFJsY3pYVkJCcXZn?oc=5",
+          "source": "ComicBook.com",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-06-15T07:00:00Z",
+          "firstSeen": "2026-06-15T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"b1a538d61b1e5b4269f969854ef943fb\"",
-      "lastModified": "Tue, 22 Dec 2026 21:00:56 GMT",
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "etag": "W/\"e5324926aa7b2916039f71f26e81e6f6\"",
+      "lastModified": "Wed, 23 Dec 2026 03:00:51 GMT",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": [
         {
@@ -1148,8 +1162,8 @@
     "dolphin": {
       "etag": "W/\"252e90478d34a0c91d927dbbcd40b559\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-23T05:55:46Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
+      "lastOk": "2026-12-23T13:41:04Z",
+      "lastAttempt": "2026-12-23T13:41:04Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1400,8 +1414,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
-      "failures": 82,
+      "lastAttempt": "2026-12-23T13:41:04Z",
+      "failures": 83,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1699,8 +1713,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-23T05:55:46Z",
-      "failures": 82,
+      "lastAttempt": "2026-12-23T13:41:04Z",
+      "failures": 83,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

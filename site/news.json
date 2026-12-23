@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T05:55:46Z",
+  "generatedAt": "2026-12-23T13:41:04Z",
   "items": [
+    {
+      "id": "8dd8abf60c33",
+      "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
+      "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
+      "source": "Nintendo Life",
+      "sourceId": "nintendolife",
+      "tab": "press",
+      "published": "2026-12-23T13:00:00Z",
+      "firstSeen": "2026-12-23T13:41:04Z",
+      "excerpt": "Twilight zone. The Wii’s 20th anniversary may conjure memories of smashed television sets, questionable Miis, and a time when the term ‘waggle’ was drafted into daily lexicon, but for those who did get one at launch in…",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "6da7ac0ecbed",
       "title": "Chad Johnson Shares His Nintendo Wii Cheating Story",
@@ -255,18 +269,6 @@
       "matched": []
     },
     {
-      "id": "fc67f3e5c8a7",
-      "title": "Wii Sports Blue Tennis Court (No HUD)",
-      "url": "https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/",
-      "source": "r/wii",
-      "sourceId": "reddit-wii",
-      "tab": "scene",
-      "published": "2026-11-17T01:01:53Z",
-      "firstSeen": "2026-11-17T03:49:08Z",
-      "excerpt": "Here's the blue tennis court from Wii Sports without the HUD. It's the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads",
-      "matched": []
-    },
-    {
       "id": "0164edd0ebb3",
       "title": "Channels showing instead of games - is the hard drive done?",
       "url": "https://www.reddit.com/r/WiiHacks/comments/1xwxfll/channels_showing_instead_of_games_is_the_hard/",
@@ -414,14 +416,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 14,
-      "scene": 16
+      "press": 15,
+      "scene": 15
     },
-    "windowStart": "2026-12-09T05:55:46Z",
+    "windowStart": "2026-12-09T13:41:04Z",
     "completeSince": {
-      "all": "2026-12-09T05:55:46Z",
-      "press": "2026-12-09T05:55:46Z",
-      "scene": "2026-12-09T05:55:46Z"
+      "all": "2026-12-09T13:41:04Z",
+      "press": "2026-12-09T13:41:04Z",
+      "scene": "2026-12-09T13:41:04Z"
     }
   }
 }
