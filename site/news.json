@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:17:15Z",
+  "generatedAt": "2026-12-24T06:14:41Z",
   "items": [
     {
       "id": "8dd8abf60c33",
@@ -135,21 +135,6 @@
       ]
     },
     {
-      "id": "7b5efc7b56ec",
-      "title": "When Wii fans queued through the night near Southampton",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHkzczFFa1JGWWNvajhWYVlUc1l3VVNhalFBakZCR3NMT05zRDgxT25USU9na2hEckM1MEZybFZyUTZkNGo0akxOR2ZCVFJMZUszTTBmYTVYblNFRWVQUUVibDhKcUxZa1JLcmE2eFhZcjR4bmMtT0RsS1V2QVNPSmxCcmhUY0xvSy16SXlIWGwtMGpFR1c4?oc=5",
-      "source": "Daily Echo",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-10T03:30:00Z",
-      "firstSeen": "2026-12-10T06:50:10Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
       "id": "478176e7f6b8",
       "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
       "url": "https://www.nintendolife.com/features/dont-have-your-wii-set-up-here-are-20-wii-games-you-can-play-on-switch",
@@ -266,6 +251,18 @@
       "published": "2026-11-17T01:06:35Z",
       "firstSeen": "2026-11-17T03:49:08Z",
       "excerpt": "https://preview.redd.it/1cn1sd5io22i1.png?width=1080&format=png&auto=webp&s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii's injury reputation and turned it into an iceberg.",
+      "matched": []
+    },
+    {
+      "id": "fc67f3e5c8a7",
+      "title": "Wii Sports Blue Tennis Court (No HUD)",
+      "url": "https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/",
+      "source": "r/wii",
+      "sourceId": "reddit-wii",
+      "tab": "scene",
+      "published": "2026-11-17T01:01:53Z",
+      "firstSeen": "2026-11-17T03:49:08Z",
+      "excerpt": "Here's the blue tennis court from Wii Sports without the HUD. It's the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads",
       "matched": []
     },
     {
@@ -416,14 +413,14 @@
       "published": "2026-09-24T04:36:38Z"
     },
     "counts": {
-      "press": 15,
-      "scene": 15
+      "press": 14,
+      "scene": 16
     },
-    "windowStart": "2026-12-10T00:17:15Z",
+    "windowStart": "2026-12-10T06:14:41Z",
     "completeSince": {
-      "all": "2026-12-10T00:17:15Z",
-      "press": "2026-12-10T00:17:15Z",
-      "scene": "2026-12-10T00:17:15Z"
+      "all": "2026-12-10T06:14:41Z",
+      "press": "2026-12-10T06:14:41Z",
+      "scene": "2026-12-10T06:14:41Z"
     }
   }
 }

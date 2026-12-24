@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "bc11c04cde043b5d293fd507dc2eaacbb133307f4c184a3e2d2a87cd72c740fc",
+  "signature": "f2534dfaf56bc0a4d46991b0707c63aca8d58b73d4e9db5238c56fee7957dd6c",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-24T00:17:15Z",
+  "lastWrite": "2026-12-24T06:14:41Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -33,7 +33,6 @@
     "1d1fdbe6b16f": "2026-04-10T07:00:00Z",
     "1f990076bca0": "2026-11-17T13:19:10Z",
     "1fc973eea2dc": "2026-11-17T03:49:08Z",
-    "22700bb8bc69": "2026-11-09T00:51:52Z",
     "2372a38e0362": "2026-04-10T07:00:00Z",
     "24042927a94e": "2026-06-19T07:00:00Z",
     "24cbb92e3b6e": "2026-11-19T21:29:19Z",
@@ -73,6 +72,7 @@
     "41b4da9e6c69": "2026-11-10T02:04:23Z",
     "438ce03d958c": "2024-12-02T01:45:31Z",
     "44347108aaf3": "2026-11-13T15:22:31Z",
+    "449998e89e65": "2026-04-10T07:00:00Z",
     "4689e1538596": "2026-11-16T09:37:05Z",
     "478176e7f6b8": "2026-11-21T17:28:20Z",
     "49d379b15399": "2026-05-23T07:00:00Z",
@@ -147,6 +147,7 @@
     "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
     "9482079d87e5": "2026-11-12T18:17:17Z",
+    "95133b06dbf6": "2026-08-30T07:00:00Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9df281965dbe": "2026-11-10T02:04:23Z",
@@ -244,8 +245,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -268,19 +269,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Thu, 24 Dec 2026 00:09:00 -0000",
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "lastModified": "Thu, 24 Dec 2026 05:20:00 -0000",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"6d5ef0649624471496ba4f9e993f79b4\"",
-      "lastModified": "Wed, 23 Dec 2026 21:37:58 GMT",
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "etag": "W/\"4144b5b44d85fb45a46f5a4015390738\"",
+      "lastModified": "Thu, 24 Dec 2026 03:18:09 GMT",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -289,8 +290,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -299,8 +300,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -314,21 +315,6 @@
           "via": "Google News",
           "tab": "press",
           "published": "2026-12-22T22:22:04Z",
-          "firstSeen": "2026-12-22T23:50:49Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "7c2dd5fa7312",
-          "title": "Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzFmUmRjX2JOQmFQSGttVDJGWk1JUWd4RERJWTFtb0hNYmhMR3psMVFwdmtXUXFMRjJiWFpoZ2hvbjNaa2IzdnVFN0Y2anB5ckZkUi1xOWl0clluWm9kNUhkSzR5YjNLN2NNUGNIT3FqWEVuU2hkcW9PT1hldE9mNFF5eTNFdw?oc=5",
-          "source": "TechEBlog -",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-12-22T21:18:07Z",
           "firstSeen": "2026-12-22T23:50:49Z",
           "excerpt": "",
           "matched": [
@@ -802,6 +788,21 @@
           ]
         },
         {
+          "id": "95133b06dbf6",
+          "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
+          "source": "ScreenRant",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-30T07:00:00Z",
+          "firstSeen": "2026-08-30T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -1060,10 +1061,10 @@
       ]
     },
     "hackaday": {
-      "etag": "W/\"8062f49d995b20ca579f723a7d63c05e\"",
-      "lastModified": "Thu, 24 Dec 2026 00:00:14 GMT",
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "etag": "W/\"2cb6d6c443a4f4a2a35b6e01b85d2867\"",
+      "lastModified": "Thu, 24 Dec 2026 06:00:42 GMT",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1161,8 +1162,8 @@
     "dolphin": {
       "etag": "W/\"252e90478d34a0c91d927dbbcd40b559\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-24T00:17:15Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
+      "lastOk": "2026-12-24T06:14:41Z",
+      "lastAttempt": "2026-12-24T06:14:41Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1413,8 +1414,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
-      "failures": 85,
+      "lastAttempt": "2026-12-24T06:14:41Z",
+      "failures": 86,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1712,8 +1713,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T00:17:15Z",
-      "failures": 85,
+      "lastAttempt": "2026-12-24T06:14:41Z",
+      "failures": 86,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
