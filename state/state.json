@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "2384a8f0b1063f0b1a3a453c26f2f1525abe1f094d2a48115edb5504161ba838",
+  "signature": "7e2154fe21fbdd47bf84feb7e7e3a90bbbf819ec27cdb7b573914008d3a10782",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-24T13:53:08Z",
+  "lastWrite": "2026-12-24T19:58:07Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -145,6 +145,7 @@
     "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
     "9482079d87e5": "2026-11-12T18:17:17Z",
+    "95133b06dbf6": "2026-08-30T07:00:00Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9d5848f25b13": "2026-12-24T13:53:08Z",
@@ -179,13 +180,13 @@
     "c4d763faa6bf": "2026-11-12T23:41:04Z",
     "c534ee37d865": "2023-05-26T23:19:02Z",
     "c64dde292934": "2026-10-30T04:07:07Z",
+    "c68c9300fef4": "2026-03-13T07:00:00Z",
     "c9a9f09b804d": "2026-12-03T08:00:00Z",
     "ca7e94ab4054": "2026-11-20T11:30:39Z",
     "cac75d39f101": "2026-08-25T07:00:00Z",
     "cc62fddf4602": "2026-06-15T07:00:00Z",
     "cc76d5bf4d8d": "2026-11-16T09:37:05Z",
     "ce3fa9d6925f": "2026-10-29T20:57:24Z",
-    "cf81d239f637": "2026-11-09T18:44:56Z",
     "cff7d8b58fb1": "2026-06-08T07:00:00Z",
     "d09e0074e63d": "2026-12-12T09:20:00Z",
     "d25595d9ca37": "2026-01-24T08:00:00Z",
@@ -241,8 +242,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -265,19 +266,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Thu, 24 Dec 2026 08:02:00 -0000",
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "lastModified": "Thu, 24 Dec 2026 19:31:00 -0000",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"c8d28673f7258df376e227e57f3384f0\"",
-      "lastModified": "Thu, 24 Dec 2026 12:38:09 GMT",
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "etag": "W/\"0dba870577c70ce82d529e9e86312c8d\"",
+      "lastModified": "Thu, 24 Dec 2026 18:15:54 GMT",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -286,8 +287,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -296,8 +297,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -310,7 +311,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-24T12:57:13Z",
+          "published": "2026-12-24T13:57:13Z",
           "firstSeen": "2026-12-24T13:53:08Z",
           "excerpt": "",
           "matched": [
@@ -814,6 +815,21 @@
           ]
         },
         {
+          "id": "95133b06dbf6",
+          "title": "15 Years Ago, This RPG Masterpiece Released On Wii (& It's Still The Only Way To Play It)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eVI1X0IxdWJmcFAxT2VMZm9TbEwzc3A4RV90Z3h2XzlUbGtkZGhreTdUbDJORDVpaXZ4SGMybC1zd0cwdTlXVFFNNERtdW03WDVibTF0UXUtN0tTNXcwZEFCRHA?oc=5",
+          "source": "ScreenRant",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-30T07:00:00Z",
+          "firstSeen": "2026-08-30T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -1038,29 +1054,14 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "24042927a94e",
-          "title": "The New York Times. . Meet the Okies — residents of a senior living community in Tulsa, Oklahoma — the undefeated, six-time champions of their Wii bowling league. “It’s like I could just as well be…",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOamp6TGtodmh4MUUzY3k4ZGRzS3ZMaXVyc0FaY21FTnNIVFRTUVR2ZXhTT1Y3dC1ObGE2ZkNVR24zdDZoc2FESVFobnp0b1RWS2JzZ0RSSGlRaHdwbUZqN2RkWi1aUTlKamVHcDg5LUdkeG9CWDJmdHBsN0ppZ216bllENkp2VFN2R1V0SlVOOS1BSXJOWmRQWDlYN3dVUHFnMzhCeWF5ME41cHhJS2F6M005aFRFRzIyQ3BtRFdjeGw2ZDdfaFR6YWRocWR1VTVmaWZJMw?oc=5",
-          "source": "Facebook",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-19T07:00:00Z",
-          "firstSeen": "2026-06-19T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"1d6202fe2b68050fecd08e809a540b4d\"",
-      "lastModified": "Thu, 24 Dec 2026 12:00:43 GMT",
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "etag": "W/\"738eba9e6d6b424376940b9088706d7f\"",
+      "lastModified": "Thu, 24 Dec 2026 19:30:32 GMT",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1158,8 +1159,8 @@
     "dolphin": {
       "etag": "W/\"252e90478d34a0c91d927dbbcd40b559\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-24T13:53:08Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
+      "lastOk": "2026-12-24T19:58:07Z",
+      "lastAttempt": "2026-12-24T19:58:07Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1410,8 +1411,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
-      "failures": 87,
+      "lastAttempt": "2026-12-24T19:58:07Z",
+      "failures": 88,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1709,8 +1710,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T13:53:08Z",
-      "failures": 87,
+      "lastAttempt": "2026-12-24T19:58:07Z",
+      "failures": 88,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
