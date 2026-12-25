@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "7e2154fe21fbdd47bf84feb7e7e3a90bbbf819ec27cdb7b573914008d3a10782",
+  "signature": "6e84cc7d4be2677e19fbfd4d67cf4c1be553792e73782bef5037dc13eb7e4ffc",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-24T19:58:07Z",
+  "lastWrite": "2026-12-25T00:12:13Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -71,6 +71,7 @@
     "41b4da9e6c69": "2026-11-10T02:04:23Z",
     "438ce03d958c": "2024-12-02T01:45:31Z",
     "44347108aaf3": "2026-11-13T15:22:31Z",
+    "45ac2fd3f2d4": "2026-04-20T07:00:00Z",
     "4689e1538596": "2026-11-16T09:37:05Z",
     "478176e7f6b8": "2026-11-21T17:28:20Z",
     "49d379b15399": "2026-05-23T07:00:00Z",
@@ -132,7 +133,6 @@
     "814ead13ef2a": "2026-11-16T09:37:05Z",
     "823ae9cac7b3": "2026-07-07T07:00:00Z",
     "82a6975da88b": "2023-05-21T07:27:22Z",
-    "82e1589598e7": "2026-02-21T08:00:00Z",
     "8567dcd71a89": "2026-11-10T23:16:20Z",
     "884b7ad8efa8": "2026-12-16T18:54:55Z",
     "885ce50c2ea2": "2026-11-05T18:43:09Z",
@@ -163,7 +163,6 @@
     "abc525e6301f": "2026-12-10T06:50:10Z",
     "ac6f21a2efba": "2026-11-12T09:46:30Z",
     "ac936a45a54c": "2026-06-25T04:05:01Z",
-    "b086f3b64381": "2026-03-16T07:00:00Z",
     "b191ff601d8a": "2026-11-15T09:20:09Z",
     "b264a275a00c": "2026-11-16T20:26:41Z",
     "b27dbb75729b": "2026-11-06T06:37:45Z",
@@ -177,6 +176,7 @@
     "c3bd1ae6311e": "2026-04-09T07:00:00Z",
     "c434960d3ed9": "2026-12-17T23:36:34Z",
     "c4447fc8744e": "2026-04-09T07:00:00Z",
+    "c4bc81dc1cab": "2026-08-01T07:00:00Z",
     "c4d763faa6bf": "2026-11-12T23:41:04Z",
     "c534ee37d865": "2023-05-26T23:19:02Z",
     "c64dde292934": "2026-10-30T04:07:07Z",
@@ -242,8 +242,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -267,18 +267,18 @@
     "gonintendo": {
       "etag": null,
       "lastModified": "Thu, 24 Dec 2026 19:31:00 -0000",
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"0dba870577c70ce82d529e9e86312c8d\"",
-      "lastModified": "Thu, 24 Dec 2026 18:15:54 GMT",
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "etag": "W/\"463df4fc9b630434e16d0a6cf8aa81b6\"",
+      "lastModified": "Thu, 24 Dec 2026 19:24:08 GMT",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -287,8 +287,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -297,8 +297,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -891,6 +891,21 @@
           ]
         },
         {
+          "id": "c4bc81dc1cab",
+          "title": "GameCube Sales Inspired the Nintendo Wii and DS, Says Miyamoto",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajlyeFgyVVNNTUVjbEZnQmNVeWo5ZWctU0N3bFZkV0tDaHl3a2xkSEJUNllnLWtIR1NMOGtOLW1EVVZjS251Ny1RVUEzSDE1cXlMa0pQdUI1WS1RbkFTMXRKODVGVzJKVEhTcDF6ZUZNSkxWcXdDNkhTWS1kVHowOGdOOGM3U0VuZFhaRTNEVEpiMnc?oc=5",
+          "source": "Insider Gaming",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-01T07:00:00Z",
+          "firstSeen": "2026-08-01T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "3fbd14de8f0f",
           "title": "Three Nintendo Wii Accessories Owners Loved (And Two They Hated)",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEVW1OX1BidnhoNDJZQWVfTjlfMFNjZXRVSVlnMC01VlFwejRzcmNid1NKM3VKTF9KallwTFdNVVFlczA2NEN5bXFLZHVUZ1NKZVlYUThKNzcyVVVYZ2p0a1NTb0w5d0hKM1M1Nk9BNGt0X3RySWhlSA?oc=5",
@@ -1039,31 +1054,16 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "28e1dc8dd140",
-          "title": "The Ageless and Undefeated Champs of Tulsa’s Wii Bowling League",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16OW5oeWhMNDBtR2gzSzFVd21GNUd0RjdXU2dTR19UZWVpdEJxc0NiTDFHSTJXTVBFSno0ZVZfNlZJaXk0M0NkaUFtdGV3aUFqVmFnaFRPM2Zaa3Z1aUY2TDZOdVQ1NXh5akF2bFJFNDNiQXJ6djF1Mg?oc=5",
-          "source": "The New York Times",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-20T07:00:00Z",
-          "firstSeen": "2026-06-20T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
       "etag": "W/\"738eba9e6d6b424376940b9088706d7f\"",
       "lastModified": "Thu, 24 Dec 2026 19:30:32 GMT",
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "error": null,
       "items": [
         {
@@ -1159,8 +1159,8 @@
     "dolphin": {
       "etag": "W/\"252e90478d34a0c91d927dbbcd40b559\"",
       "lastModified": "Tue, 17 Nov 2026 14:30:53 GMT",
-      "lastOk": "2026-12-24T19:58:07Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
+      "lastOk": "2026-12-25T00:12:13Z",
+      "lastAttempt": "2026-12-25T00:12:13Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1411,8 +1411,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
-      "failures": 88,
+      "lastAttempt": "2026-12-25T00:12:13Z",
+      "failures": 89,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1710,8 +1710,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-24T19:58:07Z",
-      "failures": 88,
+      "lastAttempt": "2026-12-25T00:12:13Z",
+      "failures": 89,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
