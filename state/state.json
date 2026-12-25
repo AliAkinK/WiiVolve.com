@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "54871f0d058236d5536f24c271ee50b11dc5d57a9fdeee82f1c6472c42ab9ab2",
+  "signature": "b4e710a48f2a98f362fc39ddcdc99c14f2a1ea945f35dce22d41fb451dafa12d",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-25T13:40:02Z",
+  "lastWrite": "2026-12-25T19:48:30Z",
   "seen": {
     "01209c4669af": "2026-11-11T02:50:02Z",
     "0141fd50c395": "2026-11-19T12:59:03Z",
@@ -23,7 +23,6 @@
     "0f8688d6267c": "2026-06-24T07:00:00Z",
     "11ea74c38072": "2024-07-26T11:00:00Z",
     "126848b06d08": "2026-06-24T07:00:00Z",
-    "129248a0bc4c": "2026-10-21T07:00:00Z",
     "17861fa5b00f": "2026-04-14T07:00:00Z",
     "181da544f3ae": "2026-12-16T18:54:55Z",
     "183f0be4a832": "2026-11-15T01:52:30Z",
@@ -168,6 +167,7 @@
     "b50b49566c7e": "2026-11-20T11:30:39Z",
     "bba2660328f9": "2026-04-09T07:00:00Z",
     "bd282f79171c": "2026-10-11T07:00:00Z",
+    "bd4b8a66835a": "2026-12-25T19:48:30Z",
     "c1898703af17": "2026-11-19T21:29:19Z",
     "c3bd1ae6311e": "2026-04-09T07:00:00Z",
     "c434960d3ed9": "2026-12-17T23:36:34Z",
@@ -238,8 +238,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -276,19 +276,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 07:08:00 -0000",
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "lastModified": "Fri, 25 Dec 2026 15:09:00 -0000",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"61ddd2c944c589a9e01ee769e9052c53\"",
-      "lastModified": "Fri, 25 Dec 2026 12:55:09 GMT",
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "etag": "W/\"75170af5303001acc6f6d49266d225cf\"",
+      "lastModified": "Fri, 25 Dec 2026 16:01:38 GMT",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -297,8 +297,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -307,12 +307,27 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "bd4b8a66835a",
+          "title": "10 Wii Co-Op Games That Reward Exploration",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuc01aR2tSSkIyT0pIcnlMdTJrZkNPT2cyRGlMcWttMzFadnNvb1l5Y2ZLM1dCZk9ycWVsOTJVT2FPR0xBdGNoRjFoQ0VCendtNzR3Q0N3NFBud3JJQXllQV9neVZLV3huNjEtOGRsblJFYVB4UEp0dA?oc=5",
+          "source": "DualShockers",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-25T15:32:36Z",
+          "firstSeen": "2026-12-25T19:48:30Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "2244891972c5",
           "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
@@ -366,7 +381,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-17T22:22:04Z",
+          "published": "2026-12-17T08:00:00Z",
           "firstSeen": "2026-12-17T23:36:34Z",
           "excerpt": "",
           "matched": [
@@ -381,7 +396,7 @@
           "sourceId": "googlenews",
           "via": "Google News",
           "tab": "press",
-          "published": "2026-12-16T10:00:00Z",
+          "published": "2026-12-16T08:00:00Z",
           "firstSeen": "2026-12-16T18:54:55Z",
           "excerpt": "",
           "matched": [
@@ -654,21 +669,6 @@
           "tab": "press",
           "published": "2026-10-26T07:00:00Z",
           "firstSeen": "2026-10-26T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "129248a0bc4c",
-          "title": "Nintendo Switch Sports Resort Is a Full-Circle Experience for Anyone Who Grew Up With the Wii (Review)",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd1h3c0JkbXQ0NXl5M2hjNEM1OXlub2c2QW5KcmtCYkdvaUhyXzFJSUlWU0RkWmdRa1hhQ09uaF9ZSjAyWXhzS1FfWXU0SkdrOFotc01UOS1YWXhxQ21oRFU1YjlpbTNJNUtvV0gtUktrUDBQd0Q0Z2ltbmtvdw?oc=5",
-          "source": "ComicBook.com",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-10-21T07:00:00Z",
-          "firstSeen": "2026-10-21T07:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1068,12 +1068,12 @@
       ]
     },
     "hackaday": {
-      "etag": "W/\"7f6ae0a8c74452388e77939145c3547c\"",
-      "lastModified": "Fri, 25 Dec 2026 05:29:46 GMT",
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "etag": "W/\"7d541e7e15efbde694fefc1ca94cd722\"",
+      "lastModified": "Fri, 25 Dec 2026 18:00:31 GMT",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "error": null,
       "items": [
         {
@@ -1169,8 +1169,8 @@
     "dolphin": {
       "etag": "W/\"a9258df8b3ec2f23cb0e408c604d246c\"",
       "lastModified": "Fri, 25 Dec 2026 03:21:36 GMT",
-      "lastOk": "2026-12-25T13:40:02Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
+      "lastOk": "2026-12-25T19:48:30Z",
+      "lastAttempt": "2026-12-25T19:48:30Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1421,8 +1421,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
-      "failures": 91,
+      "lastAttempt": "2026-12-25T19:48:30Z",
+      "failures": 92,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1720,8 +1720,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-25T13:40:02Z",
-      "failures": 91,
+      "lastAttempt": "2026-12-25T19:48:30Z",
+      "failures": 92,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [

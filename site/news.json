@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T13:40:02Z",
+  "generatedAt": "2026-12-25T19:48:30Z",
   "items": [
+    {
+      "id": "bd4b8a66835a",
+      "title": "10 Wii Co-Op Games That Reward Exploration",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuc01aR2tSSkIyT0pIcnlMdTJrZkNPT2cyRGlMcWttMzFadnNvb1l5Y2ZLM1dCZk9ycWVsOTJVT2FPR0xBdGNoRjFoQ0VCendtNzR3Q0N3NFBud3JJQXllQV9neVZLV3huNjEtOGRsblJFYVB4UEp0dA?oc=5",
+      "source": "DualShockers",
+      "sourceId": "googlenews",
+      "via": "Google News",
+      "tab": "press",
+      "published": "2026-12-25T15:32:36Z",
+      "firstSeen": "2026-12-25T19:48:30Z",
+      "excerpt": "",
+      "matched": [
+        "Wii"
+      ]
+    },
     {
       "id": "66749d35b64d",
       "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
@@ -109,7 +124,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-17T22:22:04Z",
+      "published": "2026-12-17T08:00:00Z",
       "firstSeen": "2026-12-17T23:36:34Z",
       "excerpt": "",
       "matched": [
@@ -138,7 +153,7 @@
       "sourceId": "googlenews",
       "via": "Google News",
       "tab": "press",
-      "published": "2026-12-16T10:00:00Z",
+      "published": "2026-12-16T08:00:00Z",
       "firstSeen": "2026-12-16T18:54:55Z",
       "excerpt": "",
       "matched": [
@@ -185,20 +200,6 @@
       "published": "2026-11-21T16:00:00Z",
       "firstSeen": "2026-11-21T17:28:20Z",
       "excerpt": "SWiitching it up. Many people reading this will have a Wii in the house. Even if it's collecting dust in the cupboard after launching 20 years ago, there's over 100 million of the things out in the wild, so the chances…",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "7c71f3b69200",
-      "title": "Top 20 Best-Selling Wii Games Of All Time Revealed (US)",
-      "url": "https://www.nintendolife.com/news/2026/11/top-20-best-selling-wii-games-of-all-time-revealed-us",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
-      "tab": "press",
-      "published": "2026-11-19T18:45:00Z",
-      "firstSeen": "2026-11-19T21:29:19Z",
-      "excerpt": "Wa wa Wii wa! In case you need another reminder of how old you are, the Wii has just turned 20 years old in North America (those in Europe have until 8th December to hit the milestone). To celebrate, Circana's Mat…",
       "matched": [
         "Wii"
       ]
@@ -418,11 +419,11 @@
       "press": 15,
       "scene": 15
     },
-    "windowStart": "2026-12-11T13:40:02Z",
+    "windowStart": "2026-12-11T19:48:30Z",
     "completeSince": {
-      "all": "2026-12-11T13:40:02Z",
-      "press": "2026-12-11T13:40:02Z",
-      "scene": "2026-12-11T13:40:02Z"
+      "all": "2026-12-11T19:48:30Z",
+      "press": "2026-12-11T19:48:30Z",
+      "scene": "2026-12-11T19:48:30Z"
     }
   }
 }
