@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T00:12:13Z",
+  "generatedAt": "2026-12-25T05:55:04Z",
   "items": [
+    {
+      "id": "ca8b52c3c6a8",
+      "title": "Dolphin Progress Report: Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "source": "Dolphin Emulator",
+      "sourceId": "dolphin",
+      "tab": "scene",
+      "published": "2026-12-25T03:21:05Z",
+      "firstSeen": "2026-12-25T05:55:04Z",
+      "excerpt": "As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By now, we've made…",
+      "matched": []
+    },
     {
       "id": "9d5848f25b13",
       "title": "Unimpressed with the Switch 2? Check Out This Modernized Nintendo Wii",
@@ -382,18 +394,6 @@
       "matched": []
     },
     {
-      "id": "d547d3c4596f",
-      "title": "Rise of the Triforce",
-      "url": "https://dolphin-emu.org/blog/2026/02/16/rise-of-the-triforce/",
-      "source": "Dolphin Emulator",
-      "sourceId": "dolphin",
-      "tab": "scene",
-      "published": "2026-02-16T19:52:49Z",
-      "firstSeen": "2026-02-16T19:52:49Z",
-      "excerpt": "During the rapid technological advancements of the early 1990s, the video game industry was on the cusp of a massive addition - another dimension. With console shenanigans like the Super FX chip giving players a taste…",
-      "matched": []
-    },
-    {
       "id": "e8fe48d4d728",
       "title": "Ordering Pizza On The Nintendo Wii (Again)",
       "url": "https://hackaday.com/2026/01/22/ordering-pizza-on-the-nintendo-wii-again/",
@@ -411,19 +411,19 @@
   ],
   "meta": {
     "dolphin": {
-      "version": "2609",
-      "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
-      "published": "2026-09-24T04:36:38Z"
+      "version": "2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "published": "2026-12-25T03:21:05Z"
     },
     "counts": {
       "press": 15,
       "scene": 15
     },
-    "windowStart": "2026-12-11T00:12:13Z",
+    "windowStart": "2026-12-11T05:55:04Z",
     "completeSince": {
-      "all": "2026-12-11T00:12:13Z",
-      "press": "2026-12-11T00:12:13Z",
-      "scene": "2026-12-11T00:12:13Z"
+      "all": "2026-12-11T05:55:04Z",
+      "press": "2026-12-11T05:55:04Z",
+      "scene": "2026-12-11T05:55:04Z"
     }
   }
 }

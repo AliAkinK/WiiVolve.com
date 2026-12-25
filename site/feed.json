@@ -9,6 +9,21 @@
   "language": "en",
   "items": [
     {
+      "id": "ca8b52c3c6a8",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "title": "Dolphin Progress Report: Release 2612",
+      "content_text": "As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By now, we've made…",
+      "date_published": "2026-12-25T03:21:05Z",
+      "authors": [
+        {
+          "name": "Dolphin Emulator"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
       "id": "9d5848f25b13",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUjdZVlB0YkdrcXZDVFd5eEl4MXdKaUFZWTZNaE9LWkYwY2ZkWlYxbEtyWjYwR3NPaHFYTE54MkRIc0dtWnlFZ3hSOEpjUGdNWGhTMUFITHc4WlNxY0lWcDBwdlk0eWNQOFVIYmVyaDFrS1FpTnFtYVlES2JERWdiTmdUaTJ5V2VVaFBPaEVPSUFCOTdQblRxYkFHSk5mZTJIYU5KVnBJc3pObnRHdUo0?oc=5",
       "title": "Unimpressed with the Switch 2? Check Out This Modernized Nintendo Wii",
@@ -419,21 +434,6 @@
       "title": "Dolphin Progress Report: Release 2603",
       "content_text": "Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…",
       "date_published": "2026-03-12T05:07:10Z",
-      "authors": [
-        {
-          "name": "Dolphin Emulator"
-        }
-      ],
-      "tags": [
-        "scene"
-      ]
-    },
-    {
-      "id": "d547d3c4596f",
-      "url": "https://dolphin-emu.org/blog/2026/02/16/rise-of-the-triforce/",
-      "title": "Rise of the Triforce",
-      "content_text": "During the rapid technological advancements of the early 1990s, the video game industry was on the cusp of a massive addition - another dimension. With console shenanigans like the Super FX chip giving players a taste…",
-      "date_published": "2026-02-16T19:52:49Z",
       "authors": [
         {
           "name": "Dolphin Emulator"
