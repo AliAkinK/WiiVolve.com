@@ -9,6 +9,21 @@
   "language": "en",
   "items": [
     {
+      "id": "66749d35b64d",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "content_text": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo…",
+      "date_published": "2026-12-25T13:00:00Z",
+      "authors": [
+        {
+          "name": "Nintendo Life"
+        }
+      ],
+      "tags": [
+        "press"
+      ]
+    },
+    {
       "id": "ca8b52c3c6a8",
       "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "title": "Dolphin Progress Report: Release 2612",
@@ -227,21 +242,6 @@
       "authors": [
         {
           "name": "Nintendo Everything"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
-      "id": "24cbb92e3b6e",
-      "url": "https://www.nintendolife.com/features/20-wii-exclusives-you-should-track-down-while-you-still-can",
-      "title": "Feature: 20 Wii Exclusives You Should Track Down While You Still Can",
-      "content_text": "Ripe for rediscovery. Somehow, someway, it's been two whole decades since the Revolution began and an elderly relative who had never played a video game in their life somehow, someway, thrashed you at Wii Sports bowling.",
-      "date_published": "2026-11-19T13:00:00Z",
-      "authors": [
-        {
-          "name": "Nintendo Life"
         }
       ],
       "tags": [

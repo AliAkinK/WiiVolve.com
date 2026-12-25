@@ -5,9 +5,18 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 05:55:04 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:40:02 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible</title>
+<link>https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible</link>
+<guid isPermaLink="false">66749d35b64d</guid>
+<pubDate>Fri, 25 Dec 2026 13:00:00 GMT</pubDate>
+<description>A Christmas Miiracle. We&#39;ve all seen that video of the excited child on Christmas morning opening a present and screaming, &quot;It&#39;s a Nintendo 64!!!&quot; For Christmas 2007, I had dreams of being the very same. The Nintendo…</description>
+<source url="https://www.nintendolife.com/feeds/latest">Nintendo Life</source>
+<category>press</category>
+</item>
 <item>
 <title>Dolphin Progress Report: Release 2612</title>
 <link>https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</link>
@@ -134,15 +143,6 @@
 <pubDate>Thu, 19 Nov 2026 17:11:20 GMT</pubDate>
 <description>The Wii just celebrated its 20th anniversary, and in honor of the occasion, Circana released a new set of data revealing the top 20 best-selling games of all time in the United States. The top spot goes to Wii Play…</description>
 <source url="https://nintendoeverything.com/feed/">Nintendo Everything</source>
-<category>press</category>
-</item>
-<item>
-<title>Feature: 20 Wii Exclusives You Should Track Down While You Still Can</title>
-<link>https://www.nintendolife.com/features/20-wii-exclusives-you-should-track-down-while-you-still-can</link>
-<guid isPermaLink="false">24cbb92e3b6e</guid>
-<pubDate>Thu, 19 Nov 2026 13:00:00 GMT</pubDate>
-<description>Ripe for rediscovery. Somehow, someway, it&#39;s been two whole decades since the Revolution began and an elderly relative who had never played a video game in their life somehow, someway, thrashed you at Wii Sports bowling.</description>
-<source url="https://www.nintendolife.com/feeds/latest">Nintendo Life</source>
 <category>press</category>
 </item>
 <item>
