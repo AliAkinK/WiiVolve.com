@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "38d4e5eec2a46167785ffecc24f9f7367cf02b3fe825c87dc12e5cf8b0a151e6",
+  "signature": "14de653cdb6619224ca1a251b639c9f72373d76adac86af0f8b4a0dbde837631",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-26T12:56:51Z",
+  "lastWrite": "2026-12-27T01:28:52Z",
   "seen": {
     "0141fd50c395": "2026-11-19T12:59:03Z",
     "0164edd0ebb3": "2026-11-15T21:46:01Z",
@@ -185,7 +185,6 @@
     "d25595d9ca37": "2026-01-24T08:00:00Z",
     "d45cb87b4ee9": "2026-10-31T14:15:03Z",
     "d547d3c4596f": "2026-02-16T19:52:49Z",
-    "d7108c3b9c6c": "2026-11-11T13:30:22Z",
     "d8cf82c4b463": "2026-11-30T21:23:36Z",
     "d928b9d87b55": "2026-11-17T13:19:10Z",
     "da4350178fd7": "2026-11-19T21:29:19Z",
@@ -234,8 +233,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -253,38 +252,24 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "8dd8abf60c33",
-          "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
-          "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
-          "source": "Nintendo Life",
-          "sourceId": "nintendolife",
-          "tab": "press",
-          "published": "2026-12-23T13:00:00Z",
-          "firstSeen": "2026-12-23T13:41:04Z",
-          "excerpt": "Twilight zone. The Wii’s 20th anniversary may conjure memories of smashed television sets, questionable Miis, and a time when the term ‘waggle’ was drafted into daily lexicon, but for those who did get one at launch in…",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sat, 26 Dec 2026 09:33:00 -0000",
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "lastModified": "Sat, 26 Dec 2026 19:41:00 -0000",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"d6e7b77d6fd5e30b07b69383e5d077f1\"",
-      "lastModified": "Sat, 26 Dec 2026 07:30:46 GMT",
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "etag": "W/\"c2b7c1069dba2aa5f353df124353a47a\"",
+      "lastModified": "Sat, 26 Dec 2026 23:00:38 GMT",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -293,8 +278,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -303,8 +288,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -334,21 +319,6 @@
           "tab": "press",
           "published": "2026-12-25T13:00:00Z",
           "firstSeen": "2026-12-25T13:40:02Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "9d5848f25b13",
-          "title": "Unimpressed with the Switch 2? Check Out This Modernized Nintendo Wii",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUjdZVlB0YkdrcXZDVFd5eEl4MXdKaUFZWTZNaE9LWkYwY2ZkWlYxbEtyWjYwR3NPaHFYTE54MkRIc0dtWnlFZ3hSOEpjUGdNWGhTMUFITHc4WlNxY0lWcDBwdlk0eWNQOFVIYmVyaDFrS1FpTnFtYVlES2JERWdiTmdUaTJ5V2VVaFBPaEVPSUFCOTdQblRxYkFHSk5mZTJIYU5KVnBJc3pObnRHdUo0?oc=5",
-          "source": "Hackster.io",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-12-24T13:57:13Z",
-          "firstSeen": "2026-12-24T13:53:08Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1060,14 +1030,29 @@
           "matched": [
             "Wii"
           ]
+        },
+        {
+          "id": "28e1dc8dd140",
+          "title": "The Ageless and Undefeated Champs of Tulsa’s Wii Bowling League",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16OW5oeWhMNDBtR2gzSzFVd21GNUd0RjdXU2dTR19UZWVpdEJxc0NiTDFHSTJXTVBFSno0ZVZfNlZJaXk0M0NkaUFtdGV3aUFqVmFnaFRPM2Zaa3Z1aUY2TDZOdVQ1NXh5akF2bFJFNDNiQXJ6djF1Mg?oc=5",
+          "source": "The New York Times",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-06-20T07:00:00Z",
+          "firstSeen": "2026-06-20T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"c62179fabf45025435ea795f8eac3c3e\"",
-      "lastModified": "Sat, 26 Dec 2026 12:00:17 GMT",
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "etag": "W/\"50aa3a9efe1ba6c5e2dfc06bc744c772\"",
+      "lastModified": "Sat, 26 Dec 2026 18:00:19 GMT",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1165,8 +1150,8 @@
     "dolphin": {
       "etag": "W/\"a9258df8b3ec2f23cb0e408c604d246c\"",
       "lastModified": "Fri, 25 Dec 2026 03:21:36 GMT",
-      "lastOk": "2026-12-26T12:56:51Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
+      "lastOk": "2026-12-27T01:28:52Z",
+      "lastAttempt": "2026-12-27T01:28:52Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1417,8 +1402,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
-      "failures": 94,
+      "lastAttempt": "2026-12-27T01:28:52Z",
+      "failures": 95,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1716,8 +1701,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-26T12:56:51Z",
-      "failures": 94,
+      "lastAttempt": "2026-12-27T01:28:52Z",
+      "failures": 95,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
