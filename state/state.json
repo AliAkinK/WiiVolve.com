@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "40c501c4c793427ee64d1628a94ec598e04086206dc74cee3b53abe0c1df31e8",
+  "signature": "553f55bf337dacdc8e182e8c9fe760f572bb5adb6cf9c5544e639fb0d2fe301f",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-27T16:07:33Z",
+  "lastWrite": "2026-12-28T01:01:39Z",
   "seen": {
     "0141fd50c395": "2026-11-19T12:59:03Z",
     "0164edd0ebb3": "2026-11-15T21:46:01Z",
@@ -26,7 +26,6 @@
     "181da544f3ae": "2026-12-16T18:54:55Z",
     "183f0be4a832": "2026-11-15T01:52:30Z",
     "18b955caef93": "2026-11-16T09:37:05Z",
-    "18ce44a38ce9": "2026-03-19T07:00:00Z",
     "1d1fdbe6b16f": "2026-04-10T07:00:00Z",
     "1f990076bca0": "2026-11-17T13:19:10Z",
     "1fc973eea2dc": "2026-11-17T03:49:08Z",
@@ -77,7 +76,6 @@
     "50caa87971b5": "2026-12-06T20:00:21Z",
     "52d8ab6f5ff6": "2026-08-16T07:00:00Z",
     "53f154a3d8dd": "2026-08-07T07:00:00Z",
-    "549e7180d4b2": "2026-11-12T18:17:17Z",
     "54d8aafa577b": "2026-11-09T07:56:44Z",
     "5579c2f30ee4": "2025-05-14T17:30:57Z",
     "57fec4247196": "2026-10-29T07:57:31Z",
@@ -130,9 +128,7 @@
     "9173a61f72c7": "2026-12-14T14:28:51Z",
     "919fe104059d": "2026-04-24T07:00:00Z",
     "93443e4e7fa1": "2026-11-12T18:17:17Z",
-    "935333fc3a87": "2026-11-12T18:17:17Z",
     "935589548a37": "2023-11-25T15:44:10Z",
-    "9482079d87e5": "2026-11-12T18:17:17Z",
     "95133b06dbf6": "2026-08-30T07:00:00Z",
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
@@ -218,7 +214,6 @@
     "f9d6ed4a214f": "2026-02-01T08:00:00Z",
     "fb344aa21b7e": "2026-10-29T12:32:03Z",
     "fb83e95561d7": "2026-09-10T07:00:00Z",
-    "fb86d2986c4e": "2026-11-12T18:17:17Z",
     "fbdfa0a0368a": "2026-12-03T11:28:53Z",
     "fc67f3e5c8a7": "2026-11-17T03:49:08Z"
   },
@@ -226,8 +221,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -250,19 +245,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Sun, 27 Dec 2026 05:45:00 -0000",
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastModified": "Sun, 27 Dec 2026 18:03:00 -0000",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"40fde05cbc0cd160205d5ad7be8f02d3\"",
-      "lastModified": "Sun, 27 Dec 2026 13:02:23 GMT",
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "etag": "W/\"28aa92d3455ddaac7e976cedb34196b5\"",
+      "lastModified": "Sun, 27 Dec 2026 19:05:51 GMT",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -271,8 +266,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -281,12 +276,27 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": [
+        {
+          "id": "bd4b8a66835a",
+          "title": "10 Wii Co-Op Games That Reward Exploration",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuc01aR2tSSkIyT0pIcnlMdTJrZkNPT2cyRGlMcWttMzFadnNvb1l5Y2ZLM1dCZk9ycWVsOTJVT2FPR0xBdGNoRjFoQ0VCendtNzR3Q0N3NFBud3JJQXllQV9neVZLV3huNjEtOGRsblJFYVB4UEp0dA?oc=5",
+          "source": "DualShockers",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-12-25T15:32:36Z",
+          "firstSeen": "2026-12-25T19:48:30Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
         {
           "id": "2244891972c5",
           "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
@@ -1023,31 +1033,16 @@
           "matched": [
             "Wii"
           ]
-        },
-        {
-          "id": "28e1dc8dd140",
-          "title": "The Ageless and Undefeated Champs of Tulsa’s Wii Bowling League",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16OW5oeWhMNDBtR2gzSzFVd21GNUd0RjdXU2dTR19UZWVpdEJxc0NiTDFHSTJXTVBFSno0ZVZfNlZJaXk0M0NkaUFtdGV3aUFqVmFnaFRPM2Zaa3Z1aUY2TDZOdVQ1NXh5akF2bFJFNDNiQXJ6djF1Mg?oc=5",
-          "source": "The New York Times",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-06-20T07:00:00Z",
-          "firstSeen": "2026-06-20T07:00:00Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
         }
       ]
     },
     "hackaday": {
       "etag": "W/\"4e374f8699ab6364ea0dbda5903c6041\"",
       "lastModified": "Sun, 27 Dec 2026 15:00:25 GMT",
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "error": null,
       "items": [
         {
@@ -1143,8 +1138,8 @@
     "dolphin": {
       "etag": "W/\"a9258df8b3ec2f23cb0e408c604d246c\"",
       "lastModified": "Fri, 25 Dec 2026 03:21:36 GMT",
-      "lastOk": "2026-12-27T16:07:33Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
+      "lastOk": "2026-12-28T01:01:39Z",
+      "lastAttempt": "2026-12-28T01:01:39Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1395,8 +1390,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
-      "failures": 96,
+      "lastAttempt": "2026-12-28T01:01:39Z",
+      "failures": 97,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1694,8 +1689,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-27T16:07:33Z",
-      "failures": 96,
+      "lastAttempt": "2026-12-28T01:01:39Z",
+      "failures": 97,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
