@@ -5,7 +5,7 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 01:01:39 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:58:20 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -99,14 +99,6 @@
 <guid isPermaLink="false">884b7ad8efa8</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">The i Paper</source>
-<category>press</category>
-</item>
-<item>
-<title>Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWZFc0JiY2d1cnBsbjJ5dzE0T1h5NHotMTNaT2RoNXA1LUdjTl9SUmRSS2c1YzUzM3RZekUza0FZVjVHeTZRYzhmQ3h6eThwaUc2cUNzNkpBUUxES25sT1QxVVA3T3hrMFVDMEdLR3lxZ1k5QUp3MG9aVVZGdTRlNTA0WThDOGpGRDBVWElWTHVjbjYzSktGUEF5TWd5RGtkMXF1eXgzZjNUVmx5OXRoUDA2ZWxDVmhDRmlhV1pDWjdoU2haamZjVNIB0AFBVV95cUxON1FUQjFGQ2VTZHZMQ0VIYlJobGZwdzQwdmN1MGRoMmwwMU9ob1llRFhYaS1JQUFod0RsaUtXMkVTbno3Ql9vZFBhd0VaSEdSS1ZsSUhYQ1B6Q3M0Njg4OHJQR0J3NzJiSTZFVkdqZ0JHanp4QTVIZVZWZkFsOVRDaEpxY2Y1TkVjUXRYazFSYU5ZbUVURHdIcjhDX3d0UTZQQ1FnNWJiRzVwY1ZPVWpUSS1DOGdneFFqS0ZNUjYtOGllZWFKOVByZHZCN2xoMnZQ?oc=5</link>
-<guid isPermaLink="false">9173a61f72c7</guid>
-<pubDate>Mon, 14 Dec 2026 14:28:51 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">iHeart</source>
 <category>press</category>
 </item>
 <item>
@@ -222,6 +214,15 @@
 <guid isPermaLink="false">5db4ffa8faf7</guid>
 <pubDate>Wed, 11 Nov 2026 16:28:22 GMT</pubDate>
 <description>Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…</description>
+<source url="https://www.reddit.com/r/WiiHacks/.rss">r/WiiHacks</source>
+<category>scene</category>
+</item>
+<item>
+<title>Nintendo Wii 3rd-party wireless controller support🙏🙏</title>
+<link>https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/</link>
+<guid isPermaLink="false">329b3177e34a</guid>
+<pubDate>Wed, 11 Nov 2026 16:07:46 GMT</pubDate>
+<description>So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I&#39;ll need an actual controller instead of my usual Wii Remote + Nunchuck. I can&#39;t use wired controllers, and…</description>
 <source url="https://www.reddit.com/r/WiiHacks/.rss">r/WiiHacks</source>
 <category>scene</category>
 </item>

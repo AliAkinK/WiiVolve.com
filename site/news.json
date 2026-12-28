@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:01:39Z",
+  "generatedAt": "2026-12-28T18:58:20Z",
   "items": [
     {
       "id": "bd4b8a66835a",
@@ -155,21 +155,6 @@
       "tab": "press",
       "published": "2026-12-16T08:00:00Z",
       "firstSeen": "2026-12-16T18:54:55Z",
-      "excerpt": "",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "9173a61f72c7",
-      "title": "Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWZFc0JiY2d1cnBsbjJ5dzE0T1h5NHotMTNaT2RoNXA1LUdjTl9SUmRSS2c1YzUzM3RZekUza0FZVjVHeTZRYzhmQ3h6eThwaUc2cUNzNkpBUUxES25sT1QxVVA3T3hrMFVDMEdLR3lxZ1k5QUp3MG9aVVZGdTRlNTA0WThDOGpGRDBVWElWTHVjbjYzSktGUEF5TWd5RGtkMXF1eXgzZjNUVmx5OXRoUDA2ZWxDVmhDRmlhV1pDWjdoU2haamZjVNIB0AFBVV95cUxON1FUQjFGQ2VTZHZMQ0VIYlJobGZwdzQwdmN1MGRoMmwwMU9ob1llRFhYaS1JQUFod0RsaUtXMkVTbno3Ql9vZFBhd0VaSEdSS1ZsSUhYQ1B6Q3M0Njg4OHJQR0J3NzJiSTZFVkdqZ0JHanp4QTVIZVZWZkFsOVRDaEpxY2Y1TkVjUXRYazFSYU5ZbUVURHdIcjhDX3d0UTZQQ1FnNWJiRzVwY1ZPVWpUSS1DOGdneFFqS0ZNUjYtOGllZWFKOVByZHZCN2xoMnZQ?oc=5",
-      "source": "iHeart",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-14T14:28:51Z",
-      "firstSeen": "2026-12-14T14:28:51Z",
       "excerpt": "",
       "matched": [
         "Wii"
@@ -341,6 +326,18 @@
       "matched": []
     },
     {
+      "id": "329b3177e34a",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "source": "r/WiiHacks",
+      "sourceId": "reddit-wiihacks",
+      "tab": "scene",
+      "published": "2026-11-11T16:07:46Z",
+      "firstSeen": "2026-11-12T23:41:04Z",
+      "excerpt": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "matched": []
+    },
+    {
       "id": "5b9a4f30e349",
       "title": "Dolphin Progress Report: Release 2609",
       "url": "https://dolphin-emu.org/blog/2026/09/24/dolphin-progress-report-release-2609/",
@@ -413,14 +410,14 @@
       "published": "2026-12-25T03:21:05Z"
     },
     "counts": {
-      "press": 14,
-      "scene": 16
+      "press": 13,
+      "scene": 17
     },
-    "windowStart": "2026-12-14T01:01:39Z",
+    "windowStart": "2026-12-14T18:58:20Z",
     "completeSince": {
-      "all": "2026-12-14T01:01:39Z",
-      "press": "2026-12-14T01:01:39Z",
-      "scene": "2026-12-14T01:01:39Z"
+      "all": "2026-12-14T18:58:20Z",
+      "press": "2026-12-14T18:58:20Z",
+      "scene": "2026-12-14T18:58:20Z"
     }
   }
 }

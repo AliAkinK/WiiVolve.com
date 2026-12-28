@@ -174,21 +174,6 @@
       ]
     },
     {
-      "id": "9173a61f72c7",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWZFc0JiY2d1cnBsbjJ5dzE0T1h5NHotMTNaT2RoNXA1LUdjTl9SUmRSS2c1YzUzM3RZekUza0FZVjVHeTZRYzhmQ3h6eThwaUc2cUNzNkpBUUxES25sT1QxVVA3T3hrMFVDMEdLR3lxZ1k5QUp3MG9aVVZGdTRlNTA0WThDOGpGRDBVWElWTHVjbjYzSktGUEF5TWd5RGtkMXF1eXgzZjNUVmx5OXRoUDA2ZWxDVmhDRmlhV1pDWjdoU2haamZjVNIB0AFBVV95cUxON1FUQjFGQ2VTZHZMQ0VIYlJobGZwdzQwdmN1MGRoMmwwMU9ob1llRFhYaS1JQUFod0RsaUtXMkVTbno3Ql9vZFBhd0VaSEdSS1ZsSUhYQ1B6Q3M0Njg4OHJQR0J3NzJiSTZFVkdqZ0JHanp4QTVIZVZWZkFsOVRDaEpxY2Y1TkVjUXRYazFSYU5ZbUVURHdIcjhDX3d0UTZQQ1FnNWJiRzVwY1ZPVWpUSS1DOGdneFFqS0ZNUjYtOGllZWFKOVByZHZCN2xoMnZQ?oc=5",
-      "title": "Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii",
-      "content_text": "Chad Johnson Reveals He Found Out His Girlfriend Was Cheating Through Her Nintendo Wii",
-      "date_published": "2026-12-14T14:28:51Z",
-      "authors": [
-        {
-          "name": "iHeart"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
       "id": "478176e7f6b8",
       "url": "https://www.nintendolife.com/features/dont-have-your-wii-set-up-here-are-20-wii-games-you-can-play-on-switch",
       "title": "Feature: Don't Have Your Wii Set Up? Here Are 20 Wii Games You Can Play On Switch",
@@ -374,6 +359,21 @@
       "title": "New to Wii modding",
       "content_text": "Hello community, i’ve had my Wii since the dawn of time and now i’m interested in modding it. I’ve done some research, and i’ve purchased a 32gb microSD card. I didn’t have a usb drive around the house but i found this…",
       "date_published": "2026-11-11T16:28:22Z",
+      "authors": [
+        {
+          "name": "r/WiiHacks"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "329b3177e34a",
+      "url": "https://www.reddit.com/r/WiiHacks/comments/1xtlola/nintendo_wii_3rdparty_wireless_controller_support/",
+      "title": "Nintendo Wii 3rd-party wireless controller support🙏🙏",
+      "content_text": "So I recently modded my Wii with Homebrew and wanted to play some GameCube and N64 games, but obviously I'll need an actual controller instead of my usual Wii Remote + Nunchuck. I can't use wired controllers, and…",
+      "date_published": "2026-11-11T16:07:46Z",
       "authors": [
         {
           "name": "r/WiiHacks"
