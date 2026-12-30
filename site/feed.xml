@@ -5,7 +5,7 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:35:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:03:16 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -68,19 +68,19 @@
 <category>press</category>
 </item>
 <item>
-<title>Chad Johnson Shares His Nintendo Wii Cheating Story</title>
-<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlc1anlXMnNXVmZNUGhSZklIY1JzSUJXb0I5SXF6OTlXWVEwcWlIUDY5cWdlQzJXY0tTLVp3Wi12djlaWk5MOWJGNk1LWnhsWmlza3RHVlRZTGVuQnEtWDVEd2JBT2hEUVpaVC0xQWFnYmJQd2hFY21JRDYwREtfRXRaZktXaDFLN25sZl9OREhFV2hGSEE3SUx3MzRmV1kxQ081WQ?oc=5</link>
-<guid isPermaLink="false">6da7ac0ecbed</guid>
-<pubDate>Tue, 22 Dec 2026 22:22:04 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Yahoo</source>
-<category>press</category>
-</item>
-<item>
 <title>Zac Builds Delivers the Ultimate Modern Nintendo Wii With HDMI, SSD, and Custom Case</title>
 <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzFmUmRjX2JOQmFQSGttVDJGWk1JUWd4RERJWTFtb0hNYmhMR3psMVFwdmtXUXFMRjJiWFpoZ2hvbjNaa2IzdnVFN0Y2anB5ckZkUi1xOWl0clluWm9kNUhkSzR5YjNLN2NNUGNIT3FqWEVuU2hkcW9PT1hldE9mNFF5eTNFdw?oc=5</link>
 <guid isPermaLink="false">7c2dd5fa7312</guid>
 <pubDate>Tue, 22 Dec 2026 21:18:07 GMT</pubDate>
 <source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TechEBlog -</source>
+<category>press</category>
+</item>
+<item>
+<title>Chad Johnson Shares His Nintendo Wii Cheating Story</title>
+<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlc1anlXMnNXVmZNUGhSZklIY1JzSUJXb0I5SXF6OTlXWVEwcWlIUDY5cWdlQzJXY0tTLVp3Wi12djlaWk5MOWJGNk1LWnhsWmlza3RHVlRZTGVuQnEtWDVEd2JBT2hEUVpaVC0xQWFnYmJQd2hFY21JRDYwREtfRXRaZktXaDFLN25sZl9OREhFV2hGSEE3SUx3MzRmV1kxQ081WQ?oc=5</link>
+<guid isPermaLink="false">6da7ac0ecbed</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Yahoo</source>
 <category>press</category>
 </item>
 <item>
@@ -107,14 +107,6 @@
 <pubDate>Wed, 16 Dec 2026 12:30:00 GMT</pubDate>
 <description>Staying Revenant. 2027 will see the return of Vanillaware to our beloved handhelds, and we are rather excited about it. The dev is remastering (again) Muramasa: Revenant Blades, and it has just released some new…</description>
 <source url="https://www.nintendolife.com/feeds/latest">Nintendo Life</source>
-<category>press</category>
-</item>
-<item>
-<title>I gave my kids a 20-year-old Nintendo Wii – they’re calmer and more sociable</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVpUYkxtQl9tR3RjTVdWOW1faG10X01WRDRrTTU2bm9SM2VJelMwM1NiSkVTa25xeWhHbmJ6aHdKMXhzR3FReVB4RVEtclhxT2hFT0R1QVd3RzdUVkI3WVU3RUIwWC1nSkNOWTVpUjJVNVhGZkgtSDJzOEwzUGI5ajdrMEc3dlp5V3BwZTUyMGZkWldK?oc=5</link>
-<guid isPermaLink="false">884b7ad8efa8</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">The i Paper</source>
 <category>press</category>
 </item>
 <item>
@@ -176,6 +168,15 @@
 <guid isPermaLink="false">1fc973eea2dc</guid>
 <pubDate>Tue, 17 Nov 2026 01:06:35 GMT</pubDate>
 <description>https://preview.redd.it/1cn1sd5io22i1.png?width=1080&amp;format=png&amp;auto=webp&amp;s=31925d8c299745c5ef7791a27950faad39938f57 — I spent a while researching the Wii&#39;s injury reputation and turned it into an iceberg.</description>
+<source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
+<category>scene</category>
+</item>
+<item>
+<title>Wii Sports Blue Tennis Court (No HUD)</title>
+<link>https://www.reddit.com/r/wii/comments/1xy6uy0/wii_sports_blue_tennis_court_no_hud/</link>
+<guid isPermaLink="false">fc67f3e5c8a7</guid>
+<pubDate>Tue, 17 Nov 2026 01:01:53 GMT</pubDate>
+<description>Here&#39;s the blue tennis court from Wii Sports without the HUD. It&#39;s the one used in Training Mode, and you can also play on it by pressing 2 on the Wii Remote before making the match. Applogizes for the multiple uploads</description>
 <source url="https://www.reddit.com/r/wii/.rss">r/wii</source>
 <category>scene</category>
 </item>
