@@ -189,21 +189,6 @@
       ]
     },
     {
-      "id": "c434960d3ed9",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
-      "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-      "content_text": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-      "date_published": "2026-12-17T08:00:00Z",
-      "authors": [
-        {
-          "name": "Complex"
-        }
-      ],
-      "tags": [
-        "press"
-      ]
-    },
-    {
       "id": "181da544f3ae",
       "url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage",
       "title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
@@ -437,6 +422,21 @@
       "authors": [
         {
           "name": "Hackaday"
+        }
+      ],
+      "tags": [
+        "scene"
+      ]
+    },
+    {
+      "id": "401d1b3ef4a8",
+      "url": "https://dolphin-emu.org/blog/2026/03/12/dolphin-progress-report-release-2603/",
+      "title": "Dolphin Progress Report: Release 2603",
+      "content_text": "Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…",
+      "date_published": "2026-03-12T05:07:10Z",
+      "authors": [
+        {
+          "name": "Dolphin Emulator"
         }
       ],
       "tags": [

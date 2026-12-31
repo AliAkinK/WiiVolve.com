@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T02:37:37Z",
+  "generatedAt": "2026-12-31T10:46:01Z",
   "items": [
     {
       "id": "9acb58fb4f79",
@@ -173,21 +173,6 @@
       "published": "2026-12-19T12:00:06Z",
       "firstSeen": "2026-12-19T12:03:03Z",
       "excerpt": "The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87]…",
-      "matched": [
-        "Wii"
-      ]
-    },
-    {
-      "id": "c434960d3ed9",
-      "title": "Chad 'Ochocinco' Johnson Says a Nintendo Wii Exposed His Girlfriend's Cheating",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5",
-      "source": "Complex",
-      "sourceId": "googlenews",
-      "via": "Google News",
-      "tab": "press",
-      "published": "2026-12-17T08:00:00Z",
-      "firstSeen": "2026-12-17T23:36:34Z",
-      "excerpt": "",
       "matched": [
         "Wii"
       ]
@@ -398,6 +383,18 @@
       ]
     },
     {
+      "id": "401d1b3ef4a8",
+      "title": "Dolphin Progress Report: Release 2603",
+      "url": "https://dolphin-emu.org/blog/2026/03/12/dolphin-progress-report-release-2603/",
+      "source": "Dolphin Emulator",
+      "sourceId": "dolphin",
+      "tab": "scene",
+      "published": "2026-03-12T05:07:10Z",
+      "firstSeen": "2026-03-12T05:07:10Z",
+      "excerpt": "Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…",
+      "matched": []
+    },
+    {
       "id": "e8fe48d4d728",
       "title": "Ordering Pizza On The Nintendo Wii (Again)",
       "url": "https://hackaday.com/2026/01/22/ordering-pizza-on-the-nintendo-wii-again/",
@@ -420,14 +417,14 @@
       "published": "2026-12-25T03:21:05Z"
     },
     "counts": {
-      "press": 16,
-      "scene": 14
+      "press": 15,
+      "scene": 15
     },
-    "windowStart": "2026-12-17T02:37:37Z",
+    "windowStart": "2026-12-17T10:46:01Z",
     "completeSince": {
-      "all": "2026-12-17T02:37:37Z",
-      "press": "2026-12-17T02:37:37Z",
-      "scene": "2026-12-17T02:37:37Z"
+      "all": "2026-12-17T10:46:01Z",
+      "press": "2026-12-17T10:46:01Z",
+      "scene": "2026-12-17T10:46:01Z"
     }
   }
 }

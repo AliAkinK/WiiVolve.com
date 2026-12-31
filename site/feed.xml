@@ -5,7 +5,7 @@
 <link>https://wiivolve.com/</link>
 <description>Fresh Nintendo Wii news and homebrew scene activity, gathered every hour, on the site that covered the Wii from 2006 to 2008.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:37:37 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:46:01 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://wiivolve.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -107,14 +107,6 @@
 <description>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87]…</description>
 <source url="https://hackaday.com/tag/wii/feed/">Hackaday</source>
 <category>scene</category>
-</item>
-<item>
-<title>Chad &#39;Ochocinco&#39; Johnson Says a Nintendo Wii Exposed His Girlfriend&#39;s Cheating</title>
-<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVRVVNoREl4NE1BelNTeTBQOTlGbnFmb0Vnc3hqSHk5QW95Zl9zeEs3LVdsVGJnNXp3N2RSYWc4VmlTRnBTUDl2UWFYUkZYQnA0QXgwY0x5WkhWcjdKN21oZ3hxZXd1V1ZVeWt1OFcyV1VoWWI0MXEyUVotWlZEWVpVQnhESFhQSVVTZkVqYw?oc=5</link>
-<guid isPermaLink="false">c434960d3ed9</guid>
-<pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-<source url="https://news.google.com/rss/search?q=%22Nintendo+Wii%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Complex</source>
-<category>press</category>
 </item>
 <item>
 <title>Vanillaware&#39;s Upcoming Wii Remaster Continues To Shine In New Gameplay Footage</title>
@@ -257,6 +249,15 @@
 <pubDate>Thu, 09 Apr 2026 05:00:02 GMT</pubDate>
 <description>The Intel era of Apple Macs led to so-called “Hackintoshes”, more normal PCs running x86 MacOS X. Now Bryan Keller proves that a Hackintosh isn’t restricted to the x86 era…</description>
 <source url="https://hackaday.com/tag/wii/feed/">Hackaday</source>
+<category>scene</category>
+</item>
+<item>
+<title>Dolphin Progress Report: Release 2603</title>
+<link>https://dolphin-emu.org/blog/2026/03/12/dolphin-progress-report-release-2603/</link>
+<guid isPermaLink="false">401d1b3ef4a8</guid>
+<pubDate>Thu, 12 Mar 2026 05:07:10 GMT</pubDate>
+<description>Dolphin started out as a GameCube emulator in 2003. In 2008, experimental Wii support was added. And now in 2026, Dolphin enters the realm of arcade emulation with support for the Triforce, a joint Sega, Namco, and…</description>
+<source url="https://dolphin-emu.org/blog/feeds/">Dolphin Emulator</source>
 <category>scene</category>
 </item>
 <item>
