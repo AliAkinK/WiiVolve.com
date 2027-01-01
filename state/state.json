@@ -1,13 +1,14 @@
 {
   "version": 1,
-  "signature": "1c0a07fc100fd702f37883f3ae3604ffb9c458bd7dc1afa8df49fc9fce9c1512",
+  "signature": "e1e8ef35c77d98a1832495f15f643a4b886f62dcd580b8e98fdd3be7826950cf",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2026-12-31T10:46:01Z",
+  "lastWrite": "2027-01-01T00:28:38Z",
   "seen": {
     "0141fd50c395": "2026-11-19T12:59:03Z",
     "0164edd0ebb3": "2026-11-15T21:46:01Z",
     "026a79b9dbd4": "2026-06-06T07:00:00Z",
     "02978689e25e": "2026-11-19T12:50:56Z",
+    "02c3d8965d49": "2026-08-27T07:00:00Z",
     "02d66da1e53e": "2026-04-09T07:00:00Z",
     "035ea998421a": "2026-11-19T21:29:19Z",
     "03e6a7a6c088": "2026-11-06T00:12:19Z",
@@ -171,6 +172,7 @@
     "d25595d9ca37": "2026-01-24T08:00:00Z",
     "d45cb87b4ee9": "2026-10-31T14:15:03Z",
     "d547d3c4596f": "2026-02-16T19:52:49Z",
+    "d89fae8edf51": "2026-05-07T07:00:00Z",
     "d8cf82c4b463": "2026-11-30T21:23:36Z",
     "d928b9d87b55": "2026-11-17T13:19:10Z",
     "d9678f52ff06": "2026-12-29T02:23:18Z",
@@ -218,8 +220,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -227,19 +229,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 05:05:00 -0000",
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "lastModified": "Thu, 31 Dec 2026 23:45:00 -0000",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"d08f8a4269f8f186e82d334f0a931ff1\"",
-      "lastModified": "Thu, 31 Dec 2026 09:45:05 GMT",
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "etag": "W/\"014a8384aa5cc28d475b78c9339d8106\"",
+      "lastModified": "Thu, 31 Dec 2026 23:00:04 GMT",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -248,8 +250,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -258,8 +260,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -582,21 +584,6 @@
           ]
         },
         {
-          "id": "785ae7d515cb",
-          "title": "Blue Hens mascot YoUDee goes ham with huge Wii remote at Delaware game",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONElJbEFmTzAzS0ZGSkl2YW9VWDdBdHZtbWhWRUM0WHZaemhUWWJ5LXJMTGFDZERxUHZsUzlkZXkxY0pmRFA1N0hWRU85Rm1KTjhZUDRmckhhMWxTWTEzamdRS1hmYXM2aFl2QjJRWFhQMGpfLUp4UUstZzh1dWdmcHhTaThKZ1BLYjdHaUp5QlJpWTB0WkE5S1B3S2hEMTJuU1hMSzFld3hUQ0NTLUttaEVteHZ1Sm5VRkVjZC1wcnRxUVNZdkJIaDB1bnUxNWxCY2xn?oc=5",
-          "source": "Delawareonline.com",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-11-16T08:00:00Z",
-          "firstSeen": "2026-11-17T03:49:08Z",
-          "excerpt": "",
-          "matched": [
-            "Wii Remote"
-          ]
-        },
-        {
           "id": "df3aaaca8c16",
           "title": "How the Wii Proved to be Nintendo’s Most Important Console",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjJkNFQzSmZoQ1hrVGN2MHlKT0VWQkozLUFHVXhlbThpNkFsWXJPaVg1ZTNjTGNRSjRUbjhDZjE0OC1ralNUVm82dGo2ODh4dUFabG9NenR2WkFtNzFyVEk3Z2ltMXYxSGdVYzZsUXBFSlc2VXJJMV9qLXQzV0g5S3hDTWlEbnB5MFBBUlNRd3FMcWVJaFlJ?oc=5",
@@ -822,6 +809,21 @@
           ]
         },
         {
+          "id": "02c3d8965d49",
+          "title": "Mario Kart Wii Fan Port Just Landed On PC And It Looks Incredible",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuNDNwTTZfWjh0dlliVzF4Nk9yTklyeWRqNzVfMDFTdENldWo1WVNZSVNhMDdxUHNESzdBLVZveXk2LWgzM0hfcVpBREV6ZFNXOXpud2FHQXREV3ZGNU93amdFN3UyT0U5c3c?oc=5",
+          "source": "ScreenRant",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-08-27T07:00:00Z",
+          "firstSeen": "2026-08-27T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
           "id": "cac75d39f101",
           "title": "5 Nintendo Wii Games That Are 10/10 Masterpieces",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pT2c3cE9reGJrODNibHg3d2RYandhdHozMkVnY04yOEtFdW1sTTF0WkFzeUk0T01GWkp1VmprVTdjdUd0VVBoYk1wQnpFT054TGhHbHJJRlNNS3NSQU9pc05XamRma0piZi1MemtFRGJMdw?oc=5",
@@ -1020,10 +1022,10 @@
       ]
     },
     "hackaday": {
-      "etag": "W/\"156140fb087d722a24d2f1773d2b1f3e\"",
-      "lastModified": "Thu, 31 Dec 2026 09:00:16 GMT",
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "etag": "W/\"8c4a147298898ac4af1b1df3d178492a\"",
+      "lastModified": "Thu, 31 Dec 2026 18:00:12 GMT",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1121,8 +1123,8 @@
     "dolphin": {
       "etag": "W/\"a9258df8b3ec2f23cb0e408c604d246c\"",
       "lastModified": "Fri, 25 Dec 2026 03:21:36 GMT",
-      "lastOk": "2026-12-31T10:46:01Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
+      "lastOk": "2027-01-01T00:28:38Z",
+      "lastAttempt": "2027-01-01T00:28:38Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1373,8 +1375,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
-      "failures": 104,
+      "lastAttempt": "2027-01-01T00:28:38Z",
+      "failures": 105,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1672,8 +1674,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2026-12-31T10:46:01Z",
-      "failures": 104,
+      "lastAttempt": "2027-01-01T00:28:38Z",
+      "failures": 105,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
