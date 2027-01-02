@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "signature": "e1e8ef35c77d98a1832495f15f643a4b886f62dcd580b8e98fdd3be7826950cf",
+  "signature": "c7887a0c9e011d8f8f05f325e5ac4753934cba3de2905f7a00822524a8e501d0",
   "rulesHash": "817237b61cabbce647cf4c3c42fa2730577003786ce6361289072371ee20d693",
-  "lastWrite": "2027-01-01T00:28:38Z",
+  "lastWrite": "2027-01-02T03:26:18Z",
   "seen": {
     "0141fd50c395": "2026-11-19T12:59:03Z",
     "0164edd0ebb3": "2026-11-15T21:46:01Z",
@@ -68,6 +68,7 @@
     "449998e89e65": "2026-04-10T07:00:00Z",
     "4689e1538596": "2026-11-16T09:37:05Z",
     "478176e7f6b8": "2026-11-21T17:28:20Z",
+    "49d379b15399": "2026-05-23T07:00:00Z",
     "4a27b425e27b": "2026-02-09T08:00:00Z",
     "4a77a9ec14f0": "2026-11-26T22:43:01Z",
     "4d2d82d76e2e": "2023-08-13T05:59:25Z",
@@ -100,7 +101,6 @@
     "728cb80fb3fb": "2026-09-10T07:00:00Z",
     "72b48e2b2d69": "2026-11-20T20:10:31Z",
     "74c1c473f52c": "2024-02-10T04:11:38Z",
-    "785ae7d515cb": "2026-11-17T03:49:08Z",
     "79862c0cbd30": "2026-04-09T05:00:02Z",
     "7b17ff03ba71": "2026-11-05T18:43:09Z",
     "7b5efc7b56ec": "2026-12-10T06:50:10Z",
@@ -130,7 +130,6 @@
     "98672b7d76eb": "2026-05-04T07:00:00Z",
     "999b945c5625": "2026-09-21T07:00:00Z",
     "9acb58fb4f79": "2026-12-30T22:03:10Z",
-    "9b7d7f485b97": "2026-11-15T08:00:00Z",
     "9d5848f25b13": "2026-12-24T13:53:08Z",
     "9ef7003b4ad5": "2026-11-19T12:59:03Z",
     "9fbb65fb4474": "2026-12-09T02:34:07Z",
@@ -220,8 +219,8 @@
     "nintendolife": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -229,19 +228,19 @@
     },
     "gonintendo": {
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 23:45:00 -0000",
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "lastModified": "Sat, 02 Jan 2027 01:10:00 -0000",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
       "items": []
     },
     "nintendoeverything": {
-      "etag": "W/\"014a8384aa5cc28d475b78c9339d8106\"",
-      "lastModified": "Thu, 31 Dec 2026 23:00:04 GMT",
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "etag": "W/\"fbe5c4a3bef516209a240cd6629b7ab4\"",
+      "lastModified": "Fri, 01 Jan 2027 23:17:41 GMT",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -250,8 +249,8 @@
     "timeextension": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -260,8 +259,8 @@
     "googlenews": {
       "etag": null,
       "lastModified": null,
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -538,21 +537,6 @@
           ]
         },
         {
-          "id": "27aa4a3a12b6",
-          "title": "Happy 20th Birthday to the Wii — A Revolution in the Industry",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XaklDYUUyTGNxUXllVV9xaGhNcUdfbllxeExmUzh6cE5GWU5wazF1dXFLdEkzTkwyRGxYcUJRRmN0NU5sRFhrX0ZNeERtY1ZfYmRHLUFzVDVIYTJIWXF1VzYtWXl5dlZPbWxfTW91R2hyUQ?oc=5",
-          "source": "Insider Gaming",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-11-19T08:00:00Z",
-          "firstSeen": "2026-11-19T21:29:19Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
           "id": "9ef7003b4ad5",
           "title": "Remembering Nintendo Wii at 20 and how the Wiimote meant it was only a matter of time before you smashed your TV",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UQjVBQ2w5R1BrMkxLVDZmS3BCelJmNkpLRy1SZnI0U2JDa1psbEkzZ2Ezb3pRb0EtN19iQXQ5WVh6N01POXNJXzc3b3FGbTctTzZpTmNB?oc=5",
@@ -593,21 +577,6 @@
           "tab": "press",
           "published": "2026-11-16T08:00:00Z",
           "firstSeen": "2026-11-17T03:49:08Z",
-          "excerpt": "",
-          "matched": [
-            "Wii"
-          ]
-        },
-        {
-          "id": "9b7d7f485b97",
-          "title": "Nintendo Wii sets new sales record",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa2Y4dVZIaDNUOXh6TGhDU3F0aDYxUzVzMGZpNUpaQ3FITWlOWHhTRXg5MGFDd1RQS2dOY2hvQkhZSnBOVkdaTFM4bGtlcUZLTkFVZ0R5dkNsM1hiNUtmazRjZDAydzRRdjB3cUtQby1YeTFvVEpjcUl2WUNmc2VISVBwaFM5dw?oc=5",
-          "source": "Vancouver Sun",
-          "sourceId": "googlenews",
-          "via": "Google News",
-          "tab": "press",
-          "published": "2026-11-15T08:00:00Z",
-          "firstSeen": "2026-11-15T08:00:00Z",
           "excerpt": "",
           "matched": [
             "Wii"
@@ -1018,14 +987,44 @@
           "matched": [
             "Wii"
           ]
+        },
+        {
+          "id": "1924dffd1ed0",
+          "title": "Can You Play GameCube Games On The Nintendo Wii?",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUlo3UFktSUl6UDRzaDlBOFBJbHVPNlZiMGQyb3hnM0xIM2RMLXNGYXFWYTF1bUstc2NEWFVCYk9ITW02azNSOXc4YmdocUp1QkZOanRlXzJFdDQyRzc0Q1MtWV82NDRBZDFRREszM0VLWG5wWmlpVHJ1T3d4QjRPenI5Y0FKM0ZWTTlONF9qRQ?oc=5",
+          "source": "Yahoo Tech",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-06-24T07:00:00Z",
+          "firstSeen": "2026-06-24T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
+        },
+        {
+          "id": "28e1dc8dd140",
+          "title": "The Ageless and Undefeated Champs of Tulsa’s Wii Bowling League",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16OW5oeWhMNDBtR2gzSzFVd21GNUd0RjdXU2dTR19UZWVpdEJxc0NiTDFHSTJXTVBFSno0ZVZfNlZJaXk0M0NkaUFtdGV3aUFqVmFnaFRPM2Zaa3Z1aUY2TDZOdVQ1NXh5akF2bFJFNDNiQXJ6djF1Mg?oc=5",
+          "source": "The New York Times",
+          "sourceId": "googlenews",
+          "via": "Google News",
+          "tab": "press",
+          "published": "2026-06-20T07:00:00Z",
+          "firstSeen": "2026-06-20T07:00:00Z",
+          "excerpt": "",
+          "matched": [
+            "Wii"
+          ]
         }
       ]
     },
     "hackaday": {
-      "etag": "W/\"8c4a147298898ac4af1b1df3d178492a\"",
-      "lastModified": "Thu, 31 Dec 2026 18:00:12 GMT",
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "etag": "W/\"36505b524d73754e39de6668af5a978a\"",
+      "lastModified": "Sat, 02 Jan 2027 03:01:11 GMT",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 200,
       "error": null,
@@ -1123,8 +1122,8 @@
     "dolphin": {
       "etag": "W/\"a9258df8b3ec2f23cb0e408c604d246c\"",
       "lastModified": "Fri, 25 Dec 2026 03:21:36 GMT",
-      "lastOk": "2027-01-01T00:28:38Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
+      "lastOk": "2027-01-02T03:26:18Z",
+      "lastAttempt": "2027-01-02T03:26:18Z",
       "failures": 0,
       "httpStatus": 304,
       "error": null,
@@ -1375,8 +1374,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
-      "failures": 105,
+      "lastAttempt": "2027-01-02T03:26:18Z",
+      "failures": 106,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
@@ -1674,8 +1673,8 @@
       "etag": null,
       "lastModified": null,
       "lastOk": "2026-11-17T13:19:10Z",
-      "lastAttempt": "2027-01-01T00:28:38Z",
-      "failures": 105,
+      "lastAttempt": "2027-01-02T03:26:18Z",
+      "failures": 106,
       "httpStatus": 404,
       "error": "HTTP 404",
       "items": [
